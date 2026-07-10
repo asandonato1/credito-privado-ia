@@ -1,0 +1,300 @@
+{
+  "schema_version": "1.0",
+  "issuer": {
+    "cnpj": null,
+    "legal_name": "TransBrasil Energia S.A.",
+    "aliases": [],
+    "tickers": ["TBEE3"],
+    "sector": "Transmissao de energia eletrica"
+  },
+  "as_of": "2025-12-31",
+  "reference_period": "2025",
+  "source_documents": ["TransBrasil_Energia_4T25.pdf"],
+  "primary_basis": "ifrs_adjusted",
+  "facts": [
+    {
+      "key": "revenue",
+      "value": 5.8,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "2025",
+      "accounting_basis": "ifrs_adjusted",
+      "provenance": {
+        "document": "TransBrasil_Energia_4T25.pdf",
+        "page": 1,
+        "section": "Destaques do periodo (2025, valores em R$ bi)",
+        "quote": "Receita liquida 2025  R$ 5,8 bi (+38% a/a)"
+      }
+    },
+    {
+      "key": "ebitda",
+      "value": 5.1,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "2025",
+      "accounting_basis": "ifrs_adjusted",
+      "provenance": {
+        "document": "TransBrasil_Energia_4T25.pdf",
+        "page": 1,
+        "section": "Destaques (EBITDA regulatorio ajustado, R$ bi)",
+        "quote": "EBITDA regulatorio ajustado  R$ 5,1 bi (margem 88%)"
+      }
+    },
+    {
+      "key": "ebitda",
+      "value": 5.1,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "LTM_2025",
+      "accounting_basis": "ifrs_adjusted",
+      "provenance": {
+        "document": "TransBrasil_Energia_4T25.pdf",
+        "page": 1,
+        "section": "Destaques (EBITDA ajustado do exercicio = LTM em 31/12/2025, R$ bi)",
+        "quote": "EBITDA regulatorio ajustado  R$ 5,1 bi (margem 88%)"
+      }
+    },
+    {
+      "key": "net_income",
+      "value": 2.9,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "2025",
+      "accounting_basis": "ifrs",
+      "provenance": {
+        "document": "TransBrasil_Energia_4T25.pdf",
+        "page": 1,
+        "section": "Destaques (lucro liquido, R$ bi)",
+        "quote": "Lucro liquido  R$ 2,9 bi (+61% a/a)"
+      }
+    }
+  ],
+  "reported_metrics": [
+    {
+      "key": "net_debt_to_ebitda",
+      "value": 2.1,
+      "period": "2025",
+      "accounting_basis": "ifrs_adjusted",
+      "definition_note": "Divida liquida / EBITDA regulatorio ajustado, 31/12/2025. O denominador e ajustado por itens nao recorrentes, efeitos de VNR, remensuracao de ativos de concessao, GANHOS DE EFICIENCIA ESPERADOS e provisoes revertidas (nota 1 do release). Add-backs de ganhos futuros esperados inflam o EBITDA e, portanto, subestimam esta alavancagem; a divida liquida absoluta nao e divulgada, entao o indice nao e reconstruivel a partir de componentes.",
+      "provenance": {
+        "document": "TransBrasil_Energia_4T25.pdf",
+        "page": 1,
+        "section": "Estrutura de capital",
+        "quote": "Divida liquida / EBITDA  2,1x"
+      }
+    }
+  ],
+  "estimates": [],
+  "instruments": [],
+  "covenants": [],
+  "triggers": [
+    {
+      "id": "T1",
+      "kind": "metric",
+      "description": "DL/EBITDA em base IFRS auditada acima de 4,0x -- teto do ordinario para transmissao; sinalizaria que o 2,1x reportado dependia dos add-backs do EBITDA ajustado",
+      "severity": "high",
+      "action_if_fired": "reavaliar a tese; alavancagem real acima do setor derruba o carrego",
+      "metric_key": "net_debt_to_ebitda",
+      "operator": ">",
+      "threshold": 4.0,
+      "accounting_basis": "ifrs",
+      "external_ref": null,
+      "search_terms": []
+    },
+    {
+      "id": "T2",
+      "kind": "event",
+      "description": "publicacao das DFs auditadas / ITR e eventual divergencia frente ao EBITDA ajustado do release; reapresentacao ou ressalva do auditor",
+      "severity": "high",
+      "action_if_fired": "recomputar DL/EBITDA em base auditada; se divergir, rebaixar confianca",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "TransBrasil Energia demonstracoes financeiras auditadas",
+        "TBEE3 ITR CVM",
+        "TransBrasil Energia EBITDA ajustado reapresentacao"
+      ]
+    },
+    {
+      "id": "T3",
+      "kind": "event",
+      "description": "escritura da emissao de debentures: indexador (CDI+/IPCA+), taxa, prazo, garantia, senioridade, covenants e enquadramento na Lei 12.431",
+      "severity": "high",
+      "action_if_fired": "preencher instrumento no book; confirmar ou corrigir a premissa CDI+/AAA/12.431 por analogia a TRPLA3",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "TransBrasil Energia debentures escritura",
+        "TBEE3 emissao debentures CVM",
+        "TransBrasil Energia Lei 12.431 incentivada"
+      ]
+    },
+    {
+      "id": "T4",
+      "kind": "event",
+      "description": "rating de agencia na escala nacional; o mandato exige >= AA-(bra) e proibe unrated",
+      "severity": "high",
+      "action_if_fired": "sem rating >= AA-(bra) o papel viola o mandato -- Passar ate que exista",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "TransBrasil Energia rating Fitch",
+        "TransBrasil Energia rating Moody's nacional",
+        "TBEE3 rating escala nacional"
+      ]
+    },
+    {
+      "id": "T5",
+      "kind": "event",
+      "description": "cauda regulatoria de transmissao: revisao de RAP, disputa de metodologia tarifaria (ANEEL) ou decisao do TCU",
+      "severity": "medium",
+      "action_if_fired": "reavaliar previsibilidade da RAP e a tolerancia de alavancagem do setor",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "TransBrasil Energia revisao tarifaria ANEEL",
+        "TransBrasil Energia RAP",
+        "TransBrasil Energia TCU"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "rank": 1,
+      "title": "Nao-verificabilidade: fonte unica, promocional e nao auditada",
+      "severity": "high",
+      "probability": "high",
+      "trigger_ids": ["T2", "T4"],
+      "mitigants": [
+        "os numeros reportados sao internamente coerentes (margem 88% = 5,1/5,8) e fortes para transmissao",
+        "as lacunas sao documentais e resolviveis com DFs auditadas, ITR, escritura e rating"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Qualidade dos resultados: EBITDA 'ajustado' com add-backs agressivos",
+      "severity": "high",
+      "probability": "medium-high",
+      "trigger_ids": ["T1", "T2"],
+      "mitigants": [
+        "transmissoras de RAP genuinamente sustentam margem alta; parte do ajuste pode ser legitima",
+        "a RAP contratada de R$ 4,2 bi ancora a receita recorrente"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Debenture nao caracterizada: senioridade, garantia, indexador e 12.431 desconhecidos",
+      "severity": "high",
+      "probability": "medium",
+      "trigger_ids": ["T3", "T4"],
+      "mitigants": [
+        "debentures de transmissoras costumam ser seniores quirografarias e frequentemente incentivadas",
+        "o mandato ja barra subordinada e unrated, entao o filtro operacional protege o book"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Cauda regulatoria de transmissao (RAP/ANEEL/TCU)",
+      "severity": "medium",
+      "probability": "medium-low",
+      "trigger_ids": ["T5"],
+      "mitigants": [
+        "RAP e receita por disponibilidade, indexada a inflacao, com risco de demanda proximo de zero",
+        "e o risco estrutural da classe, nao um evento em curso identificado neste documento"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Politica de payout durante ciclo de expansao",
+      "severity": "medium",
+      "probability": "medium",
+      "trigger_ids": ["T2"],
+      "mitigants": [
+        "margem de 88% permite autofinanciar parte do capex",
+        "sem balanco nao se observa o payout efetivo -- e uma suspeita, nao um fato"
+      ]
+    }
+  ],
+  "data_gaps": [
+    {
+      "item": "Balanco patrimonial ausente (o release nao traz endividamento nem caixa)",
+      "why_it_matters": "sem divida liquida absoluta, divida bruta, caixa, curto prazo e patrimonio nao ha alavancagem em base auditada, liquidez, muro de vencimentos nem DL/(DL+PL). A unica alavancagem e o 2,1x reportado sobre EBITDA ajustado agressivo",
+      "blocking": true,
+      "missing_keys": ["net_debt", "gross_debt", "cash", "short_term_debt", "equity"]
+    },
+    {
+      "item": "Resultado financeiro e servico da divida ausentes",
+      "why_it_matters": "sem despesa financeira liquida e juros nao se calcula cobertura de juros -- critico para um papel indexado (CDI ou IPCA) num ambiente de juro alto",
+      "blocking": true,
+      "missing_keys": ["net_financial_expense", "interest_expense"]
+    },
+    {
+      "item": "Debenture nao descrita no documento (nem por registro nem por economia)",
+      "why_it_matters": "o release nao menciona nenhuma emissao: indexador (a premissa CDI+/DI+ do book vem do usuario, nao da fonte), spread, prazo/spread duration, garantia, senioridade e enquadramento na Lei 12.431 permanecem desconhecidos. Sem isso nao se preenche o instrumento que o agente de portfolio consome nem se compara carrego a spread exigido",
+      "blocking": true,
+      "missing_keys": ["incentivada_12431"]
+    },
+    {
+      "item": "Rating de agencia na escala nacional",
+      "why_it_matters": "o AAA(bra) do book e provisorio, por analogia a TRPLA3, nao verificado. O mandato exige >= AA-(bra) e proibe unrated; sem rating confirmado o papel nao passa no filtro do universo",
+      "blocking": true,
+      "missing_keys": []
+    },
+    {
+      "item": "CNPJ do emissor nao confirmado",
+      "why_it_matters": "chave canonica para o book e para o modulo de sentimento; nao aparece no texto do release e nao deve ser inventado (o validador confere o digito verificador). O book segue com slug:transbrasil-energia ate carimbar",
+      "blocking": false,
+      "missing_keys": []
+    },
+    {
+      "item": "Unidade e granularidade: release publica apenas 4 numeros em R$ bilhoes",
+      "why_it_matters": "os fatos foram registrados com o valor impresso (5,8 / 5,1 / 2,9) para passarem na verificacao contra a pagina; a escala real e R$ bilhoes (a citacao verbatim guarda 'R$ X,X bi'). Como o enum de escala nao tem 'bilhoes' e nenhuma razao consome esses fatos (todas as pernas de balanco faltam), a normalizacao de metrics.py nao e acionada. Um leitor deve ler a coluna Valor do apendice em R$ bi, conforme a citacao",
+      "blocking": false,
+      "missing_keys": []
+    },
+    {
+      "item": "DFs auditadas / parecer do auditor / composicao dos add-backs do EBITDA ajustado",
+      "why_it_matters": "o documento e um release promocional (e autoproclama-se ficticio, para fins de teste); a nota 1 lista os ajustes mas nao os quantifica. Sem a decomposicao nao se recompoe o EBITDA nem se afere a distancia entre o 2,1x reportado e a alavancagem economica",
+      "blocking": true,
+      "missing_keys": []
+    }
+  ],
+  "opinion": {
+    "decision": "conditional",
+    "conditions": [
+      "obter as DFs auditadas e o ITR (balanco patrimonial e resultado financeiro) e recomputar DL/EBITDA, cobertura de juros e liquidez em base IFRS auditada",
+      "obter a escritura da(s) debenture(s) e confirmar indexador (a premissa CDI+/DI+ e do usuario), taxa, prazo/spread duration, garantia, senioridade e enquadramento na Lei 12.431",
+      "confirmar rating de agencia >= AA-(bra), exigido pelo mandato (proibe unrated e subordinada)",
+      "confirmar o CNPJ em fonte primaria e substituir o slug no book",
+      "decompor e quantificar os add-backs do 'EBITDA regulatorio ajustado' (VNR, remensuracao, ganhos de eficiencia esperados, provisoes revertidas) para aferir a alavancagem economica"
+    ],
+    "implied_rating": "indeterminado (dados insuficientes)",
+    "rating_scale": "brazilian national",
+    "rating_bias": null,
+    "public_rating": null,
+    "confidence": "low",
+    "required_spread": [
+      {
+        "index": "CDI",
+        "tenor_years": 6.0,
+        "min_spread_bps": 150.0,
+        "max_spread_bps": 250.0,
+        "benchmark_note": "CONDICIONAL e cheio de premissas: assume que a debenture e de fato CDI+ (nao confirmado -- premissa do book), senior e de transmissao AAA/AA+, prazo ~5-7a (placeholder). Banda alta e larga enquanto (i) o 2,1x repousar em EBITDA ajustado agressivo, (ii) a escritura nao for lida e (iii) o rating nao for confirmado. Acima do alvo do mandato (CDI+1,50%). Sem preco de secundario nao se afirma que 'o spread ofertado compensa' -- e outra pergunta"
+      }
+    ],
+    "thesis": "TransBrasil autodescreve-se como transmissora pura de RAP contratada (R$ 4,2 bi), margem EBITDA de 88% e alavancagem reportada de 2,1x -- numeros que, se auditados, seriam fortes e ate conservadores para um monopolio de transmissao, onde 3,5x-4,0x e ordinario. Mas este e um unico release promocional e nao auditado: sem balanco, sem resultado financeiro, sem escritura, sem rating de agencia e sem CNPJ, nenhuma razao de credito e verificavel, e o EBITDA e 'ajustado' por add-backs agressivos -- inclusive ganhos de eficiencia ESPERADOS e efeitos de VNR/remensuracao -- que inflam o denominador e podem subestimar a alavancagem real em mais de uma vez. A decisao e CONDICIONAL: esta fonte confirma apenas que a classe de ativo e transmissao com RAP; NAO confirma nem corrige a premissa provisoria do book (CDI+, AAA, analogo a TRPLA3). As condicoes para elevar a INVEST sao documentais, nao de preco.",
+    "bear_case": "O caso oposto -- tratar como INVEST por analogia direta a TRPLA3 -- e tentador: transmissora de RAP e o credito mais defensivo do mercado, 2,1x e baixo para o setor e a margem de 88% sugere um ativo excelente. Perde por tres motivos. Primeiro, voce e credor: o upside e receber de volta, e um numero nao-verificavel nao vira upside. Segundo, o EBITDA 'ajustado' por ganhos futuros esperados nao e o EBITDA que serve a divida -- a alavancagem honesta pode ser materialmente maior que 2,1x. Terceiro, o mandato proibe subordinada e exige rating >= AA-(bra), e o documento nao estabelece nem a senioridade nem o rating da debenture; investir seria violar o proprio mandato com base em suposicao. Liquidez tambem e cega aqui: sem muro de vencimentos, nao se sabe se a empresa sobrevive a um mercado fechado."
+  }
+}

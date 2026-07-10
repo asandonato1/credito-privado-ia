@@ -1,0 +1,459 @@
+{
+  "schema_version": "1.0",
+  "issuer": {
+    "cnpj": null,
+    "legal_name": "Companhia Siderurgica Nacional",
+    "aliases": [
+      "CSN",
+      "CIA SIDERURGICA NACIONAL",
+      "Grupo CSN"
+    ],
+    "tickers": [
+      "CSNA3",
+      "SID"
+    ],
+    "sector": "Siderurgia, mineracao, cimento e logistica (holding diversificado)"
+  },
+  "as_of": "2026-03-31",
+  "reference_period": "1T26",
+  "source_documents": [
+    "CSN_1T26_PT-1.pdf (Release de Resultados 1T26, 13/05/2026)",
+    "CSN_ITR-1T26.pdf (ITR CVM 31/03/2026, em milhares de reais)"
+  ],
+  "primary_basis": "managerial_proportional",
+  "facts": [
+    {
+      "key": "net_debt",
+      "value": 40505.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "managerial_proportional",
+      "provenance": {
+        "document": "CSN_1T26_PT-1.pdf",
+        "page": 6,
+        "section": "Endividamento",
+        "quote": "a divida liquida consolidada atingiu R$ 40.505,0 milhoes"
+      }
+    },
+    {
+      "key": "ebitda",
+      "value": 2646.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "managerial_proportional",
+      "provenance": {
+        "document": "CSN_1T26_PT-1.pdf",
+        "page": 5,
+        "section": "EBITDA Ajustado",
+        "quote": "o EBITDA Ajustado atingiu R$ 2.646,0 milhoes, com margem EBITDA Ajustada de 23,9%"
+      }
+    },
+    {
+      "key": "revenue",
+      "value": 10603.8,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "ifrs",
+      "provenance": {
+        "document": "CSN_1T26_PT-1.pdf",
+        "page": 3,
+        "section": "Resultado Consolidado",
+        "quote": "A Receita Liquida no 1T26 totalizou R$ 10.603,8 milhoes"
+      }
+    },
+    {
+      "key": "net_financial_expense",
+      "value": 1306.9,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "ifrs",
+      "provenance": {
+        "document": "CSN_1T26_PT-1.pdf",
+        "page": 4,
+        "section": "Resultado Financeiro",
+        "quote": "o Resultado Financeiro foi negativo em R$ 1.306,9 milhoes"
+      }
+    },
+    {
+      "key": "net_income",
+      "value": -555.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "ifrs",
+      "provenance": {
+        "document": "CSN_1T26_PT-1.pdf",
+        "page": 4,
+        "section": "Prejuizo Liquido (prejuizo de R$ 555,0 mm)",
+        "quote": "A CSN registrou Prejuizo Liquido de R$ 555,0 milhoes no 1T26"
+      }
+    },
+    {
+      "key": "capex",
+      "value": 1125.6,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "ifrs",
+      "provenance": {
+        "document": "CSN_1T26_PT-1.pdf",
+        "page": 8,
+        "section": "Investimentos",
+        "quote": "No 1T26, os investimentos totalizaram R$ 1.125,6 milhoes"
+      }
+    },
+    {
+      "key": "gross_debt",
+      "value": 50435129.0,
+      "currency": "BRL",
+      "scale": "thousands",
+      "period": "1T26",
+      "accounting_basis": "ifrs",
+      "provenance": {
+        "document": "CSN_ITR-1T26.pdf",
+        "page": 83,
+        "section": "14.e Gestao de Capital",
+        "quote": "Emprestimos e financiamentos (capital terceiros) 50.435.129"
+      }
+    },
+    {
+      "key": "cash",
+      "value": 12822834.0,
+      "currency": "BRL",
+      "scale": "thousands",
+      "period": "1T26",
+      "accounting_basis": "ifrs",
+      "provenance": {
+        "document": "CSN_ITR-1T26.pdf",
+        "page": 12,
+        "section": "Balanco Patrimonial Ativo (consolidado)",
+        "quote": "1.01.01 Caixa e Equivalentes de Caixa 12.822.834"
+      }
+    },
+    {
+      "key": "equity",
+      "value": 15894283.0,
+      "currency": "BRL",
+      "scale": "thousands",
+      "period": "1T26",
+      "accounting_basis": "ifrs",
+      "provenance": {
+        "document": "CSN_ITR-1T26.pdf",
+        "page": 13,
+        "section": "Balanco Patrimonial Passivo (consolidado)",
+        "quote": "2.03 Patrimonio Liquido Consolidado 15.894.283"
+      }
+    }
+  ],
+  "reported_metrics": [
+    {
+      "key": "net_debt_to_ebitda",
+      "value": 3.36,
+      "period": "1T26",
+      "accounting_basis": "managerial_proportional",
+      "definition_note": "Divida Liquida Ajustada / EBITDA UDM. A divida liquida considera 37,49% da MRS e exclui Forfaiting/Risco Sacado (nota 3, p.3); o EBITDA UDM inclui o EBITDA do Grupo Tora e as acoes da Usiminas (nota 4, p.7). Base gerencial: nao reconstruivel a partir do PL/EBITDA do IFRS.",
+      "provenance": {
+        "document": "CSN_1T26_PT-1.pdf",
+        "page": 2,
+        "section": "Destaques -- alavancagem",
+        "quote": "o indicador divida liquida/EBITDA UDM atingiu 3,36x no periodo"
+      }
+    }
+  ],
+  "estimates": [
+    {
+      "key": "ebitda",
+      "low": 11900.0,
+      "high": 12200.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "LTM_1T26",
+      "accounting_basis": "managerial_proportional",
+      "derivation": "Implicito da relacao reportada: Divida Liquida Ajustada 40.505,0 / alavancagem 3,36x = 12.055 mm. Cross-check grosseiro: 4x o EBITDA Ajustado trimestral de 2.646,0 = 10.584 mm (subestima, pois o UDM inclui Tora e Usiminas e trimestres nao sazonais mais fortes). Intervalo 11.900-12.200.",
+      "why_not_reported": "o release publica apenas o EBITDA Ajustado trimestral (2.646,0) e a alavancagem 3,36x; o EBITDA UDM nao aparece como numero isolado."
+    }
+  ],
+  "instruments": [],
+  "covenants": [
+    {
+      "id": "leverage_acceleration",
+      "creditor": "Diversos (contratos de divida da Companhia)",
+      "metric_key": "net_debt_to_ebitda",
+      "operator": ">",
+      "threshold": null,
+      "threshold_note": "ITR nota 13 (Covenants), p.70: os contratos preveem 'ter o vencimento antecipado decretado caso o indicador de divida liquida sobre o EBITDA atinja os patamares previstos em referidos contratos' -- o patamar NAO e divulgado. A Companhia declara-se adimplente.",
+      "accounting_basis": "managerial_proportional",
+      "test_frequency": "quarterly",
+      "debt_scope_mm": null,
+      "status": "compliant",
+      "waiver_note": null,
+      "provenance": {
+        "document": "CSN_ITR-1T26.pdf",
+        "page": 70,
+        "section": "Nota 13 - Covenants",
+        "quote": "ter o vencimento antecipado decretado caso o indicador de divida liquida sobre o EBITDA atinja os patamares previstos em referidos contratos"
+      }
+    }
+  ],
+  "triggers": [
+    {
+      "id": "T1",
+      "kind": "metric",
+      "description": "alavancagem gerencial DL/EBITDA acima de 3,75x (saindo da faixa atual de 3,36x)",
+      "severity": "high",
+      "action_if_fired": "rever para vies negativo / Passar; deleveraging projetado nao se materializou",
+      "metric_key": "net_debt_to_ebitda",
+      "operator": ">",
+      "threshold": 3.75,
+      "accounting_basis": "managerial_proportional",
+      "external_ref": null,
+      "search_terms": []
+    },
+    {
+      "id": "T2",
+      "kind": "event",
+      "description": "plano de venda de ativos e emprestimo-ponte de US$ 1,2 bi nao concretizados ou revertidos",
+      "severity": "high",
+      "action_if_fired": "refinanciamento do muro de vencimentos passa a depender so de mercado aberto; reavaliar liquidez",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "CSN venda de ativos 2026",
+        "CSN emprestimo ponte US$ 1,2 bilhao",
+        "CSN cimentos colateral emprestimo",
+        "CSN plano de gestao de passivos"
+      ]
+    },
+    {
+      "id": "T3",
+      "kind": "event",
+      "description": "acao negativa de rating da CSN (Fitch / Moody's / S&P / escala nacional)",
+      "severity": "high",
+      "action_if_fired": "reprecificar o spread exigido",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "CSN rating Fitch",
+        "CSN Moody's rebaixamento",
+        "CSN S&P rating",
+        "CSN rating escala nacional perspectiva"
+      ]
+    },
+    {
+      "id": "T4",
+      "kind": "event",
+      "description": "expansao de divida em substancia economica fora de 'emprestimos': novos pre-pagamentos de minerio, risco sacado/forfaiting e passivos de contrato",
+      "severity": "medium",
+      "action_if_fired": "ajustar a alavancagem economica; T1 pode disparar antes de aparecer no indicador reportado",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "CSN pre-pagamento minerio de ferro",
+        "CSN risco sacado forfaiting",
+        "CSN passivos de contrato",
+        "CSN antecipacao de recebiveis exportacao"
+      ]
+    },
+    {
+      "id": "T5",
+      "kind": "metric",
+      "description": "cobertura de juros de caixa abaixo de 2,0x",
+      "severity": "medium",
+      "action_if_fired": "compressao de cobertura; investigar custo de rolagem da divida",
+      "metric_key": "cash_interest_coverage",
+      "operator": "<",
+      "threshold": 2.0,
+      "accounting_basis": "managerial_proportional",
+      "external_ref": null,
+      "search_terms": []
+    },
+    {
+      "id": "T6",
+      "kind": "event",
+      "description": "choque na siderurgia: importados, antidumping revertido ou tarifas dos EUA (Section 232)",
+      "severity": "medium",
+      "action_if_fired": "rever EBITDA da siderurgia (margem ja em 7,0%); pressao sobre EBITDA consolidado e alavancagem",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "aco importado Brasil antidumping",
+        "tarifa aco EUA Section 232",
+        "CSN siderurgia margem importados",
+        "cota importacao aco Brasil"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "rank": 1,
+      "title": "Alavancagem economica subestimada -- divida em substancia (pre-pagamento de minerio, risco sacado, passivos de contrato)",
+      "severity": "high",
+      "probability": "medium-high",
+      "trigger_ids": [
+        "T1",
+        "T4"
+      ],
+      "mitigants": [
+        "parte do pre-pagamento foi liquidada no periodo (nota 13 do ITR)",
+        "caixa e equivalentes de R$ 12,8 bi mais aplicacoes",
+        "alavancagem gerencial em queda no trimestre (3,48x -> 3,36x)"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Muro de vencimentos e refinanciamento contra FCF negativo",
+      "severity": "high",
+      "probability": "medium",
+      "trigger_ids": [
+        "T2",
+        "T3",
+        "T5"
+      ],
+      "mitigants": [
+        "emprestimo-ponte de US$ 1,2 bi (abr/26) e plano de venda de ativos anunciado em 15/01/2026",
+        "caixa + aplicacoes ~R$ 13,4 bi cobrem os vencimentos de 2026 (~R$ 7,6 bi, nota 13.b)",
+        "alongamento de prazo em curso via mercado de capitais"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Subordinacao estrutural do holding frente a CSN Mineracao (CMIN3) e CSN Cimentos",
+      "severity": "high",
+      "probability": "high",
+      "trigger_ids": [
+        "T3"
+      ],
+      "mitigants": [
+        "fluxo de dividendos das controladas para o holding",
+        "possivel garantia real na emissao -- a confirmar na escritura"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Ciclicidade siderurgica e pressao de importados (margem EBITDA da siderurgia em 7,0%)",
+      "severity": "medium",
+      "probability": "medium-high",
+      "trigger_ids": [
+        "T6"
+      ],
+      "mitigants": [
+        "diversificacao: margens de mineracao 43,1% e cimento 31,2% amortecem o consolidado",
+        "medidas antidumping/protetivas em curso no Brasil",
+        "marco ja mostrou recuperacao (49% das vendas do trimestre)"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Exposicao cambial da divida em dolar",
+      "severity": "medium",
+      "probability": "medium",
+      "trigger_ids": [
+        "T1"
+      ],
+      "mitigants": [
+        "hedge accounting correlaciona exportacoes em US$ com vencimentos da divida em US$",
+        "valorizacao do BRL reduziu a divida em dolar no 1T26",
+        "exposicao cambial liquida negativa de apenas US$ 511,7 mm"
+      ]
+    }
+  ],
+  "data_gaps": [
+    {
+      "item": "Escritura das debentures do holding CSN (codigo B3, serie, garantia, spread, covenants por instrumento, vencimento antecipado/cross-default, enquadramento na Lei 12.431)",
+      "why_it_matters": "define senioridade, garantia e gatilhos contratuais; sem isso nao ha analise instrumento-a-instrumento nem comparacao tributaria PF/PJ. As debentures do holding constam apenas de forma agregada (nota 13, e swap CDI x IPCA de ~R$ 2,0 bi nocional, venc. 2030-2039, nota 14.c)",
+      "blocking": true,
+      "missing_keys": []
+    },
+    {
+      "item": "Preco/spread das debentures da CSN no mercado secundario",
+      "why_it_matters": "converte 'spread que eu exigiria' em 'o spread atual compensa' -- sao perguntas diferentes e a segunda nao tem resposta sem preco",
+      "blocking": true,
+      "missing_keys": []
+    },
+    {
+      "item": "short_term_debt (divida de curto prazo) verificavel",
+      "why_it_matters": "no balanco do ITR a linha circulante chama-se 'Emprestimos e Financiamentos' (R$ 9.075,6 mm, conta 2.01.04, p.13), indistinguivel da de longo prazo pelo verificador de rotulo por linha; a tabela de endividamento do release e imagem. Impede o indice caixa/divida CP e a participacao de CP na divida bruta.",
+      "blocking": false,
+      "missing_keys": [
+        "short_term_debt"
+      ]
+    },
+    {
+      "item": "EBITDA UDM (12 meses) gerencial como numero isolado",
+      "why_it_matters": "o release publica so o EBITDA Ajustado trimestral (R$ 2.646 mm) e a alavancagem 3,36x; o EBITDA UDM (implicito ~R$ 12,1 bi) nao vem como numero, impedindo recompor DL/EBITDA a partir de componentes de mesma base",
+      "blocking": false,
+      "missing_keys": [
+        "ebitda@LTM_1T26"
+      ]
+    },
+    {
+      "item": "interest_expense (juros e encargos sobre emprestimos) verificavel",
+      "why_it_matters": "a nota 28 (p.101) traz 'Emprestimos e financiamentos - moeda estrangeira/nacional' (R$ 497,1 mm + R$ 563,0 mm = R$ 1.060,1 mm), rotulo que o verificador le como divida bruta, nao como juros; impede a cobertura de caixa via metrics.py",
+      "blocking": false,
+      "missing_keys": [
+        "interest_expense"
+      ]
+    },
+    {
+      "item": "CNPJ do emissor",
+      "why_it_matters": "chave canonica para o modulo de sentimento; nao consta nos documentos-fonte lidos e nao deve ser inventado (o validador confere o digito verificador)",
+      "blocking": false,
+      "missing_keys": []
+    },
+    {
+      "item": "EBITDA e D&A em base IFRS pura e divida liquida IFRS",
+      "why_it_matters": "permitiria recompor alavancagem e cobertura em base societaria, evitando misturar EBITDA gerencial com PL do IFRS -- exatamente o erro que o esquema existe para impedir",
+      "blocking": false,
+      "missing_keys": []
+    }
+  ],
+  "opinion": {
+    "decision": "conditional",
+    "conditions": [
+      "Obter a escritura das debentures do holding CSN: codigo/serie, garantia (real/quirografaria/fidejussoria), covenants por instrumento, vencimento antecipado/cross-default e enquadramento na Lei 12.431.",
+      "Confirmar preco/spread no secundario; so entao afirmar se o carrego compensa.",
+      "Exigir spread de holding unsecured (secao 7); ampliar 50-100 bps se a emissao for estruturalmente subordinada a CMIN3/Cimentos ou sem garantia real.",
+      "Confirmar a conclusao do emprestimo-ponte de US$ 1,2 bi e a evolucao do plano de venda de ativos antes de assumir a desalavancagem projetada.",
+      "Reavaliar a alavancagem tratando pre-pagamento de minerio, risco sacado e passivos de contrato como divida economica."
+    ],
+    "implied_rating": "A(bra)",
+    "rating_scale": "brazilian national",
+    "rating_bias": "negative",
+    "public_rating": null,
+    "confidence": "medium",
+    "required_spread": [
+      {
+        "index": "CDI",
+        "tenor_years": 5.0,
+        "min_spread_bps": 180.0,
+        "max_spread_bps": 300.0,
+        "benchmark_note": "holding CSN unsecured; ampliar 50-100 bps se subordinada a CMIN3/Cimentos ou sem garantia real"
+      },
+      {
+        "index": "IPCA",
+        "tenor_years": 7.0,
+        "min_spread_bps": 200.0,
+        "max_spread_bps": 340.0,
+        "benchmark_note": "vs NTN-B de prazo equivalente; holding unsecured, incentivada (a confirmar)"
+      }
+    ],
+    "thesis": "A CSN e um grupo alavancado e ciclico (siderurgia, mineracao, cimento e logistica), nao uma transmissora -- a tolerancia de 3,5-4,0x contra RAP contratada nao se aplica. A alavancagem manchete de 3,36x e gerencial: Divida Liquida Ajustada (com 37,49% da MRS, ex-risco sacado) sobre EBITDA UDM (incluindo Tora e Usiminas). Em base IFRS a divida bruta e de R$ 50,4 bi contra PL de R$ 15,9 bi, e ha ~R$ 14,3 bi de passivos de contrato (pre-pagamento de minerio) e ~R$ 2,4 bi de risco sacado que sao divida em substancia economica fora do indicador reportado. O 1T26 trouxe prejuizo de R$ 555 mm e FCF negativo de R$ 1,6 bi, com muro de vencimentos de ~R$ 7,6 bi em 2026 e ~R$ 27 bi ate 2028, endereçado com emprestimo-ponte de US$ 1,2 bi e plano de venda de ativos ainda por concretizar. O ativo de mineracao/cimento/logistica e forte e a alavancagem gerencial esta caindo, mas o debenturista do holding e estruturalmente subordinado a CMIN e a Cimentos. A recomendacao depende de garantia, senioridade e spread.",
+    "bear_case": "O caso a favor de investir sem ressalva: grupo diversificado, alavancagem gerencial em queda (3,48x -> 3,36x), caixa de R$ 12,8 bi cobrindo o curto prazo, mineracao de baixo custo (C1 US$ 23,1/t) e cimento em recorde historico, com liability management ativo e hedge cambial natural das exportacoes. Perde porque: (i) a alavancagem economica verdadeira e maior que 3,36x quando se somam pre-pagamento de minerio, risco sacado e passivos de contrato -- a base gerencial e desenhada para favorecer; (ii) o FCF e negativo e o refinanciamento de ~R$ 27 bi em tres anos depende de mercado aberto e de venda de ativos ainda nao concretizada -- liquidez mata mais rapido que alavancagem; (iii) o debenturista do holding e subordinado as controladas listadas; (iv) sem escritura e sem preco de secundario nao ha como afirmar que o carrego paga esses riscos, e o meu upside como credor esta limitado a receber de volta."
+  }
+}

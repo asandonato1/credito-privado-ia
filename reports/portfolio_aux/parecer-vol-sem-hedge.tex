@@ -1,0 +1,241 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{verdeok}{HTML}{1B7F3B}
+\definecolor{vermelhoruim}{HTML}{A32020}
+\definecolor{amarelocond}{HTML}{9A6700}
+\definecolor{cinzaescuro}{HTML}{5A5A5A}
+\definecolor{cinza}{HTML}{F2F2F2}
+\definecolor{linha}{HTML}{555555}
+
+\newcolumntype{R}{>{\raggedleft\arraybackslash}p{2.0cm}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\renewcommand{\arraystretch}{1.25}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{linha}Book de volatilidade — long gamma delta-neutro}
+\fancyhead[R]{\small\color{linha}2026-07-09}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\metodologia}[1]{\begin{quote}\small\itshape\color{linha}#1\end{quote}}
+
+
+\begin{document}
+
+\begin{center}
+
+{\LARGE\bfseries Ader\^encia ao Mandato}\\[0.3em]
+
+{\large Book de volatilidade — long gamma delta-neutro}\\[0.8em]
+
+\end{center}
+
+\begin{center}\begin{tabular}{@{}ll@{}}\toprule
+
+Data-base & 2026-07-09 \\
+
+Estrat\'egia & \texttt{long\_vol\_delta\_hedged} \\
+
+Patrim\^onio l\'iquido & 100.000 USD \\
+
+Exposi\c{c}\~ao bruta & 5.634 (5,6\% do PL) \\
+
+Exposi\c{c}\~ao l\'iquida & 5.634 \\
+
+Caixa & 61.000 \\
+
+\bottomrule\end{tabular}\end{center}
+
+\metodologia{Caixa n\~ao entra na exposi\c{c}\~ao bruta: cont\'a-lo inflaria a alavancagem e diluiria toda concentra\c{c}\~ao. Todo valor deste parecer \'e recalculado por \texttt{portfolio/checks.py} a partir das posi\c{c}\~oes; o modelo de linguagem n\~ao decide se um limite foi violado, e n\~ao redige n\'umeros.}
+
+\section*{1. Veredito}
+
+\begin{center}
+
+{\Large\bfseries\color{vermelhoruim} N\~AO ADERENTE}
+
+\end{center}
+
+\begin{center}\begin{tabular}{@{}lr@{}}\toprule
+
+{\color{vermelhoruim}\textbf{violacao}} & 1 regra(s) \\
+
+{\color{cinzaescuro}\textbf{nao avaliavel}} & 2 regra(s) \\
+
+{\color{amarelocond}\textbf{atencao}} & 1 regra(s) \\
+
+{\color{verdeok}\textbf{cumpre}} & 6 regra(s) \\
+
+\bottomrule\end{tabular}\end{center}
+
+\textbf{2 regra(s) n\~ao foram avaliadas por falta de dado.} Uma regra sem insumo n\~ao \'e uma regra cumprida. Ver se\c{c}\~ao 5.
+
+\section*{2. O que a carteira tem, de fato}
+
+\subsection*{2a. Unidades de risco --- o que se move junto}
+
+\begin{longtable}{@{}L{4.0cm}RRRL{5.4cm}@{}}\toprule
+
+\textbf{Unidade} & \textbf{Bruto} & \textbf{L\'iquido} & \textbf{\% bruto} & \textbf{Instrumentos} \\ \midrule \endhead
+
+SPCX & 5.634 & 5.634 & 100,0\% & {\small SPCX 4x C60} \\
+
+\bottomrule\end{longtable}
+
+\subsection*{2b. Concentra\c{c}\~ao por nome}
+
+\begin{center}\begin{tabular}{@{}L{5.0cm}RR@{}}\toprule
+
+\textbf{Emissor} & \textbf{Exposi\c{c}\~ao} & \textbf{\% bruto} \\ \midrule
+
+SPCX & 5.634 & 100,0\% \\
+
+\bottomrule\end{tabular}\end{center}
+
+\subsection*{2c. Concentra\c{c}\~ao por fator}
+
+\begin{longtable}{@{}L{5.2cm}L{2.4cm}RL{5.0cm}@{}}\toprule
+
+\textbf{Fator} & \textbf{Tipo} & \textbf{\% bruto} & \textbf{Emissores} \\ \midrule \endhead
+
+\texttt{\small CONSTRUCAO\_CIVIL} & {\small setorial} & 5,6\% & {\small SPCX} \\
+
+\bottomrule\end{longtable}
+
+\metodologia{Um emissor exposto a dois fatores conta \textbf{inteiro} em cada um. Nada \'e rateado: se o TCU decidir contra a RBSE, a posi\c{c}\~ao inteira se move, n\~ao metade dela. Por isso as exposi\c{c}\~oes somam mais que o livro --- s\~ao lentes sobre o mesmo capital, n\~ao fatias dele. Fatores macro (CDI, IPCA) vêm do indexador de cada papel, nunca de uma etiqueta no emissor.}
+
+\section*{3. Confronto com o mandato}
+
+\subsection*{3a. Viola\c{c}\~oes}
+
+\begin{longtable}{@{}L{5.0cm}L{3.4cm}RRL{4.0cm}@{}}\toprule
+
+\textbf{Regra} & \textbf{Sujeito} & \textbf{Observado} & \textbf{Limite} & \textbf{Nota} \\ \midrule \endhead
+
+\texttt{\small strategy.net\_delta\_band} & {\small carteira} & +41,9\% & +5,0\% & {\small delta liquido fora da banda: o book nao esta hedgeado, esta direcional} \\
+
+\bottomrule\end{longtable}
+
+\subsection*{3b. Margem fina}
+
+\begin{longtable}{@{}L{5.0cm}L{3.4cm}RRL{4.0cm}@{}}\toprule
+
+\textbf{Regra} & \textbf{Sujeito} & \textbf{Observado} & \textbf{Limite} & \textbf{Nota} \\ \midrule \endhead
+
+\texttt{\small concentration.max\_per\_risk\_unit} & {\small SPCX} & 100,0\% & 100,0\% & {\small dentro do limite, margem fina} \\
+
+\bottomrule\end{longtable}
+
+\subsection*{3c. Regras cumpridas}
+
+\begin{longtable}{@{}L{5.0cm}L{3.4cm}RRL{4.0cm}@{}}\toprule
+
+\textbf{Regra} & \textbf{Sujeito} & \textbf{Observado} & \textbf{Limite} & \textbf{Nota} \\ \midrule \endhead
+
+\texttt{\small concentration.max\_per\_factor} & {\small CONSTRUCAO\_CIVIL} & 5,6\% & 100,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_issuer} & {\small SPCX} & 5,6\% & 100,0\% & {\small } \\
+
+\texttt{\small risk.max\_gross\_leverage} & {\small carteira} & 5,6\% & 150,0\% & {\small } \\
+
+\texttt{\small risk.min\_excess\_liquidity} & {\small carteira} & 38,0\% & 10,0\% & {\small } \\
+
+\texttt{\small strategy.max\_theta\_burn} & {\small carteira} & 0,1\% & 0,2\% & {\small } \\
+
+\texttt{\small strategy.vega} & {\small carteira} & 3.120 & 0 & {\small } \\
+
+\bottomrule\end{longtable}
+
+\section*{4. A estrat\'egia como invariante}
+
+O mandato declara \texttt{long\_vol\_delta\_hedged}. Isso n\~ao \'e um r\'otulo: \'e um conjunto de propriedades que o Python testa.
+
+\begin{center}\begin{tabular}{@{}L{5.6cm}RRL{2.6cm}@{}}\toprule
+
+\textbf{Invariante} & \textbf{Observado} & \textbf{Limite} & \textbf{Veredito} \\ \midrule
+
+\texttt{\small strategy.net\_delta\_band} & +41,9\% & +5,0\% & {\color{vermelhoruim} violacao} \\
+
+\texttt{\small strategy.max\_theta\_burn} & 0,1\% & 0,2\% & {\color{verdeok} cumpre} \\
+
+\texttt{\small strategy.vega} & 3.120 & 0 & {\color{verdeok} cumpre} \\
+
+\bottomrule\end{tabular}\end{center}
+
+\metodologia{As duas invariantes s\~ao independentes. Retire o hedge de um book long vol e o vega segue positivo --- ele \textbf{continua} comprado em volatilidade --- enquanto o delta l\'iquido sai da banda e o book vira direcional. Um r\'otulo n\~ao distingue os dois casos; a aritm\'etica sim. Gregas s\'o s\~ao somadas se \textbf{toda} perna as informar: se uma n\~ao informa delta, o delta do livro \'e desconhecido, n\~ao a soma das outras.}
+
+\section*{5. O que n\~ao foi poss\'ivel avaliar}
+
+Uma regra sem insumo \textbf{n\~ao \'e uma regra cumprida}. Aprovar por omiss\~ao \'e o modo de falha que este pipeline existe para impedir.
+
+\begin{longtable}{@{}L{4.8cm}L{2.6cm}L{3.0cm}L{5.0cm}@{}}\toprule
+
+\textbf{Regra} & \textbf{Escopo} & \textbf{Falta} & \textbf{Por que importa} \\ \midrule \endhead
+
+\texttt{\small drawdown.max\_drawdown} & serie & {\small\ttfamily NavSeries} & {\small falta: NavSeries} \\
+
+\texttt{\small governance.breach\_origin} & retrato & {\small\ttfamily previous\_positions} & {\small 1 violacao(oes): sem o retrato anterior nao se distingue violacao passiva (prazo de cura de 5 dias) de ativa (vedada)} \\
+
+\bottomrule\end{longtable}
+
+\textbf{Insumos que destravariam este parecer:} \texttt{NavSeries, previous\_positions}.
+
+\section*{6. Tese}
+
+Long gamma em SPCX financiado por theta, com o delta neutralizado pela venda da acao. A tese e sobre a volatilidade realizada superar a implicita, e nao sobre a direcao do papel.
+
+\section*{7. Rebalanceamento}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em]
+
+\item rehedge diario do delta ao fechamento
+
+\end{itemize}
+
+\section*{8. Argumento contra a pr\'opria conclus\~ao}
+
+Se a vol realizada ficar abaixo da implicita, o theta consome a posicao sem que o gamma pague. O hedge diario ainda gera custo de transacao que nenhuma grega captura.
+
+\clearpage
+
+\section*{Ap\^endice A --- Posi\c{c}\~oes}
+
+\begin{longtable}{@{}L{3.2cm}L{1.2cm}RL{1.2cm}RL{2.0cm}L{1.6cm}@{}}\toprule
+
+\textbf{Instrumento} & \textbf{Tipo} & \textbf{Valor} & \textbf{\'Indice} & \textbf{Dur.} & \textbf{Rating} & \textbf{12.431} \\ \midrule \endhead
+
+{\small SPCX 4x C60} & OPT & 5.634 & --- & --- & {\small ---} & \textbf{?} \\
+
+{\small USD} & CASH & 61.000 & --- & --- & {\small ---} & \textbf{?} \\
+
+\bottomrule\end{longtable}
+
+\section*{Ap\^endice B --- Etiquetagem de fatores}
+
+O \'unico ponto do parecer onde entra julgamento do analista. Os identificadores v\^em de um registro fechado (\texttt{portfolio/factors.py}); um id inventado \'e recusado.
+
+\textbf{SPCX} (\texttt{\small slug:spcx})
+
+\texttt{\small CONSTRUCAO\_CIVIL}
+
+Subjacente unico. Fator setorial e o do proprio ativo; o trade e sobre volatilidade, nao sobre direcao do setor.
+
+\metodologia{A etiqueta \'e a entrada que sustenta tudo: a aritm\'etica a jusante s\'o vale o que ela vale. Se uma viola\c{c}\~ao depende de uma etiqueta incerta, diga qual, e diga que remov\^e-la derruba a exposi\c{c}\~ao abaixo do limite.}
+
+\end{document}

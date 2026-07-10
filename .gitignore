@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editor / IDE (config de maquina: aponta para o env flab local)
+.vscode/
+
+# Artefatos de build LaTeX (o entregavel e o .tex; o PDF e regeravel)
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Dumps regeneraveis do pipeline de credito
+#   schema:  python -m credit.ingest --print-schema > creditopinion.schema.json
+#   exemplo: python -m credit.ingest --dump-example <out.json>
+creditopinion.schema.json
+reports/*_aux/_example.json

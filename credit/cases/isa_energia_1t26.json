@@ -1,0 +1,578 @@
+{
+  "schema_version": "1.0",
+  "issuer": {
+    "cnpj": null,
+    "legal_name": "ISA Energia Brasil S.A.",
+    "aliases": [
+      "ISA CTEEP",
+      "CTEEP",
+      "Companhia de Transmissao de Energia Eletrica Paulista",
+      "Transmissao Paulista"
+    ],
+    "tickers": [
+      "ISAE3",
+      "ISAE4",
+      "TRPL3",
+      "TRPL4"
+    ],
+    "sector": "Transmissao de energia eletrica"
+  },
+  "as_of": "2026-03-31",
+  "reference_period": "1T26",
+  "source_documents": [
+    "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)"
+  ],
+  "primary_basis": "regulatory",
+  "facts": [
+    {
+      "key": "revenue",
+      "value": 1226.3,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 2,
+        "section": "Indicadores",
+        "quote": null
+      }
+    },
+    {
+      "key": "ebitda",
+      "value": 1021.2,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 2,
+        "section": "Indicadores",
+        "quote": null
+      }
+    },
+    {
+      "key": "net_income",
+      "value": 357.7,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 2,
+        "section": "Indicadores",
+        "quote": null
+      }
+    },
+    {
+      "key": "net_debt",
+      "value": 15377.1,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 17,
+        "section": "Endividamento",
+        "quote": null
+      }
+    },
+    {
+      "key": "gross_debt",
+      "value": 16297.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 17,
+        "section": "Endividamento",
+        "quote": null
+      }
+    },
+    {
+      "key": "cash",
+      "value": 1309.1,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 17,
+        "section": "Endividamento",
+        "quote": null
+      }
+    },
+    {
+      "key": "short_term_debt",
+      "value": 408.6,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 17,
+        "section": "Endividamento",
+        "quote": null
+      }
+    },
+    {
+      "key": "net_financial_expense",
+      "value": 482.9,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 12,
+        "section": "Resultado financeiro",
+        "quote": null
+      }
+    },
+    {
+      "key": "interest_expense",
+      "value": 381.8,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 12,
+        "section": "Resultado financeiro",
+        "quote": null
+      }
+    },
+    {
+      "key": "net_debt",
+      "value": 12119.7,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T25",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 2,
+        "section": "Indicadores",
+        "quote": null
+      }
+    },
+    {
+      "key": "ebitda",
+      "value": 923.3,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T25",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 2,
+        "section": "Indicadores",
+        "quote": null
+      }
+    },
+    {
+      "key": "net_financial_expense",
+      "value": 351.4,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T25",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 12,
+        "section": "Resultado financeiro",
+        "quote": null
+      }
+    },
+    {
+      "key": "net_debt",
+      "value": 16815.9,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "managerial_covenant",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 42,
+        "section": "Anexo VII",
+        "quote": null
+      }
+    },
+    {
+      "key": "ebitda",
+      "value": 4523.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "LTM_1T26",
+      "accounting_basis": "managerial_covenant",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 42,
+        "section": "Anexo VII",
+        "quote": null
+      }
+    },
+    {
+      "key": "equity",
+      "value": 21815.7,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "managerial_covenant",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 42,
+        "section": "Anexo VII",
+        "quote": null
+      }
+    }
+  ],
+  "reported_metrics": [
+    {
+      "key": "net_debt_to_ebitda",
+      "value": 3.72,
+      "period": "1T26",
+      "accounting_basis": "managerial_covenant",
+      "definition_note": "metodologia dos contratos BNDES: consolidacao proporcional das JVs no EBITDA 12m; apuracao em 31/03/2026",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 42,
+        "section": "Anexo VII",
+        "quote": null
+      }
+    }
+  ],
+  "estimates": [
+    {
+      "key": "ebitda",
+      "low": 3900.0,
+      "high": 4000.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "LTM_1T26",
+      "accounting_basis": "regulatory",
+      "derivation": "1T26 = 1.021,2; serie trimestral de 2025 na casa de 920-1.000; anualizacao conservadora com a trajetoria de +10,6% a/a.",
+      "why_not_reported": "release publica apenas EBITDA trimestral e o 12m gerencial"
+    }
+  ],
+  "instruments": [
+    {
+      "code": "TRPLA3",
+      "isin": null,
+      "issue_number": null,
+      "series": null,
+      "amount_mm": null,
+      "index": null,
+      "spread_bps": null,
+      "benchmark": null,
+      "benchmark_spread_bps": null,
+      "maturity": null,
+      "tenor_years": null,
+      "amortization": null,
+      "guarantee": "unknown",
+      "incentivada_12431": null,
+      "covenant_ids": []
+    },
+    {
+      "code": null,
+      "isin": null,
+      "issue_number": 21,
+      "series": 3,
+      "amount_mm": 2290.0,
+      "index": "CDI",
+      "spread_bps": 84.0,
+      "benchmark": null,
+      "benchmark_spread_bps": null,
+      "maturity": null,
+      "tenor_years": 9.0,
+      "amortization": null,
+      "guarantee": "unknown",
+      "incentivada_12431": null,
+      "covenant_ids": []
+    },
+    {
+      "code": null,
+      "isin": null,
+      "issue_number": 22,
+      "series": null,
+      "amount_mm": 1000.0,
+      "index": "IPCA",
+      "spread_bps": 646.0,
+      "benchmark": "NTN-B 2040",
+      "benchmark_spread_bps": -87.0,
+      "maturity": null,
+      "tenor_years": 15.0,
+      "amortization": null,
+      "guarantee": "unknown",
+      "incentivada_12431": true,
+      "covenant_ids": []
+    }
+  ],
+  "covenants": [
+    {
+      "id": "bndes_leverage",
+      "creditor": "BNDES",
+      "metric_key": "net_debt_to_ebitda",
+      "operator": "<=",
+      "threshold": 3.0,
+      "accounting_basis": "managerial_covenant",
+      "test_frequency": "annual",
+      "debt_scope_mm": 669.1,
+      "status": "waived",
+      "waiver_note": "BNDES emitiu carta de abstencao de vencimento antecipado para o exercicio de 2025; 3,63x apurado no 4T25.",
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 42,
+        "section": "Anexo VII",
+        "quote": null
+      }
+    },
+    {
+      "id": "bndes_capital",
+      "creditor": "BNDES",
+      "metric_key": "debt_to_capital",
+      "operator": "<=",
+      "threshold": 0.6,
+      "accounting_basis": "managerial_covenant",
+      "test_frequency": "annual",
+      "debt_scope_mm": 669.1,
+      "status": "compliant",
+      "waiver_note": null,
+      "provenance": {
+        "document": "Earnings Release 1T26 (ISA Energia Brasil, 04/05/2026)",
+        "page": 42,
+        "section": "Anexo VII",
+        "quote": null
+      }
+    }
+  ],
+  "triggers": [
+    {
+      "id": "T1",
+      "kind": "metric",
+      "description": "alavancagem gerencial acima de 4,0x de forma sustentada",
+      "severity": "medium",
+      "action_if_fired": "rever para vies AA+; Passar",
+      "metric_key": "net_debt_to_ebitda",
+      "operator": ">",
+      "threshold": 4.0,
+      "accounting_basis": "managerial_covenant",
+      "external_ref": null,
+      "search_terms": []
+    },
+    {
+      "id": "T2",
+      "kind": "event",
+      "description": "nao-renovacao do waiver do BNDES para o exercicio 2026",
+      "severity": "medium",
+      "action_if_fired": "reavaliar; quebra deixa de ser tecnica",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "BNDES waiver ISA Energia",
+        "abstencao vencimento antecipado",
+        "covenant BNDES transmissao"
+      ]
+    },
+    {
+      "id": "T3",
+      "kind": "event",
+      "description": "decisao adversa do TCU sobre metodologia da RBSE",
+      "severity": "high",
+      "action_if_fired": "reavaliacao de rating",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": "TC 012.715/2017-4",
+      "search_terms": [
+        "TCU RBSE",
+        "TC 012.715/2017-4",
+        "componente financeiro RBSE",
+        "ANEEL RBSE valoracao"
+      ]
+    },
+    {
+      "id": "T4",
+      "kind": "metric",
+      "description": "cobertura de juros de caixa abaixo de 2,3x",
+      "severity": "medium",
+      "action_if_fired": "alerta de compressao; investigar custo de rolagem",
+      "metric_key": "cash_interest_coverage",
+      "operator": "<",
+      "threshold": 2.3,
+      "accounting_basis": "regulatory",
+      "external_ref": null,
+      "search_terms": []
+    },
+    {
+      "id": "T5",
+      "kind": "event",
+      "description": "atraso >6m na energizacao de Serra Dourada, Itatiaia ou Piraque B3",
+      "severity": "medium",
+      "action_if_fired": "alavancagem no teto por mais tempo; rever T1",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "Serra Dourada energizacao",
+        "Itatiaia transmissao ANEEL",
+        "Piraque bloco 3",
+        "ISA Energia cronograma"
+      ]
+    },
+    {
+      "id": "T6",
+      "kind": "event",
+      "description": "mudanca de perspectiva do rating Fitch AAA(bra)",
+      "severity": "high",
+      "action_if_fired": "reprecificar spread exigido",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "Fitch ISA Energia",
+        "rating AAA(bra) perspectiva",
+        "ISA CTEEP rating"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "rank": 1,
+      "title": "Regulatorio -- RBSE",
+      "severity": "high",
+      "probability": "medium-low",
+      "trigger_ids": [
+        "T3"
+      ],
+      "mitigants": [
+        "discussao administrativa encerrada em jun/2025",
+        "RBSE se extingue em 2028",
+        "receita ex-RBSE cresceu +23,7% a/a (p.9)"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Alavancagem no teto + execucao do CapEx",
+      "severity": "medium",
+      "probability": "medium",
+      "trigger_ids": [
+        "T1",
+        "T2",
+        "T5"
+      ],
+      "mitigants": [
+        "RAP contratada de R$ 913,1 mm a entrar com as energizacoes",
+        "covenant restrito a 4,1% da divida",
+        "waivers historicamente concedidos a transmissoras AAA"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Compressao de cobertura por juros altos",
+      "severity": "medium",
+      "probability": "medium-high",
+      "trigger_ids": [
+        "T4"
+      ],
+      "mitigants": [
+        "66% da divida em IPCA, hedge natural com a RAP",
+        "liability management cortou spread em ~80 bps"
+      ]
+    }
+  ],
+  "data_gaps": [
+    {
+      "item": "Escritura da emissao TRPLA3",
+      "why_it_matters": "define garantia (quirografaria vs. real), cross-default com o BNDES, vencimento antecipado e repactuacao",
+      "blocking": true,
+      "missing_keys": []
+    },
+    {
+      "item": "Indexador e taxa de emissao da TRPLA3",
+      "why_it_matters": "sem isso nao se compara o carrego ao spread exigido",
+      "blocking": true,
+      "missing_keys": []
+    },
+    {
+      "item": "Enquadramento na Lei 12.431 da TRPLA3 e da 21a emissao",
+      "why_it_matters": "a 22a e incentivada (spread negativo vs. NTN-B revela a isencao); para as demais o release nao diz. A isencao de IR para PF muda o retorno liquido e o spread exigido",
+      "blocking": true,
+      "missing_keys": [
+        "incentivada_12431"
+      ]
+    },
+    {
+      "item": "Preco/spread da TRPLA3 no secundario",
+      "why_it_matters": "converte 'spread que eu exigiria' em 'o spread atual compensa'; sao perguntas diferentes",
+      "blocking": true,
+      "missing_keys": []
+    },
+    {
+      "item": "Cronograma de amortizacao por ano",
+      "why_it_matters": "release traz grafico (p.17) nao extraivel em texto",
+      "blocking": false,
+      "missing_keys": []
+    },
+    {
+      "item": "EBITDA 12m consolidado regulatorio",
+      "why_it_matters": "impede calcular a alavancagem consolidada sem estimar",
+      "blocking": false,
+      "missing_keys": []
+    },
+    {
+      "item": "CNPJ do emissor",
+      "why_it_matters": "chave canonica para o modulo de sentimento; nao foi confirmado em fonte primaria e nao deve ser inventado",
+      "blocking": false,
+      "missing_keys": []
+    }
+  ],
+  "opinion": {
+    "decision": "conditional",
+    "conditions": [
+      "obter a escritura da TRPLA3 e confirmar natureza quirografaria e cross-default",
+      "confirmar indexador, taxa e cronograma de amortizacao",
+      "observar spread no secundario acima de ~CDI+0,95% se CDI-linked",
+      "se IPCA+ incentivada: apenas para PF buy-and-hold; PJ tributado = Passar"
+    ],
+    "implied_rating": "AAA(bra)",
+    "rating_scale": "brazilian national",
+    "rating_bias": "at-ceiling",
+    "public_rating": "Fitch AAA(bra), perspectiva estavel (p.17)",
+    "confidence": "medium-high",
+    "required_spread": [
+      {
+        "index": "CDI",
+        "tenor_years": 9.0,
+        "min_spread_bps": 90.0,
+        "max_spread_bps": 110.0,
+        "benchmark_note": null
+      },
+      {
+        "index": "IPCA",
+        "tenor_years": 15.0,
+        "min_spread_bps": -70.0,
+        "max_spread_bps": -50.0,
+        "benchmark_note": "vs NTN-B 2040"
+      }
+    ],
+    "thesis": "Monopolio regulado de transmissao, RAP contratada e indexada ao IPCA ate 2042, margem EBITDA de ~83% e divida 97,5% de longo prazo. O ponto de atencao nao e a qualidade do ativo, e o preco e a alavancagem: 3,72x contra covenant de 3,0x, sob waiver, no pico de um ciclo de CapEx financiado com divida.",
+    "bear_case": "O caso oposto -- investir sem ressalva -- e forte: AAA regulado, liquidez de 3x o curto prazo, alavancagem normal para o setor e no pico contratado do ciclo. Perde porque voce e credor, nao socio: o upside e limitado a receber de volta, e o spread ofertado nao paga premio sobre alavancagem acima do proprio covenant bancario, debentures sem covenant de manutencao, e uma cauda regulatoria (TCU/RBSE) de severidade alta ainda que improvavel."
+  }
+}

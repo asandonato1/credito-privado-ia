@@ -1,0 +1,86 @@
+// ==========================================================================
+// MANDATO — TransBrasil Energia, debenture unica CDI+
+// ==========================================================================
+//
+// Portfolio de NOME UNICO: uma so debenture (mais a arquitetura de pasta que
+// hospeda mandato + parecer). Por isso os tetos de concentracao vao a 100% --
+// um portfolio de um nome nao pode respeitar um teto por emissor menor que
+// 100% sem violar por construcao. Se este virar um fundo de varios nomes,
+// aperte `max_per_issuer`/`max_per_factor` aqui.
+//
+// Edite e revalide com:
+//   python -m portfolio.mandate_io validate portfolio/books/transbrasil/mandato.jsonc
+//
+// PROVISORIO ate a analise de credito: rating e enquadramento na 12.431 estao
+// assumidos por analogia a TRPLA3 (CTEEP/ISA), nao verificados. O agente de
+// credito, quando rodar, confirma ou corrige.
+{
+  "name": "TransBrasil Energia — debenture unica CDI+",
+  "as_of": "2026-07-10",
+  "base_currency": "BRL",
+
+  // Carrego de credito: capturar o spread de uma AAA de transmissao em CDI+.
+  "strategy": "credit_carry",
+
+  // Sem opcoes: gregas irrelevantes.
+  "invariants": {
+    "net_delta_band": null, "min_vega": null, "max_vega": null,
+    "max_gamma_abs": null, "max_theta_burn": null
+  },
+
+  "universe": {
+    // So debenture e caixa. Sem FUT: sendo CDI+, nao ha juro real a hedgear com
+    // DAP, entao `require_hedge_for_indices` fica vazio e FUT nao e exigido.
+    "sec_types": ["BOND", "CASH"],
+    "indices": ["CDI"],
+    "currencies": ["BRL"],
+    "min_rating": "AA-(bra)",       // high grade, como o fundo CDI diversificado
+    "forbid_subordinated": true,
+    "forbid_unrated": true,
+    "min_issue_size_mm": null,
+    "min_position_size": null,
+    "require_hedge_for_indices": [], // CDI+ nao precisa de hedge de indexador
+    "hedge_ratio_band": [0.90, 1.10]
+  },
+
+  "concentration": {
+    // 100%: portfolio de nome unico por construcao (ver cabecalho).
+    "max_per_issuer": 1.00,
+    "max_per_factor": 1.00,
+    "max_per_group": null,
+    "max_per_sector": null,
+    "index_caps": { "CDI": 1.00 },
+    "max_per_risk_unit": null
+  },
+
+  "risk": {
+    // CDI+: duration de TAXA ~0 (o papel reseta). O risco que sobra e o de
+    // spread, abaixo.
+    "duration_band": [0.0, 0.25],
+    // Transmissao emite longo. Ate a analise ler a escritura, a spread duration
+    // do papel e desconhecida e esta regra sai NAO AVALIAVEL -- de proposito:
+    // o unico risco de mercado que sobra nao pode ficar invisivel.
+    "max_spread_duration": 7.0,
+    "max_gross_leverage": null,
+    "min_excess_liquidity": null,
+    // 100% na debenture: sem exigencia de caixa.
+    "min_cash": null
+  },
+
+  "benchmark": {
+    "id": "CDI",
+    "excess_return_target_bps": 150.0,   // CDI + 1,50% a.a. (placeholder editavel)
+    "tracking_error_max_bps": null,
+    "min_information_ratio": null,
+    "window_days": 252
+  },
+
+  "drawdown": { "max_drawdown": null, "target_vol_annual": null },
+
+  "tax": {
+    "investor": "PF",
+    "min_incentivada_share": null       // sem exigencia; enquadramento a verificar
+  },
+
+  "governance": { "cure_days": 5, "rebalance": "monthly", "soft_margin": 0.10 }
+}

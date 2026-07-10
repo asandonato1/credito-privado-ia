@@ -1,0 +1,347 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{verdeok}{HTML}{1B7F3B}
+\definecolor{vermelhoruim}{HTML}{A32020}
+\definecolor{amarelocond}{HTML}{9A6700}
+\definecolor{cinza}{HTML}{F2F2F2}
+\definecolor{linha}{HTML}{555555}
+
+\newcolumntype{R}{>{\raggedleft\arraybackslash}p{2.1cm}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\renewcommand{\arraystretch}{1.25}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{linha}KLBN3\ --- An\'alise de Cr\'edito}
+\fancyhead[R]{\small\color{linha}1T26}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Nota de rodape sem marcador, para o aviso metodologico.
+\newcommand{\metodologia}[1]{\begin{quote}\small\itshape\color{linha}#1\end{quote}}
+
+
+\begin{document}
+
+\begin{center}
+
+{\LARGE\bfseries Klabin S.A.}\\[0.3em]
+
+{\large An\'alise de Cr\'edito --- 1T26}\\[0.8em]
+
+\end{center}
+
+\begin{center}
+
+\begin{tabular}{@{}ll@{}}
+
+\toprule
+
+Data-base & 2026-03-31 \\
+
+CNPJ & \textbf{n\~ao confirmado} \\
+
+Setor & Papel e celulose (integrada: celulose, papeis e embalagens) \\
+
+Tickers & KLBN3, KLBN4, KLBN11 \\
+
+Base cont\'abil prim\'aria & \texttt{ifrs\_adjusted} \\
+
+\bottomrule
+
+\end{tabular}
+
+\end{center}
+
+\metodologia{Fontes: KLABIN\_Release-1T26.pdf; KLABIN\_ITR-1T26.pdf. Todo n\'umero deste parecer provem de um fato verificado contra a p\'agina citada do documento-fonte, ou de um \'indice calculado por \texttt{credit/metrics.py} a partir desses fatos. O modelo de linguagem n\~ao computa quocientes e n\~ao redige n\'umeros.}
+
+\section*{1. Recomenda\c{c}\~ao}
+
+\addcontentsline{toc}{section}{Recomenda\c{c}\~ao}
+
+\begin{center}
+
+\begin{tabular}{@{}>{\columncolor{cinza}}L{4.2cm}L{9.5cm}@{}}
+
+\toprule
+
+\textbf{Decis\~ao} & {\bfseries\color{amarelocond} CONDICIONAL} \\
+
+\textbf{Rating impl\'icito} & AAA(bra) (brazilian national), vi\'es positive \\
+
+\textbf{Rating p\'ublico} & Fitch AAA(bra) / BB+ global, perspectiva revisada para Positiva (mar-26); Moody's AAA.br / Ba1 global, estavel (p.35 do release) \\
+
+\textbf{Confian\c{c}a} & medium-high \\
+
+\bottomrule
+
+\end{tabular}
+
+\end{center}
+
+\textbf{Condi\c{c}\~oes:}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em]
+
+\item Obter a escritura das debentures diretas: numero de emissao, garantia (esperada quirografaria por exclusao na nota 16.5), covenants proprios, cross-default e enquadramento na Lei 12.431
+
+\item Confirmar o enquadramento incentivada (Lei 12.431) da debenture IPCA+ de longo prazo antes de comparar carrego: se incentivada, avaliar apenas para PF buy-and-hold; para PJ o beneficio de IR e reduzido
+
+\item Observar o spread indicativo ANBIMA no secundario acima do minimo exigido (ver required\_spread) para o indexador correspondente
+
+\item Monitorar a manutencao da trajetoria de desalavancagem (DL/EBITDA <= 3,3x) e a nao-expansao do risco sacado
+
+\end{itemize}
+
+\section*{2. Tese}
+
+Klabin e uma produtora integrada de papel e celulose com base florestal propria, portfolio diversificado (celulose de fibra curta/longa/fluff, papel-cartao/containerboard e embalagens) e escala exportadora. O credito e solido para o padrao nacional: AAA(bra)/AAA.br pelas duas agencias, desalavancagem consistente (DL/EBITDA em R\$ de 4,0x para 3,1x em quatro trimestres), liquidez de R\$ 8,9 bi cobrindo \textasciitilde{}3,8x o curto prazo, prazo medio de divida de 85 meses com 93\% em longo prazo, e -- fato relevante e favoravel ao credor -- ausencia de covenants financeiros de manutencao que disparem vencimento antecipado (ITR nota 16.6). O prejuizo de R\$ 497 mm no 1T26 e contabil e nao-caixa, dirigido pela variacao negativa do valor justo dos ativos biologicos (-R\$ 764 mm no EBIT) e pelo resultado financeiro; o EBITDA de R\$ 1,7 bi e a geracao de caixa operacional permanecem positivos. A decisao e condicional porque o credito da EMPRESA e melhor conhecido do que os TERMOS das debentures: sem as escrituras nao se confirma garantia, enquadramento na Lei 12.431 nem o spread de secundario -- e para um titulo de credito e o preco relativo ao risco, nao a qualidade do ativo, que decide.
+
+\section*{3. \'Indices}
+
+\begin{longtable}{@{}L{4.8cm}RL{2.9cm}L{5.2cm}@{}}
+
+\toprule \textbf{M\'etrica} & \textbf{Valor} & \textbf{Base} & \textbf{Conta} \\ \midrule
+
+\endhead
+
+DL/EBITDA [ifrs\_adjusted]$^\dagger$ & 3,226 & {\small\ttfamily ifrs\_adjusted} & {\ttfamily\small 24,702.0 / 7,658.0  [R\$ mm]} \\
+
+DB/EBITDA [ifrs\_adjusted] & 4,386 & {\small\ttfamily ifrs\_adjusted} & {\ttfamily\small 33,587.0 / 7,658.0  [R\$ mm]} \\
+
+DL/(DL+PL)$^\dagger$ & 0,613 & {\small\ttfamily ifrs\_adjusted} & {\ttfamily\small 24,702.0 / (24,702.0 + 15,579.0)  [R\$ mm]} \\
+
+EBITDA/desp.fin.liquida & 2,928 & {\small\ttfamily ifrs\_adjusted} & {\ttfamily\small 1,669.0 / 570.0  [R\$ mm]} \\
+
+EBITDA/juros (ex-var.monetaria) & --- & --- & \textit{\small fato ausente: interest\_expense@1T26[ifrs\_adjusted]} \\
+
+caixa/divida curto prazo & 3,797 & {\small\ttfamily ifrs\_adjusted} & {\ttfamily\small 8,885.0 / 2,340.0  [R\$ mm]} \\
+
+divida CP / divida bruta & 0,070 & {\small\ttfamily ifrs\_adjusted} & {\ttfamily\small 2,340.0 / 33,587.0  [R\$ mm]} \\
+
+\bottomrule\end{longtable}
+
+$^\dagger$ Uma das pernas foi \textbf{derivada}, n\~ao lida: d\'ivida l\'iquida $=$ d\'ivida bruta $-$ caixa, sobre fatos verificados na mesma base. N\~ao \'e a d\'ivida l\'iquida gerencial do emissor: ignora aplica\c{c}\~oes de longo prazo, derivativos atrelados \`a d\'ivida e d\'ivida em subst\^ancia fora da linha de empr\'estimos (risco sacado, pr\'e-pagamento de commodity). \'E um \textbf{piso}.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \texttt{\small DL/EBITDA [ifrs\_adjusted]}: \texttt{\small DERIVADO: gross\_debt@1T26[ifrs\_adjusted] p.126 - cash@1T26[ifrs\_adjusted] p.26}
+
+\item \texttt{\small DL/(DL+PL)}: \texttt{\small DERIVADO: gross\_debt@1T26[ifrs\_adjusted] p.126 - cash@1T26[ifrs\_adjusted] p.26}
+
+\end{itemize}
+
+\section*{3b. Reconcilia\c{c}\~ao --- o \'indice do emissor contra a nossa conta}
+
+\begin{longtable}{@{}L{5.2cm}RRRL{3.4cm}@{}}
+
+\toprule \textbf{\'Indice} & \textbf{Emissor} & \textbf{Nosso} & \textbf{$\Delta$} & \textbf{Veredito} \\ \midrule \endhead
+
+\texttt{\small net\_debt\_to\_ebitda}@1T26 (p.3) & 3,100 & 3,226 & +0,126 & \textbf{\small DIVERGE} \\
+
+\texttt{\small net\_debt\_to\_ebitda}@1T25 (p.3) & 4,000 & --- & --- & \textbf{\small SEM CONTRAPARTE} \\
+
+\bottomrule\end{longtable}
+
+\textbullet\ \texttt{net\_debt\_to\_ebitda}: fora da tolerancia de +/-0.05: INVESTIGAR a definicao do emissor
+
+\textbullet\ \texttt{net\_debt\_to\_ebitda}: so calculamos 1T26[ifrs\_adjusted]
+
+\metodologia{Concord\^ancia dentro do arredondamento prova que os componentes extra\'idos s\~ao os mesmos que o emissor usou --- valida a extra\c{c}\~ao inteira. Diverg\^encia al\'em disso \'e onde se pega uma companhia redefinindo EBITDA.}
+
+\section*{4. Instrumentos}
+
+\begin{longtable}{@{}L{2.0cm}L{1.6cm}RL{1.3cm}RL{2.6cm}L{1.5cm}L{2.0cm}@{}}
+
+\toprule \textbf{C\'odigo} & \textbf{Emiss\~ao} & \textbf{R\$ mm} & \textbf{\'Indice} & \textbf{Taxa} & \textbf{vs. bench.} & \textbf{12.431} & \textbf{Garantia} \\ \midrule \endhead
+
+{\small Debentures IPCA+6,05\% (swap 99,48\% CDI) 2039} & --- & 1.519 & {\small IPCA$\to$CDI} & +605 bps & {\small ---} & \textbf{\small n\~ao estab.} & {\small unknown} \\
+
+{\small Debentures 114,65\% CDI (swap USD+5,40\%) 2029} & --- & --- & {\small CDI} & --- & {\small ---} & \textbf{\small n\~ao estab.} & {\small unknown} \\
+
+\bottomrule\end{longtable}
+
+\section*{5. Covenants}
+
+\textit{Nenhum covenant financeiro identificado nos documentos lidos. Aus\^encia de covenant n\~ao \'e aus\^encia de risco: \'e aus\^encia de gatilho contratual que force a\c{c}\~ao antes da deteriora\c{c}\~ao.}
+
+\section*{6. Riscos}
+
+\textbf{1. Ciclo de preco de celulose e do papel-cartao -- EBITDA medido no ponto do ciclo} --- severidade high, probabilidade medium. Gatilhos: T3, T1.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} Portfolio integrado (celulose, papeis, embalagens) amortece a volatilidade de um unico produto
+
+\item \textit{Mitigante:} Custo caixa competitivo e base florestal propria
+
+\item \textit{Mitigante:} Volume +12\% a/a sustentando receita mesmo com preco/cambio adversos
+
+\end{itemize}
+
+\textbf{2. Cambio de dois lados -- 84\% da divida em moeda estrangeira} --- severidade medium, probabilidade medium. Gatilhos: T3.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} Hedge accounting em quatro programas e swaps convertendo indexadores
+
+\item \textit{Mitigante:} Receita parcialmente dolarizada (exportacoes + celulose precificada em USD) como hedge natural
+
+\item \textit{Mitigante:} Apreciacao do real no 1T26 reduziu a divida bruta em \textasciitilde{}R\$ 1,6 bi (efeito favoravel no balanco)
+
+\end{itemize}
+
+\textbf{3. Capex de expansao e FCF negativo prolongando a alavancagem} --- severidade medium, probabilidade medium. Gatilhos: T6, T1.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} Trajetoria de desalavancagem consistente (4,0x -> 3,1x em R\$ em 12 meses)
+
+\item \textit{Mitigante:} Guidance de capex 2026 (R\$ 3,3 bi) publicado e conhecido, sem surpresa
+
+\item \textit{Mitigante:} Prazo medio da divida de 85 meses e 93\% de longo prazo
+
+\end{itemize}
+
+\textbf{4. Divida em substancia fora da linha de emprestimos (risco sacado \textasciitilde{}R\$ 2,2 bi; pre-pagamentos de exportacao)} --- severidade medium, probabilidade medium-high. Gatilhos: T5.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} Parte ja reconhecida no passivo (fornecedor risco sacado no balanco)
+
+\item \textit{Mitigante:} Pre-pagamentos com prazos alongados (ate jun/2033)
+
+\item \textit{Mitigante:} Liquidez de caixa de R\$ 8,9 bi cobre folgadamente o curto prazo
+
+\end{itemize}
+
+\textbf{5. Prejuizo contabil de R\$ 497 mm e cobertura de juros comprimida} --- severidade low, probabilidade medium. Gatilhos: T2.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} Prejuizo dirigido por itens nao-caixa: variacao negativa do valor justo de ativos biologicos (-R\$ 764 mm no EBIT) e resultado financeiro
+
+\item \textit{Mitigante:} EBITDA de R\$ 1,7 bi e geracao de caixa operacional positivos
+
+\item \textit{Mitigante:} Ausencia de covenants financeiros de manutencao (ITR nota 16.6) remove risco de vencimento antecipado por indice
+
+\end{itemize}
+
+\section*{7. Pr\^emio exigido}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em]
+
+\item \textbf{CDI, 13 anos:} +120 bps a +170 bps (Debenture domestica pos-swap 99,48\% CDI (\textasciitilde{}equivalente CDI+ baixo), venc. 2039. Exijo premio sobre transmissoras AAA (CDI+80-110) pela ciclicidade de commodity, mesmo com escala nacional AAA(bra).)
+
+\item \textbf{IPCA, 13 anos:} +30 bps a +90 bps (vs NTN-B de prazo comparavel. Faixa PRESSUPOE debenture NAO incentivada (tributada). Se confirmada incentivada Lei 12.431 para PF, o spread minimo exigido cai (o beneficio de IR sobre o retorno nominal justifica ate spread proximo de zero ou levemente negativo vs NTN-B). Requer confirmacao do enquadramento.)
+
+\end{itemize}
+
+\metodologia{Isto \'e o spread que se exigiria para o risco medido. N\~ao \'e uma afirma\c{c}\~ao de que o spread praticado compensa --- sem pre\c{c}o de secund\'ario, essa segunda pergunta n\~ao tem resposta.}
+
+\section*{8. Monitores}
+
+\begin{longtable}{@{}L{2.6cm}L{1.3cm}L{6.4cm}L{1.6cm}L{3.4cm}@{}}
+
+\toprule \textbf{ID} & \textbf{Tipo} & \textbf{Condi\c{c}\~ao} & \textbf{Sever.} & \textbf{A\c{c}\~ao} \\ \midrule \endhead
+
+\texttt{\small T1} & metric & {\small \texttt{\small net\_debt\_to\_ebitda > 3.5} [ifrs\_adjusted]} & medium & {\small Rever para vies negativo; exigir premio adicional de spread sobre debentures Klabin} \\
+
+\texttt{\small T2} & metric & {\small \texttt{\small cash\_to\_st\_debt < 1.5} [ifrs\_adjusted]} & medium & {\small Investigar cronograma de rolagem e acesso a credito; reprecificar risco de liquidez} \\
+
+\texttt{\small T3} & event & {\small Queda relevante do preco da celulose de fibra curta (BHKP), principal driver do EBITDA de celulose e da margem consolidada} & high & {\small Remodelar EBITDA mid-cycle; testar alavancagem sob preco de celulose no vale do ciclo} \\
+
+\texttt{\small T4} & event & {\small Acao de rating: upgrade da Fitch (BB+ outlook positivo) para grau de investimento global, ou reversao da perspectiva} & medium & {\small Upgrade estreita spread exigido; reversao amplia. Reavaliar posicao relativa das debentures} \\
+
+\texttt{\small T5} & event & {\small Expansao do risco sacado (fornecedor risco sacado e risco sacado florestal, \textasciitilde{}R\$ 2,2 bi) e dos pre-pagamentos de exportacao - divida em substancia fora da linha de emprestimos} & medium & {\small Reclassificar como divida economica e recomputar alavancagem ajustada} \\
+
+\texttt{\small T6} & event & {\small Atraso ou estouro no capex de expansao/modernizacao (caldeira de Monte Alegre; ramp-up MP27/MP28; guidance capex 2026 R\$ 3,3 bi)} & medium & {\small Alavancagem no patamar atual por mais tempo; rever T1 e a tese de desalavancagem} \\
+
+\bottomrule\end{longtable}
+
+\section*{9. Lacunas}
+
+\textbf{Bloqueantes.}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em]
+
+\item \textbf{Escrituras das debentures (numeros de emissao, series, ISIN/codigo B3, garantias, covenants especificos, enquadramento na Lei 12.431)} --- O ITR identifica duas debentures diretas apenas por indexador e vencimento (uma em moeda nacional, taxa contratual IPCA+6,05\% convertida por swap para 99,48\% CDI, venc. 15/08/2039, saldo \textasciitilde{}R\$ 1.425 mm; outra em moeda estrangeira, contratual 114,65\% CDI convertida por swap para USD+5,40\%, venc. 19/03/2029, saldo \textasciitilde{}R\$ 1.005 mm), alem de debentures que lastreiam CRAs (IPCA+3,5\% a IPCA+6,7694\%). Sem as escrituras nao ha numero de emissao, codigo B3, garantia formal, covenants proprios nem confirmacao de enquadramento na Lei 12.431 -- o que impede instanciar os instrumentos e comparar carrego liquido de IR entre PF e PJ. A nota 16.5 indica que apenas BNDES, Finnvera e BID/IFC/JICA tem garantias reais; as demais linhas, incluindo debentures, sao quirografarias.
+
+\item \textbf{Preco/spread das debentures Klabin no mercado secundario (ANBIMA)} --- Converte 'o spread que eu exigiria' em 'o spread ofertado compensa'. Sem o spread indicativo corrente contra CDI ou NTN-B, e sem o enquadramento tributario, a adequacao de preco fica em aberto.
+
+\end{itemize}
+
+\textbf{N\~ao bloqueantes.}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item Despesa de juros isolada (interest\_expense) --- Sem separar juros e encargos da divida do resultado financeiro total, nao se calcula a cobertura de caixa ex-variacao cambial/monetaria. O release traz 'Despesas Financeiras' R\$ 797 mm (inclui cambio e swaps) e 'Juros Pagos/Recebidos' R\$ 422 mm em regime de caixa liquido, mas nao uma linha de juros sobre a divida separada da variacao cambial e do custo de swaps.
+
+\item Divida liquida como fato verificavel (net\_debt) --- A Companhia reporta a divida liquida sob o rotulo 'Endividamento Liquido' (R\$ 24.041 mm), termo nao-canonico que o verificador nao consegue atribuir sem ambiguidade. A metrica de alavancagem e computada por derivacao (divida bruta IFRS 'Emprestimos, financiamentos e debentures' menos caixa+TVM = R\$ 24.702 mm), um piso conservador que nao abate os derivativos de hedge da divida, diferentemente do numero gerencial da Companhia (R\$ 24.041 mm).
+
+\item EBITDA por segmento e preco realizado de celulose/papel-cartao --- Para estimar EBITDA mid-cycle e a alavancagem normalizada seria preciso decompor margem por negocio e o preco realizado no ponto do ciclo. O release traz volume e receita por segmento, mas o EBITDA e consolidado.
+
+\end{itemize}
+
+\section*{10. Argumento contra a pr\'opria conclus\~ao}
+
+O caso contra investir sem ressalva e material. Primeiro, a alavancagem confortavel de 3,1x esta medida perto do topo do ciclo de precos de celulose e papel-cartao; sobre EBITDA mid-cycle a alavancagem verdadeira e maior, e a apreciacao do real ja comprimiu o EBITDA em 10\% a/a. Segundo, 84\% da divida e em moeda estrangeira e a Companhia acaba de imprimir prejuizo e um FCF livre negativo de R\$ 404 mm no trimestre, com capex de expansao ainda em curso -- a desalavancagem depende de preco de commodity, cambio e disciplina de capex, nenhum sob controle da empresa. Terceiro, ha divida em substancia fora da linha de emprestimos: risco sacado (\textasciitilde{}R\$ 2,2 bi) e pre-pagamentos de exportacao, que a alavancagem manchete nao captura, e a propria divida liquida gerencial (R\$ 24,0 bi) abate \textasciitilde{}R\$ 0,66 bi de derivativos que uma leitura conservadora (R\$ 24,7 bi) mantem. Quarto, a ausencia de covenants financeiros -- boa para o risco de aceleracao -- e tambem ausencia de PROTECAO: o credor nao tem gatilho contratual se a alavancagem disparar. Esse caso perde, hoje, por tres razoes: o rating nacional AAA(bra) e o outlook positivo da Fitch em direcao ao grau de investimento global; a liquidez robusta e o perfil de vencimentos alongado que tornam a Companhia resiliente a um mercado de credito fechado; e o fato de o prejuizo ser nao-caixa. Mas perde por margem, e o veredito e conditional -- nao invest -- justamente porque o premio de spread precisa pagar a ciclicidade e a fraca protecao contratual, e isso so se verifica com o preco de secundario em maos.
+
+\clearpage
+
+\section*{Ap\^endice A --- Fatos verificados}
+
+Cada linha foi conferida por \texttt{credit/verify.py} contra a p\'agina citada: o n\'umero existe naquela p\'agina, e o r\'otulo mais pr\'oximo dele \'e o r\'otulo declarado.
+
+\begin{longtable}{@{}L{3.6cm}RL{1.6cm}L{2.4cm}L{3.6cm}R@{}}
+
+\toprule \textbf{Chave} & \textbf{Valor} & \textbf{Per\'iodo} & \textbf{Base} & \textbf{Se\c{c}\~ao} & \textbf{P\'ag.} \\ \midrule \endhead
+
+\texttt{\small revenue} & 4.946,0 & 1T26 & {\small ifrs\_adjusted} & {\small Destaques Financeiros} & 3 \\
+
+\texttt{\small revenue} & 4.859,0 & 1T25 & {\small ifrs\_adjusted} & {\small Destaques Financeiros} & 3 \\
+
+\texttt{\small ebitda} & 1.669,0 & 1T26 & {\small ifrs\_adjusted} & {\small Destaques Financeiros} & 3 \\
+
+\texttt{\small ebitda} & 1.859,0 & 1T25 & {\small ifrs\_adjusted} & {\small Destaques Financeiros} & 3 \\
+
+\texttt{\small ebitda} & 7.658,0 & LTM\_1T26 & {\small ifrs\_adjusted} & {\small Fluxo de Caixa Livre (UDM)} & 24 \\
+
+\texttt{\small net\_income} & -497,0 & 1T26 & {\small ifrs\_adjusted} & {\small Resultado Liquido} & 22 \\
+
+\texttt{\small net\_financial\_expense} & 570,0 & 1T26 & {\small ifrs\_adjusted} & {\small Resultado Financeiro} & 22 \\
+
+\texttt{\small cash} & 8.885,0 & 1T26 & {\small ifrs\_adjusted} & {\small Endividamento e Disponibilidades} & 26 \\
+
+\texttt{\small short\_term\_debt} & 2.340,0 & 1T26 & {\small ifrs\_adjusted} & {\small Endividamento (Curto Prazo)} & 26 \\
+
+\texttt{\small gross\_debt} & 33.587.008 & 1T26 & {\small ifrs\_adjusted} & {\small Nota 26 - vencimentos de passivos financeiros} & 126 \\
+
+\texttt{\small equity} & 15.578.967 & 1T26 & {\small ifrs\_adjusted} & {\small Balanco Patrimonial Consolidado - Passivo} & 70 \\
+
+\texttt{\small net\_debt\_to\_ebitda}$^\dagger$ & 3,1 & 1T26 & {\small ifrs\_adjusted} & {\small Destaques Financeiros} & 3 \\
+
+\texttt{\small net\_debt\_to\_ebitda}$^\dagger$ & 4,0 & 1T25 & {\small ifrs\_adjusted} & {\small Destaques Financeiros} & 3 \\
+
+\bottomrule\end{longtable}
+
+$^\dagger$ \'Indice publicado pelo pr\'oprio emissor, n\~ao calculado por n\'os. Consta da se\c{c}\~ao 3b.
+
+\metodologia{Escalas: valores em R\$ milh\~oes, salvo quando o fato declara outra escala. \texttt{metrics.py} normaliza antes de qualquer soma ou quociente.}
+
+\end{document}

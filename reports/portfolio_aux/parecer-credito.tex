@@ -1,0 +1,327 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{verdeok}{HTML}{1B7F3B}
+\definecolor{vermelhoruim}{HTML}{A32020}
+\definecolor{amarelocond}{HTML}{9A6700}
+\definecolor{cinzaescuro}{HTML}{5A5A5A}
+\definecolor{cinza}{HTML}{F2F2F2}
+\definecolor{linha}{HTML}{555555}
+
+\newcolumntype{R}{>{\raggedleft\arraybackslash}p{2.0cm}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\renewcommand{\arraystretch}{1.25}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{linha}Credito privado local — incentivadas + high grade}
+\fancyhead[R]{\small\color{linha}2026-07-09}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\metodologia}[1]{\begin{quote}\small\itshape\color{linha}#1\end{quote}}
+
+
+\begin{document}
+
+\begin{center}
+
+{\LARGE\bfseries Ader\^encia ao Mandato}\\[0.3em]
+
+{\large Credito privado local — incentivadas + high grade}\\[0.8em]
+
+\end{center}
+
+\begin{center}\begin{tabular}{@{}ll@{}}\toprule
+
+Data-base & 2026-07-09 \\
+
+Estrat\'egia & \texttt{credit\_carry} \\
+
+Patrim\^onio l\'iquido & 10.000.000 BRL \\
+
+Exposi\c{c}\~ao bruta & 10.000.000 (100,0\% do PL) \\
+
+Exposi\c{c}\~ao l\'iquida & 10.000.000 \\
+
+Benchmark & IMA-B 5 \\
+
+\bottomrule\end{tabular}\end{center}
+
+\metodologia{Caixa n\~ao entra na exposi\c{c}\~ao bruta: cont\'a-lo inflaria a alavancagem e diluiria toda concentra\c{c}\~ao. Todo valor deste parecer \'e recalculado por \texttt{portfolio/checks.py} a partir das posi\c{c}\~oes; o modelo de linguagem n\~ao decide se um limite foi violado, e n\~ao redige n\'umeros.}
+
+\section*{1. Veredito}
+
+\begin{center}
+
+{\Large\bfseries\color{vermelhoruim} N\~AO ADERENTE}
+
+\end{center}
+
+\begin{center}\begin{tabular}{@{}lr@{}}\toprule
+
+{\color{vermelhoruim}\textbf{violacao}} & 4 regra(s) \\
+
+{\color{cinzaescuro}\textbf{nao avaliavel}} & 6 regra(s) \\
+
+{\color{amarelocond}\textbf{atencao}} & 7 regra(s) \\
+
+{\color{verdeok}\textbf{cumpre}} & 15 regra(s) \\
+
+\bottomrule\end{tabular}\end{center}
+
+\textbf{6 regra(s) n\~ao foram avaliadas por falta de dado.} Uma regra sem insumo n\~ao \'e uma regra cumprida. Ver se\c{c}\~ao 5.
+
+\section*{2. O que a carteira tem, de fato}
+
+\subsection*{2a. Unidades de risco --- o que se move junto}
+
+\begin{longtable}{@{}L{4.0cm}RRRL{5.4cm}@{}}\toprule
+
+\textbf{Unidade} & \textbf{Bruto} & \textbf{L\'iquido} & \textbf{\% bruto} & \textbf{Instrumentos} \\ \midrule \endhead
+
+ISA Energia & 3.400.000 & 3.400.000 & 34,0\% & {\small ISAE21, TRPLA3} \\
+
+TAESA & 3.300.000 & 3.300.000 & 33,0\% & {\small TAEE18} \\
+
+CSN & 3.300.000 & 3.300.000 & 33,0\% & {\small CSNA26} \\
+
+\bottomrule\end{longtable}
+
+\metodologia{Uma unidade com v\'arios instrumentos n\~ao \'e uma cesta: \'e uma posi\c{c}\~ao. Quatro op\c{c}\~oes compradas contra 278 a\c{c}\~oes vendidas do mesmo subjacente s\~ao um trade, e o bruto que as soma mede o risco errado.}
+
+\subsection*{2b. Concentra\c{c}\~ao por nome}
+
+\begin{center}\begin{tabular}{@{}L{5.0cm}RR@{}}\toprule
+
+\textbf{Emissor} & \textbf{Exposi\c{c}\~ao} & \textbf{\% bruto} \\ \midrule
+
+ISA Energia & 3.400.000 & 34,0\% \\
+
+TAESA & 3.300.000 & 33,0\% \\
+
+CSN & 3.300.000 & 33,0\% \\
+
+\bottomrule\end{tabular}\end{center}
+
+\subsection*{2c. Concentra\c{c}\~ao por fator}
+
+\begin{longtable}{@{}L{5.2cm}L{2.4cm}RL{5.0cm}@{}}\toprule
+
+\textbf{Fator} & \textbf{Tipo} & \textbf{\% bruto} & \textbf{Emissores} \\ \midrule \endhead
+
+\texttt{\small TCU\_RBSE} & {\small regulatorio} & 67,0\% & {\small ISA Energia, TAESA} \\
+
+\texttt{\small TRANSMISSAO\_RAP} & {\small setorial} & 67,0\% & {\small ISA Energia, TAESA} \\
+
+\texttt{\small ANEEL\_REVISAO\_TARIFARIA} & {\small regulatorio} & 67,0\% & {\small ISA Energia, TAESA} \\
+
+\texttt{\small IPCA} & {\small macro} & 57,0\% & {\small ISA Energia, TAESA} \\
+
+\texttt{\small CDI} & {\small macro} & 43,0\% & {\small CSN, ISA Energia} \\
+
+\texttt{\small ANEEL\_ATRASO\_OBRA} & {\small regulatorio} & 34,0\% & {\small ISA Energia} \\
+
+\texttt{\small PAYOUT\_INTEGRAL} & {\small estrutural} & 33,0\% & {\small TAESA} \\
+
+\texttt{\small SIDERURGIA\_CICLO} & {\small setorial} & 33,0\% & {\small CSN} \\
+
+\texttt{\small MINERIO\_FERRO} & {\small commodity} & 33,0\% & {\small CSN} \\
+
+\texttt{\small ACO\_SPREAD} & {\small commodity} & 33,0\% & {\small CSN} \\
+
+\texttt{\small HOLDCO\_SUBORDINACAO} & {\small estrutural} & 33,0\% & {\small CSN} \\
+
+\texttt{\small DIVIDA\_FORA\_DO\_INDICADOR} & {\small estrutural} & 33,0\% & {\small CSN} \\
+
+\texttt{\small COVENANT\_NAO\_DIVULGADO} & {\small estrutural} & 33,0\% & {\small CSN} \\
+
+\texttt{\small REFINANCIAMENTO} & {\small estrutural} & 33,0\% & {\small CSN} \\
+
+\texttt{\small ANTIDUMPING\_ACO} & {\small regulatorio} & 33,0\% & {\small CSN} \\
+
+\texttt{\small FX\_USD} & {\small estrutural} & 33,0\% & {\small CSN} \\
+
+\bottomrule\end{longtable}
+
+\metodologia{Um emissor exposto a dois fatores conta \textbf{inteiro} em cada um. Nada \'e rateado: se o TCU decidir contra a RBSE, a posi\c{c}\~ao inteira se move, n\~ao metade dela. Por isso as exposi\c{c}\~oes somam mais que o livro --- s\~ao lentes sobre o mesmo capital, n\~ao fatias dele. Fatores macro (CDI, IPCA) vêm do indexador de cada papel, nunca de uma etiqueta no emissor.}
+
+\section*{3. Confronto com o mandato}
+
+\subsection*{3a. Viola\c{c}\~oes}
+
+\begin{longtable}{@{}L{5.0cm}L{3.4cm}RRL{4.0cm}@{}}\toprule
+
+\textbf{Regra} & \textbf{Sujeito} & \textbf{Observado} & \textbf{Limite} & \textbf{Nota} \\ \midrule \endhead
+
+\texttt{\small concentration.max\_per\_factor} & {\small ANEEL\_REVISAO\_TARIFARIA} & 67,0\% & 40,0\% & {\small 2 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small TCU\_RBSE} & 67,0\% & 40,0\% & {\small 2 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small TRANSMISSAO\_RAP} & 67,0\% & 40,0\% & {\small 2 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_sector} & {\small transmissao} & 67,0\% & 60,0\% & {\small } \\
+
+\bottomrule\end{longtable}
+
+\textbf{Emissores implicados:} ISA Energia, TAESA.
+
+\subsection*{3b. Margem fina}
+
+\begin{longtable}{@{}L{5.0cm}L{3.4cm}RRL{4.0cm}@{}}\toprule
+
+\textbf{Regra} & \textbf{Sujeito} & \textbf{Observado} & \textbf{Limite} & \textbf{Nota} \\ \midrule \endhead
+
+\texttt{\small concentration.index\_caps} & {\small IPCA} & 57,0\% & 60,0\% & {\small dentro do limite, margem fina} \\
+
+\texttt{\small concentration.max\_per\_group} & {\small 02.998.611/0001-04} & 34,0\% & 35,0\% & {\small dentro do limite, margem fina} \\
+
+\texttt{\small concentration.max\_per\_group} & {\small 07.859.971/0001-30} & 33,0\% & 35,0\% & {\small dentro do limite, margem fina} \\
+
+\texttt{\small concentration.max\_per\_group} & {\small grupo\_csn} & 33,0\% & 35,0\% & {\small dentro do limite, margem fina} \\
+
+\texttt{\small concentration.max\_per\_issuer} & {\small CSN} & 33,0\% & 35,0\% & {\small dentro do limite, margem fina} \\
+
+\texttt{\small concentration.max\_per\_issuer} & {\small ISA Energia} & 34,0\% & 35,0\% & {\small dentro do limite, margem fina} \\
+
+\texttt{\small concentration.max\_per\_issuer} & {\small TAESA} & 33,0\% & 35,0\% & {\small dentro do limite, margem fina} \\
+
+\bottomrule\end{longtable}
+
+\subsection*{3c. Regras cumpridas}
+
+\begin{longtable}{@{}L{5.0cm}L{3.4cm}RRL{4.0cm}@{}}\toprule
+
+\textbf{Regra} & \textbf{Sujeito} & \textbf{Observado} & \textbf{Limite} & \textbf{Nota} \\ \midrule \endhead
+
+\texttt{\small concentration.index\_caps} & {\small CDI} & 43,0\% & 60,0\% & {\small } \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small ACO\_SPREAD} & 33,0\% & 40,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small ANEEL\_ATRASO\_OBRA} & 34,0\% & 40,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small ANTIDUMPING\_ACO} & 33,0\% & 40,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small COVENANT\_NAO\_DIVULGADO} & 33,0\% & 40,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small DIVIDA\_FORA\_DO\_INDICADOR} & 33,0\% & 40,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small FX\_USD} & 33,0\% & 40,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small HOLDCO\_SUBORDINACAO} & 33,0\% & 40,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small MINERIO\_FERRO} & 33,0\% & 40,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small PAYOUT\_INTEGRAL} & 33,0\% & 40,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small REFINANCIAMENTO} & 33,0\% & 40,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small SIDERURGIA\_CICLO} & 33,0\% & 40,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_sector} & {\small siderurgia} & 33,0\% & 60,0\% & {\small } \\
+
+\texttt{\small risk.duration\_band} & {\small carteira} & 5,76 anos & 6,00 anos & {\small media ponderada sobre 100\% do book} \\
+
+\texttt{\small tax.min\_incentivada\_share} & {\small carteira} & 57,0\% & 50,0\% & {\small } \\
+
+\bottomrule\end{longtable}
+
+\section*{5. O que n\~ao foi poss\'ivel avaliar}
+
+Uma regra sem insumo \textbf{n\~ao \'e uma regra cumprida}. Aprovar por omiss\~ao \'e o modo de falha que este pipeline existe para impedir.
+
+\begin{longtable}{@{}L{4.8cm}L{2.6cm}L{3.0cm}L{5.0cm}@{}}\toprule
+
+\textbf{Regra} & \textbf{Escopo} & \textbf{Falta} & \textbf{Por que importa} \\ \midrule \endhead
+
+\texttt{\small benchmark.excess\_return} & serie & {\small\ttfamily NavSeries} & {\small falta: NavSeries} \\
+
+\texttt{\small benchmark.information\_ratio} & serie & {\small\ttfamily NavSeries} & {\small falta: NavSeries} \\
+
+\texttt{\small benchmark.tracking\_error} & serie & {\small\ttfamily NavSeries} & {\small falta: NavSeries} \\
+
+\texttt{\small governance.breach\_origin} & retrato & {\small\ttfamily previous\_positions} & {\small 4 violacao(oes): sem o retrato anterior nao se distingue violacao passiva (prazo de cura de 5 dias) de ativa (vedada)} \\
+
+\texttt{\small tax.incentivada\_desconhecida} & retrato & {\small\ttfamily Instrument.incentivada\_12431} & {\small enquadramento na Lei 12.431 nao estabelecido; muda o retorno liquido} \\
+
+\texttt{\small universe.forbid\_subordinated} & retrato & {\small\ttfamily subordinated} & {\small senioridade nao estabelecida; leia a escritura} \\
+
+\bottomrule\end{longtable}
+
+\textbf{Insumos que destravariam este parecer:} \texttt{Instrument.incentivada\_12431, NavSeries, previous\_positions, subordinated}.
+
+\section*{6. Tese}
+
+Book aparentemente diversificado entre quatro emissoes e tres emissores, dois deles AAA(bra). A concentracao economica, porem, esta num unico evento regulatorio que nenhum limite por nome enxerga.
+
+\section*{7. Rebalanceamento}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em]
+
+\item reduzir uma das transmissoras ou trocar por emissor fora da RBSE
+
+\end{itemize}
+
+\metodologia{Toda sugest\~ao respeita o tamanho m\'inimo negoci\'avel de 500.000. Uma sugest\~ao que o gestor n\~ao consegue executar n\~ao \'e uma sugest\~ao.}
+
+\section*{8. Argumento contra a pr\'opria conclus\~ao}
+
+Se o TCU decidir favoravelmente e a RBSE for confirmada, a exposicao concentrada vira um acerto e nao um erro. Concentracao nao e perda; e a variancia que o mandato disse nao querer correr.
+
+\clearpage
+
+\section*{Ap\^endice A --- Posi\c{c}\~oes}
+
+\begin{longtable}{@{}L{3.2cm}L{1.2cm}RL{1.2cm}RL{2.0cm}L{1.6cm}@{}}\toprule
+
+\textbf{Instrumento} & \textbf{Tipo} & \textbf{Valor} & \textbf{\'Indice} & \textbf{Dur.} & \textbf{Rating} & \textbf{12.431} \\ \midrule \endhead
+
+{\small TRPLA3} & BOND & 2.400.000 & IPCA & 8,1 & {\small AAA(bra)} & sim \\
+
+{\small ISAE21} & BOND & 1.000.000 & CDI & 4,2 & {\small AAA(bra)} & n\~ao \\
+
+{\small TAEE18} & BOND & 3.300.000 & IPCA & 6,9 & {\small AAA(bra)} & sim \\
+
+{\small CSNA26} & BOND & 3.300.000 & CDI & 3,4 & {\small A(bra)} & \textbf{?} \\
+
+\bottomrule\end{longtable}
+
+\section*{Ap\^endice B --- Etiquetagem de fatores}
+
+O \'unico ponto do parecer onde entra julgamento do analista. Os identificadores v\^em de um registro fechado (\texttt{portfolio/factors.py}); um id inventado \'e recusado.
+
+\textbf{ISA Energia} (\texttt{\small 02.998.611/0001-04})
+
+\texttt{\small TCU\_RBSE, TRANSMISSAO\_RAP, ANEEL\_REVISAO\_TARIFARIA, ANEEL\_ATRASO\_OBRA}
+
+Transmissora com RAP contratada; ativos pre-2000 sujeitos ao componente financeiro da RBSE (TC 012.715/2017-4, gatilho T3). Obras Serra Dourada e Itatiaia com risco de atraso.
+
+\textbf{TAESA} (\texttt{\small 07.859.971/0001-30})
+
+\texttt{\small TCU\_RBSE, TRANSMISSAO\_RAP, ANEEL\_REVISAO\_TARIFARIA, PAYOUT\_INTEGRAL}
+
+Mesma exposicao regulatoria da ISA: transmissora com ativos indenizados pela RBSE. O agente da TAESA nao nomeou o processo do TCU, mas a exposicao existe. Payout integral do lucro.
+
+\textbf{CSN} (\texttt{\small slug:csn})
+
+\texttt{\small SIDERURGIA\_CICLO, MINERIO\_FERRO, ACO\_SPREAD, HOLDCO\_SUBORDINACAO, DIVIDA\_FORA\_DO\_INDICADOR, COVENANT\_NAO\_DIVULGADO, REFINANCIAMENTO, ANTIDUMPING\_ACO, FX\_USD}
+
+Holding ciclico: EBITDA na CSN Mineracao listada (subordinacao estrutural), pre-pagamento de minerio e risco sacado fora do indicador manchete, covenant de alavancagem sem limiar publicado, muro de vencimentos ate 2028.
+
+\metodologia{A etiqueta \'e a entrada que sustenta tudo: a aritm\'etica a jusante s\'o vale o que ela vale. Se uma viola\c{c}\~ao depende de uma etiqueta incerta, diga qual, e diga que remov\^e-la derruba a exposi\c{c}\~ao abaixo do limite.}
+
+\end{document}

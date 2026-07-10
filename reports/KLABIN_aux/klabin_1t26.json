@@ -1,0 +1,450 @@
+{
+  "schema_version": "1.0",
+  "issuer": {
+    "cnpj": null,
+    "legal_name": "Klabin S.A.",
+    "aliases": ["Klabin"],
+    "tickers": ["KLBN3", "KLBN4", "KLBN11"],
+    "sector": "Papel e celulose (integrada: celulose, papeis e embalagens)"
+  },
+  "as_of": "2026-03-31",
+  "reference_period": "1T26",
+  "source_documents": [
+    "KLABIN_Release-1T26.pdf",
+    "KLABIN_ITR-1T26.pdf"
+  ],
+  "primary_basis": "ifrs_adjusted",
+  "facts": [
+    {
+      "key": "revenue",
+      "value": 4946.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "ifrs_adjusted",
+      "provenance": {
+        "document": "KLABIN_Release-1T26.pdf",
+        "page": 3,
+        "section": "Destaques Financeiros",
+        "quote": "Receita Liquida 4.946"
+      }
+    },
+    {
+      "key": "revenue",
+      "value": 4859.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T25",
+      "accounting_basis": "ifrs_adjusted",
+      "provenance": {
+        "document": "KLABIN_Release-1T26.pdf",
+        "page": 3,
+        "section": "Destaques Financeiros",
+        "quote": "Receita Liquida 1T25 4.859"
+      }
+    },
+    {
+      "key": "ebitda",
+      "value": 1669.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "ifrs_adjusted",
+      "provenance": {
+        "document": "KLABIN_Release-1T26.pdf",
+        "page": 3,
+        "section": "Destaques Financeiros",
+        "quote": "EBITDA Ajustado 1.669"
+      }
+    },
+    {
+      "key": "ebitda",
+      "value": 1859.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T25",
+      "accounting_basis": "ifrs_adjusted",
+      "provenance": {
+        "document": "KLABIN_Release-1T26.pdf",
+        "page": 3,
+        "section": "Destaques Financeiros",
+        "quote": "EBITDA Ajustado 1T25 1.859"
+      }
+    },
+    {
+      "key": "ebitda",
+      "value": 7658.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "LTM_1T26",
+      "accounting_basis": "ifrs_adjusted",
+      "provenance": {
+        "document": "KLABIN_Release-1T26.pdf",
+        "page": 24,
+        "section": "Fluxo de Caixa Livre (UDM)",
+        "quote": "EBITDA Ajustado UDM 7.658"
+      }
+    },
+    {
+      "key": "net_income",
+      "value": -497.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "ifrs_adjusted",
+      "provenance": {
+        "document": "KLABIN_Release-1T26.pdf",
+        "page": 22,
+        "section": "Resultado Liquido",
+        "quote": "prejuizo liquido de R$ 497 milhoes"
+      }
+    },
+    {
+      "key": "net_financial_expense",
+      "value": 570.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "ifrs_adjusted",
+      "provenance": {
+        "document": "KLABIN_Release-1T26.pdf",
+        "page": 22,
+        "section": "Resultado Financeiro",
+        "quote": "Resultado Financeiro (570)"
+      }
+    },
+    {
+      "key": "cash",
+      "value": 8885.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "ifrs_adjusted",
+      "provenance": {
+        "document": "KLABIN_Release-1T26.pdf",
+        "page": 26,
+        "section": "Endividamento e Disponibilidades",
+        "quote": "Caixa e equivalentes de caixa & titulos e valores mobiliarios 8.885"
+      }
+    },
+    {
+      "key": "short_term_debt",
+      "value": 2340.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "ifrs_adjusted",
+      "provenance": {
+        "document": "KLABIN_Release-1T26.pdf",
+        "page": 26,
+        "section": "Endividamento (Curto Prazo)",
+        "quote": "Total Curto Prazo 2.340"
+      }
+    },
+    {
+      "key": "gross_debt",
+      "value": 33587008.0,
+      "currency": "BRL",
+      "scale": "thousands",
+      "period": "1T26",
+      "accounting_basis": "ifrs_adjusted",
+      "provenance": {
+        "document": "KLABIN_ITR-1T26.pdf",
+        "page": 126,
+        "section": "Nota 26 - vencimentos de passivos financeiros",
+        "quote": "Emprestimos, financiamentos e debentures ... 33.587.008"
+      }
+    },
+    {
+      "key": "equity",
+      "value": 15578967.0,
+      "currency": "BRL",
+      "scale": "thousands",
+      "period": "1T26",
+      "accounting_basis": "ifrs_adjusted",
+      "provenance": {
+        "document": "KLABIN_ITR-1T26.pdf",
+        "page": 70,
+        "section": "Balanco Patrimonial Consolidado - Passivo",
+        "quote": "Patrimonio liquido consolidado 15.578.967"
+      }
+    }
+  ],
+  "reported_metrics": [
+    {
+      "key": "net_debt_to_ebitda",
+      "value": 3.1,
+      "period": "1T26",
+      "accounting_basis": "ifrs_adjusted",
+      "definition_note": "Divida Liquida/EBITDA Ajustado (UDM) em R$, apurado pela Companhia. Numerador = 'Endividamento Liquido' gerencial R$ 24.041 mm (divida bruta liquida de comissoes, ajustada por derivativos/hedge de divida e caixa+TVM), denominador = EBITDA Ajustado UDM R$ 7.658 mm. Diverge do nosso calculo porque derivamos a divida liquida de 'Emprestimos, financiamentos e debentures' (IFRS, R$ 33.587 mm) menos caixa+TVM (R$ 8.885 mm) = R$ 24.702 mm: a diferenca (~R$ 0,66 bi) e o ajuste de derivativos/marcacao a mercado que a metrica gerencial abate da divida bruta.",
+      "provenance": {
+        "document": "KLABIN_Release-1T26.pdf",
+        "page": 3,
+        "section": "Destaques Financeiros",
+        "quote": "Divida Liquida/EBITDA (UDM - R$) 3,1x"
+      }
+    },
+    {
+      "key": "net_debt_to_ebitda",
+      "value": 4.0,
+      "period": "1T25",
+      "accounting_basis": "ifrs_adjusted",
+      "definition_note": "Divida Liquida/EBITDA Ajustado UDM em R$ no 1T25 - ponto de partida da desalavancagem (4,0x -> 3,3x -> 3,1x em quatro trimestres).",
+      "provenance": {
+        "document": "KLABIN_Release-1T26.pdf",
+        "page": 3,
+        "section": "Destaques Financeiros",
+        "quote": "Divida Liquida/EBITDA (UDM - R$) 1T25 4,0x"
+      }
+    }
+  ],
+  "estimates": [],
+  "instruments": [
+    {
+      "label": "Debentures IPCA+6,05% (swap 99,48% CDI) 2039",
+      "amount_mm": 1519.0,
+      "index": "IPCA",
+      "swap_to_index": "CDI",
+      "swap_note": "IPCA+6,05% -> 99,48% CDI (swap de juros, Nota 16, tabela 'Swaps de taxas de juros', p.53 do ITR). Contratacao 15/08/2024, vencimento 15/08/2039, BRL, valor nocional R$ 1.519 mm (Mar/26).",
+      "spread_bps": 605.0,
+      "maturity": "2039-08-15",
+      "guarantee": "unknown",
+      "incentivada_12431": null
+    },
+    {
+      "label": "Debentures 114,65% CDI (swap USD+5,40%) 2029",
+      "index": "CDI",
+      "swap_note": "114,65% CDI -> USD+5,40% (swap cambial de divida, Nota 16, tabela 'Swaps cambiais', p.52 do ITR). Contratacao 20/03/2019, vencimento 19/03/2029, valor nocional US$ 266 mm (Mar/26). swap_to_index deixado None: o enum (CDI/IPCA/PRE/SELIC) nao contempla USD -- a natureza cambial pos-swap fica registrada aqui verbatim. amount_mm deixado None: o nocional e em US$ 266 mm e o campo nao carrega moeda; preenche-lo como 266 seria lido como R$ 266 mm.",
+      "maturity": "2029-03-19",
+      "guarantee": "unknown",
+      "incentivada_12431": null
+    }
+  ],
+  "covenants": [],
+  "triggers": [
+    {
+      "id": "T1",
+      "kind": "metric",
+      "description": "Alavancagem DL/EBITDA volta a subir de forma sustentada acima de 3,5x, revertendo a trajetoria de desalavancagem (4,0x->3,1x)",
+      "severity": "medium",
+      "action_if_fired": "Rever para vies negativo; exigir premio adicional de spread sobre debentures Klabin",
+      "metric_key": "net_debt_to_ebitda",
+      "operator": ">",
+      "threshold": 3.5,
+      "accounting_basis": "ifrs_adjusted",
+      "external_ref": null,
+      "search_terms": []
+    },
+    {
+      "id": "T2",
+      "kind": "metric",
+      "description": "Liquidez aperta: caixa/divida de curto prazo cai abaixo de 1,5x (hoje ~3,8x), sinal de muro de vencimentos com mercado adverso",
+      "severity": "medium",
+      "action_if_fired": "Investigar cronograma de rolagem e acesso a credito; reprecificar risco de liquidez",
+      "metric_key": "cash_to_st_debt",
+      "operator": "<",
+      "threshold": 1.5,
+      "accounting_basis": "ifrs_adjusted",
+      "external_ref": null,
+      "search_terms": []
+    },
+    {
+      "id": "T3",
+      "kind": "event",
+      "description": "Queda relevante do preco da celulose de fibra curta (BHKP), principal driver do EBITDA de celulose e da margem consolidada",
+      "severity": "high",
+      "action_if_fired": "Remodelar EBITDA mid-cycle; testar alavancagem sob preco de celulose no vale do ciclo",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "preco celulose fibra curta BHKP",
+        "hardwood pulp price China",
+        "preco celulose Klabin",
+        "pulp price outlook"
+      ]
+    },
+    {
+      "id": "T4",
+      "kind": "event",
+      "description": "Acao de rating: upgrade da Fitch (BB+ outlook positivo) para grau de investimento global, ou reversao da perspectiva",
+      "severity": "medium",
+      "action_if_fired": "Upgrade estreita spread exigido; reversao amplia. Reavaliar posicao relativa das debentures",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "Fitch Klabin rating BB+ positivo",
+        "Klabin grau de investimento",
+        "Moody's Klabin Ba1 AAA.br",
+        "Klabin rating action"
+      ]
+    },
+    {
+      "id": "T5",
+      "kind": "event",
+      "description": "Expansao do risco sacado (fornecedor risco sacado e risco sacado florestal, ~R$ 2,2 bi) e dos pre-pagamentos de exportacao - divida em substancia fora da linha de emprestimos",
+      "severity": "medium",
+      "action_if_fired": "Reclassificar como divida economica e recomputar alavancagem ajustada",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "Klabin risco sacado florestal",
+        "Klabin fornecedor risco sacado",
+        "Klabin pre-pagamento de exportacao PPE",
+        "reverse factoring Klabin"
+      ]
+    },
+    {
+      "id": "T6",
+      "kind": "event",
+      "description": "Atraso ou estouro no capex de expansao/modernizacao (caldeira de Monte Alegre; ramp-up MP27/MP28; guidance capex 2026 R$ 3,3 bi)",
+      "severity": "medium",
+      "action_if_fired": "Alavancagem no patamar atual por mais tempo; rever T1 e a tese de desalavancagem",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "Klabin caldeira Monte Alegre modernizacao",
+        "Klabin capex guidance 2026",
+        "Klabin MP27 MP28 ramp-up",
+        "Klabin Puma II"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "rank": 1,
+      "title": "Ciclo de preco de celulose e do papel-cartao -- EBITDA medido no ponto do ciclo",
+      "severity": "high",
+      "probability": "medium",
+      "trigger_ids": ["T3", "T1"],
+      "mitigants": [
+        "Portfolio integrado (celulose, papeis, embalagens) amortece a volatilidade de um unico produto",
+        "Custo caixa competitivo e base florestal propria",
+        "Volume +12% a/a sustentando receita mesmo com preco/cambio adversos"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Cambio de dois lados -- 84% da divida em moeda estrangeira",
+      "severity": "medium",
+      "probability": "medium",
+      "trigger_ids": ["T3"],
+      "mitigants": [
+        "Hedge accounting em quatro programas e swaps convertendo indexadores",
+        "Receita parcialmente dolarizada (exportacoes + celulose precificada em USD) como hedge natural",
+        "Apreciacao do real no 1T26 reduziu a divida bruta em ~R$ 1,6 bi (efeito favoravel no balanco)"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Capex de expansao e FCF negativo prolongando a alavancagem",
+      "severity": "medium",
+      "probability": "medium",
+      "trigger_ids": ["T6", "T1"],
+      "mitigants": [
+        "Trajetoria de desalavancagem consistente (4,0x -> 3,1x em R$ em 12 meses)",
+        "Guidance de capex 2026 (R$ 3,3 bi) publicado e conhecido, sem surpresa",
+        "Prazo medio da divida de 85 meses e 93% de longo prazo"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Divida em substancia fora da linha de emprestimos (risco sacado ~R$ 2,2 bi; pre-pagamentos de exportacao)",
+      "severity": "medium",
+      "probability": "medium-high",
+      "trigger_ids": ["T5"],
+      "mitigants": [
+        "Parte ja reconhecida no passivo (fornecedor risco sacado no balanco)",
+        "Pre-pagamentos com prazos alongados (ate jun/2033)",
+        "Liquidez de caixa de R$ 8,9 bi cobre folgadamente o curto prazo"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Prejuizo contabil de R$ 497 mm e cobertura de juros comprimida",
+      "severity": "low",
+      "probability": "medium",
+      "trigger_ids": ["T2"],
+      "mitigants": [
+        "Prejuizo dirigido por itens nao-caixa: variacao negativa do valor justo de ativos biologicos (-R$ 764 mm no EBIT) e resultado financeiro",
+        "EBITDA de R$ 1,7 bi e geracao de caixa operacional positivos",
+        "Ausencia de covenants financeiros de manutencao (ITR nota 16.6) remove risco de vencimento antecipado por indice"
+      ]
+    }
+  ],
+  "data_gaps": [
+    {
+      "item": "Despesa de juros isolada (interest_expense)",
+      "why_it_matters": "Sem separar juros e encargos da divida do resultado financeiro total, nao se calcula a cobertura de caixa ex-variacao cambial/monetaria. O release traz 'Despesas Financeiras' R$ 797 mm (inclui cambio e swaps) e 'Juros Pagos/Recebidos' R$ 422 mm em regime de caixa liquido, mas nao uma linha de juros sobre a divida separada da variacao cambial e do custo de swaps.",
+      "blocking": false,
+      "missing_keys": ["interest_expense"]
+    },
+    {
+      "item": "Divida liquida como fato verificavel (net_debt)",
+      "why_it_matters": "A Companhia reporta a divida liquida sob o rotulo 'Endividamento Liquido' (R$ 24.041 mm), termo nao-canonico que o verificador nao consegue atribuir sem ambiguidade. A metrica de alavancagem e computada por derivacao (divida bruta IFRS 'Emprestimos, financiamentos e debentures' menos caixa+TVM = R$ 24.702 mm), um piso conservador que nao abate os derivativos de hedge da divida, diferentemente do numero gerencial da Companhia (R$ 24.041 mm).",
+      "blocking": false,
+      "missing_keys": ["net_debt"]
+    },
+    {
+      "item": "Escrituras das debentures (numeros de emissao, series, ISIN/codigo B3, garantias, covenants especificos, enquadramento na Lei 12.431)",
+      "why_it_matters": "O ITR identifica duas debentures diretas apenas por indexador e vencimento (uma em moeda nacional, taxa contratual IPCA+6,05% convertida por swap para 99,48% CDI, venc. 15/08/2039, saldo ~R$ 1.425 mm; outra em moeda estrangeira, contratual 114,65% CDI convertida por swap para USD+5,40%, venc. 19/03/2029, saldo ~R$ 1.005 mm), alem de debentures que lastreiam CRAs (IPCA+3,5% a IPCA+6,7694%). Sem as escrituras nao ha numero de emissao, codigo B3, garantia formal, covenants proprios nem confirmacao de enquadramento na Lei 12.431 -- o que impede instanciar os instrumentos e comparar carrego liquido de IR entre PF e PJ. A nota 16.5 indica que apenas BNDES, Finnvera e BID/IFC/JICA tem garantias reais; as demais linhas, incluindo debentures, sao quirografarias.",
+      "blocking": true,
+      "missing_keys": ["incentivada_12431"]
+    },
+    {
+      "item": "Preco/spread das debentures Klabin no mercado secundario (ANBIMA)",
+      "why_it_matters": "Converte 'o spread que eu exigiria' em 'o spread ofertado compensa'. Sem o spread indicativo corrente contra CDI ou NTN-B, e sem o enquadramento tributario, a adequacao de preco fica em aberto.",
+      "blocking": true,
+      "missing_keys": []
+    },
+    {
+      "item": "EBITDA por segmento e preco realizado de celulose/papel-cartao",
+      "why_it_matters": "Para estimar EBITDA mid-cycle e a alavancagem normalizada seria preciso decompor margem por negocio e o preco realizado no ponto do ciclo. O release traz volume e receita por segmento, mas o EBITDA e consolidado.",
+      "blocking": false,
+      "missing_keys": []
+    }
+  ],
+  "opinion": {
+    "decision": "conditional",
+    "conditions": [
+      "Obter a escritura das debentures diretas: numero de emissao, garantia (esperada quirografaria por exclusao na nota 16.5), covenants proprios, cross-default e enquadramento na Lei 12.431",
+      "Confirmar o enquadramento incentivada (Lei 12.431) da debenture IPCA+ de longo prazo antes de comparar carrego: se incentivada, avaliar apenas para PF buy-and-hold; para PJ o beneficio de IR e reduzido",
+      "Observar o spread indicativo ANBIMA no secundario acima do minimo exigido (ver required_spread) para o indexador correspondente",
+      "Monitorar a manutencao da trajetoria de desalavancagem (DL/EBITDA <= 3,3x) e a nao-expansao do risco sacado"
+    ],
+    "implied_rating": "AAA(bra)",
+    "rating_scale": "brazilian national",
+    "rating_bias": "positive",
+    "public_rating": "Fitch AAA(bra) / BB+ global, perspectiva revisada para Positiva (mar-26); Moody's AAA.br / Ba1 global, estavel (p.35 do release)",
+    "confidence": "medium-high",
+    "required_spread": [
+      {
+        "index": "CDI",
+        "tenor_years": 13.0,
+        "min_spread_bps": 120.0,
+        "max_spread_bps": 170.0,
+        "benchmark_note": "Debenture domestica pos-swap 99,48% CDI (~equivalente CDI+ baixo), venc. 2039. Exijo premio sobre transmissoras AAA (CDI+80-110) pela ciclicidade de commodity, mesmo com escala nacional AAA(bra)."
+      },
+      {
+        "index": "IPCA",
+        "tenor_years": 13.0,
+        "min_spread_bps": 30.0,
+        "max_spread_bps": 90.0,
+        "benchmark_note": "vs NTN-B de prazo comparavel. Faixa PRESSUPOE debenture NAO incentivada (tributada). Se confirmada incentivada Lei 12.431 para PF, o spread minimo exigido cai (o beneficio de IR sobre o retorno nominal justifica ate spread proximo de zero ou levemente negativo vs NTN-B). Requer confirmacao do enquadramento."
+      }
+    ],
+    "thesis": "Klabin e uma produtora integrada de papel e celulose com base florestal propria, portfolio diversificado (celulose de fibra curta/longa/fluff, papel-cartao/containerboard e embalagens) e escala exportadora. O credito e solido para o padrao nacional: AAA(bra)/AAA.br pelas duas agencias, desalavancagem consistente (DL/EBITDA em R$ de 4,0x para 3,1x em quatro trimestres), liquidez de R$ 8,9 bi cobrindo ~3,8x o curto prazo, prazo medio de divida de 85 meses com 93% em longo prazo, e -- fato relevante e favoravel ao credor -- ausencia de covenants financeiros de manutencao que disparem vencimento antecipado (ITR nota 16.6). O prejuizo de R$ 497 mm no 1T26 e contabil e nao-caixa, dirigido pela variacao negativa do valor justo dos ativos biologicos (-R$ 764 mm no EBIT) e pelo resultado financeiro; o EBITDA de R$ 1,7 bi e a geracao de caixa operacional permanecem positivos. A decisao e condicional porque o credito da EMPRESA e melhor conhecido do que os TERMOS das debentures: sem as escrituras nao se confirma garantia, enquadramento na Lei 12.431 nem o spread de secundario -- e para um titulo de credito e o preco relativo ao risco, nao a qualidade do ativo, que decide.",
+    "bear_case": "O caso contra investir sem ressalva e material. Primeiro, a alavancagem confortavel de 3,1x esta medida perto do topo do ciclo de precos de celulose e papel-cartao; sobre EBITDA mid-cycle a alavancagem verdadeira e maior, e a apreciacao do real ja comprimiu o EBITDA em 10% a/a. Segundo, 84% da divida e em moeda estrangeira e a Companhia acaba de imprimir prejuizo e um FCF livre negativo de R$ 404 mm no trimestre, com capex de expansao ainda em curso -- a desalavancagem depende de preco de commodity, cambio e disciplina de capex, nenhum sob controle da empresa. Terceiro, ha divida em substancia fora da linha de emprestimos: risco sacado (~R$ 2,2 bi) e pre-pagamentos de exportacao, que a alavancagem manchete nao captura, e a propria divida liquida gerencial (R$ 24,0 bi) abate ~R$ 0,66 bi de derivativos que uma leitura conservadora (R$ 24,7 bi) mantem. Quarto, a ausencia de covenants financeiros -- boa para o risco de aceleracao -- e tambem ausencia de PROTECAO: o credor nao tem gatilho contratual se a alavancagem disparar. Esse caso perde, hoje, por tres razoes: o rating nacional AAA(bra) e o outlook positivo da Fitch em direcao ao grau de investimento global; a liquidez robusta e o perfil de vencimentos alongado que tornam a Companhia resiliente a um mercado de credito fechado; e o fato de o prejuizo ser nao-caixa. Mas perde por margem, e o veredito e conditional -- nao invest -- justamente porque o premio de spread precisa pagar a ciclicidade e a fraca protecao contratual, e isso so se verifica com o preco de secundario em maos."
+  }
+}

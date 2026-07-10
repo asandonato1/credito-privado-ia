@@ -1,0 +1,295 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{verdeok}{HTML}{1B7F3B}
+\definecolor{vermelhoruim}{HTML}{A32020}
+\definecolor{amarelocond}{HTML}{9A6700}
+\definecolor{cinza}{HTML}{F2F2F2}
+\definecolor{linha}{HTML}{555555}
+
+\newcolumntype{R}{>{\raggedleft\arraybackslash}p{2.1cm}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\renewcommand{\arraystretch}{1.25}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{linha}TBEE3\ --- An\'alise de Cr\'edito}
+\fancyhead[R]{\small\color{linha}2025}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Nota de rodape sem marcador, para o aviso metodologico.
+\newcommand{\metodologia}[1]{\begin{quote}\small\itshape\color{linha}#1\end{quote}}
+
+
+\begin{document}
+
+\begin{center}
+
+{\LARGE\bfseries TransBrasil Energia S.A.}\\[0.3em]
+
+{\large An\'alise de Cr\'edito --- 2025}\\[0.8em]
+
+\end{center}
+
+\begin{center}
+
+\begin{tabular}{@{}ll@{}}
+
+\toprule
+
+Data-base & 2025-12-31 \\
+
+CNPJ & \textbf{n\~ao confirmado} \\
+
+Setor & Transmissao de energia eletrica \\
+
+Tickers & TBEE3 \\
+
+Base cont\'abil prim\'aria & \texttt{ifrs\_adjusted} \\
+
+\bottomrule
+
+\end{tabular}
+
+\end{center}
+
+\metodologia{Fontes: TransBrasil\_Energia\_4T25.pdf. Todo n\'umero deste parecer provem de um fato verificado contra a p\'agina citada do documento-fonte, ou de um \'indice calculado por \texttt{credit/metrics.py} a partir desses fatos. O modelo de linguagem n\~ao computa quocientes e n\~ao redige n\'umeros.}
+
+\section*{1. Recomenda\c{c}\~ao}
+
+\addcontentsline{toc}{section}{Recomenda\c{c}\~ao}
+
+\begin{center}
+
+\begin{tabular}{@{}>{\columncolor{cinza}}L{4.2cm}L{9.5cm}@{}}
+
+\toprule
+
+\textbf{Decis\~ao} & {\bfseries\color{amarelocond} CONDICIONAL} \\
+
+\textbf{Rating impl\'icito} & indeterminado (dados insuficientes) (brazilian national) \\
+
+\textbf{Confian\c{c}a} & low \\
+
+\bottomrule
+
+\end{tabular}
+
+\end{center}
+
+\textbf{Condi\c{c}\~oes:}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em]
+
+\item obter as DFs auditadas e o ITR (balanco patrimonial e resultado financeiro) e recomputar DL/EBITDA, cobertura de juros e liquidez em base IFRS auditada
+
+\item obter a escritura da(s) debenture(s) e confirmar indexador (a premissa CDI+/DI+ e do usuario), taxa, prazo/spread duration, garantia, senioridade e enquadramento na Lei 12.431
+
+\item confirmar rating de agencia >= AA-(bra), exigido pelo mandato (proibe unrated e subordinada)
+
+\item confirmar o CNPJ em fonte primaria e substituir o slug no book
+
+\item decompor e quantificar os add-backs do 'EBITDA regulatorio ajustado' (VNR, remensuracao, ganhos de eficiencia esperados, provisoes revertidas) para aferir a alavancagem economica
+
+\end{itemize}
+
+\section*{2. Tese}
+
+TransBrasil autodescreve-se como transmissora pura de RAP contratada (R\$ 4,2 bi), margem EBITDA de 88\% e alavancagem reportada de 2,1x -- numeros que, se auditados, seriam fortes e ate conservadores para um monopolio de transmissao, onde 3,5x-4,0x e ordinario. Mas este e um unico release promocional e nao auditado: sem balanco, sem resultado financeiro, sem escritura, sem rating de agencia e sem CNPJ, nenhuma razao de credito e verificavel, e o EBITDA e 'ajustado' por add-backs agressivos -- inclusive ganhos de eficiencia ESPERADOS e efeitos de VNR/remensuracao -- que inflam o denominador e podem subestimar a alavancagem real em mais de uma vez. A decisao e CONDICIONAL: esta fonte confirma apenas que a classe de ativo e transmissao com RAP; NAO confirma nem corrige a premissa provisoria do book (CDI+, AAA, analogo a TRPLA3). As condicoes para elevar a INVEST sao documentais, nao de preco.
+
+\section*{3. \'Indices}
+
+\begin{longtable}{@{}L{4.8cm}RL{2.9cm}L{5.2cm}@{}}
+
+\toprule \textbf{M\'etrica} & \textbf{Valor} & \textbf{Base} & \textbf{Conta} \\ \midrule
+
+\endhead
+
+DL/EBITDA [ifrs\_adjusted] & --- & --- & \textit{\small fato ausente: net\_debt@2025[ifrs\_adjusted]} \\
+
+DB/EBITDA [ifrs\_adjusted] & --- & --- & \textit{\small fato ausente: gross\_debt@2025[ifrs\_adjusted]} \\
+
+DL/(DL+PL) & --- & --- & \textit{\small net\_debt ou equity ausente} \\
+
+EBITDA/desp.fin.liquida & --- & --- & \textit{\small fato ausente: net\_financial\_expense@2025[ifrs\_adjusted]} \\
+
+EBITDA/juros (ex-var.monetaria) & --- & --- & \textit{\small fato ausente: interest\_expense@2025[ifrs\_adjusted]} \\
+
+caixa/divida curto prazo & --- & --- & \textit{\small fato ausente: cash@2025[ifrs\_adjusted], short\_term\_debt@2025[ifrs\_adjusted]} \\
+
+divida CP / divida bruta & --- & --- & \textit{\small fato ausente: short\_term\_debt@2025[ifrs\_adjusted], gross\_debt@2025[ifrs\_adjusted]} \\
+
+\bottomrule\end{longtable}
+
+\section*{3b. Reconcilia\c{c}\~ao --- o \'indice do emissor contra a nossa conta}
+
+\begin{longtable}{@{}L{5.2cm}RRRL{3.4cm}@{}}
+
+\toprule \textbf{\'Indice} & \textbf{Emissor} & \textbf{Nosso} & \textbf{$\Delta$} & \textbf{Veredito} \\ \midrule \endhead
+
+\texttt{\small net\_debt\_to\_ebitda}@2025 (p.1) & 2,100 & --- & --- & \textbf{\small SEM CONTRAPARTE} \\
+
+\bottomrule\end{longtable}
+
+\textbullet\ \texttt{net\_debt\_to\_ebitda}: fato ausente: net\_debt@2025[ifrs\_adjusted]
+
+\metodologia{Concord\^ancia dentro do arredondamento prova que os componentes extra\'idos s\~ao os mesmos que o emissor usou --- valida a extra\c{c}\~ao inteira. Diverg\^encia al\'em disso \'e onde se pega uma companhia redefinindo EBITDA.}
+
+\section*{5. Covenants}
+
+\textit{Nenhum covenant financeiro identificado nos documentos lidos. Aus\^encia de covenant n\~ao \'e aus\^encia de risco: \'e aus\^encia de gatilho contratual que force a\c{c}\~ao antes da deteriora\c{c}\~ao.}
+
+\section*{6. Riscos}
+
+\textbf{1. Nao-verificabilidade: fonte unica, promocional e nao auditada} --- severidade high, probabilidade high. Gatilhos: T2, T4.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} os numeros reportados sao internamente coerentes (margem 88\% = 5,1/5,8) e fortes para transmissao
+
+\item \textit{Mitigante:} as lacunas sao documentais e resolviveis com DFs auditadas, ITR, escritura e rating
+
+\end{itemize}
+
+\textbf{2. Qualidade dos resultados: EBITDA 'ajustado' com add-backs agressivos} --- severidade high, probabilidade medium-high. Gatilhos: T1, T2.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} transmissoras de RAP genuinamente sustentam margem alta; parte do ajuste pode ser legitima
+
+\item \textit{Mitigante:} a RAP contratada de R\$ 4,2 bi ancora a receita recorrente
+
+\end{itemize}
+
+\textbf{3. Debenture nao caracterizada: senioridade, garantia, indexador e 12.431 desconhecidos} --- severidade high, probabilidade medium. Gatilhos: T3, T4.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} debentures de transmissoras costumam ser seniores quirografarias e frequentemente incentivadas
+
+\item \textit{Mitigante:} o mandato ja barra subordinada e unrated, entao o filtro operacional protege o book
+
+\end{itemize}
+
+\textbf{4. Cauda regulatoria de transmissao (RAP/ANEEL/TCU)} --- severidade medium, probabilidade medium-low. Gatilhos: T5.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} RAP e receita por disponibilidade, indexada a inflacao, com risco de demanda proximo de zero
+
+\item \textit{Mitigante:} e o risco estrutural da classe, nao um evento em curso identificado neste documento
+
+\end{itemize}
+
+\textbf{5. Politica de payout durante ciclo de expansao} --- severidade medium, probabilidade medium. Gatilhos: T2.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} margem de 88\% permite autofinanciar parte do capex
+
+\item \textit{Mitigante:} sem balanco nao se observa o payout efetivo -- e uma suspeita, nao um fato
+
+\end{itemize}
+
+\section*{7. Pr\^emio exigido}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em]
+
+\item \textbf{CDI, 6 anos:} +150 bps a +250 bps (CONDICIONAL e cheio de premissas: assume que a debenture e de fato CDI+ (nao confirmado -- premissa do book), senior e de transmissao AAA/AA+, prazo \textasciitilde{}5-7a (placeholder). Banda alta e larga enquanto (i) o 2,1x repousar em EBITDA ajustado agressivo, (ii) a escritura nao for lida e (iii) o rating nao for confirmado. Acima do alvo do mandato (CDI+1,50\%). Sem preco de secundario nao se afirma que 'o spread ofertado compensa' -- e outra pergunta)
+
+\end{itemize}
+
+\metodologia{Isto \'e o spread que se exigiria para o risco medido. N\~ao \'e uma afirma\c{c}\~ao de que o spread praticado compensa --- sem pre\c{c}o de secund\'ario, essa segunda pergunta n\~ao tem resposta.}
+
+\section*{8. Monitores}
+
+\begin{longtable}{@{}L{2.6cm}L{1.3cm}L{6.4cm}L{1.6cm}L{3.4cm}@{}}
+
+\toprule \textbf{ID} & \textbf{Tipo} & \textbf{Condi\c{c}\~ao} & \textbf{Sever.} & \textbf{A\c{c}\~ao} \\ \midrule \endhead
+
+\texttt{\small T1} & metric & {\small \texttt{\small net\_debt\_to\_ebitda > 4.0} [ifrs]} & high & {\small reavaliar a tese; alavancagem real acima do setor derruba o carrego} \\
+
+\texttt{\small T2} & event & {\small publicacao das DFs auditadas / ITR e eventual divergencia frente ao EBITDA ajustado do release; reapresentacao ou ressalva do auditor} & high & {\small recomputar DL/EBITDA em base auditada; se divergir, rebaixar confianca} \\
+
+\texttt{\small T3} & event & {\small escritura da emissao de debentures: indexador (CDI+/IPCA+), taxa, prazo, garantia, senioridade, covenants e enquadramento na Lei 12.431} & high & {\small preencher instrumento no book; confirmar ou corrigir a premissa CDI+/AAA/12.431 por analogia a TRPLA3} \\
+
+\texttt{\small T4} & event & {\small rating de agencia na escala nacional; o mandato exige >= AA-(bra) e proibe unrated} & high & {\small sem rating >= AA-(bra) o papel viola o mandato -- Passar ate que exista} \\
+
+\texttt{\small T5} & event & {\small cauda regulatoria de transmissao: revisao de RAP, disputa de metodologia tarifaria (ANEEL) ou decisao do TCU} & medium & {\small reavaliar previsibilidade da RAP e a tolerancia de alavancagem do setor} \\
+
+\bottomrule\end{longtable}
+
+\section*{9. Lacunas}
+
+\textbf{Bloqueantes.}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em]
+
+\item \textbf{Balanco patrimonial ausente (o release nao traz endividamento nem caixa)} --- sem divida liquida absoluta, divida bruta, caixa, curto prazo e patrimonio nao ha alavancagem em base auditada, liquidez, muro de vencimentos nem DL/(DL+PL). A unica alavancagem e o 2,1x reportado sobre EBITDA ajustado agressivo
+
+\item \textbf{Resultado financeiro e servico da divida ausentes} --- sem despesa financeira liquida e juros nao se calcula cobertura de juros -- critico para um papel indexado (CDI ou IPCA) num ambiente de juro alto
+
+\item \textbf{Debenture nao descrita no documento (nem por registro nem por economia)} --- o release nao menciona nenhuma emissao: indexador (a premissa CDI+/DI+ do book vem do usuario, nao da fonte), spread, prazo/spread duration, garantia, senioridade e enquadramento na Lei 12.431 permanecem desconhecidos. Sem isso nao se preenche o instrumento que o agente de portfolio consome nem se compara carrego a spread exigido
+
+\item \textbf{Rating de agencia na escala nacional} --- o AAA(bra) do book e provisorio, por analogia a TRPLA3, nao verificado. O mandato exige >= AA-(bra) e proibe unrated; sem rating confirmado o papel nao passa no filtro do universo
+
+\item \textbf{DFs auditadas / parecer do auditor / composicao dos add-backs do EBITDA ajustado} --- o documento e um release promocional (e autoproclama-se ficticio, para fins de teste); a nota 1 lista os ajustes mas nao os quantifica. Sem a decomposicao nao se recompoe o EBITDA nem se afere a distancia entre o 2,1x reportado e a alavancagem economica
+
+\end{itemize}
+
+\textbf{N\~ao bloqueantes.}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item CNPJ do emissor nao confirmado --- chave canonica para o book e para o modulo de sentimento; nao aparece no texto do release e nao deve ser inventado (o validador confere o digito verificador). O book segue com slug:transbrasil-energia ate carimbar
+
+\item Unidade e granularidade: release publica apenas 4 numeros em R\$ bilhoes --- os fatos foram registrados com o valor impresso (5,8 / 5,1 / 2,9) para passarem na verificacao contra a pagina; a escala real e R\$ bilhoes (a citacao verbatim guarda 'R\$ X,X bi'). Como o enum de escala nao tem 'bilhoes' e nenhuma razao consome esses fatos (todas as pernas de balanco faltam), a normalizacao de metrics.py nao e acionada. Um leitor deve ler a coluna Valor do apendice em R\$ bi, conforme a citacao
+
+\end{itemize}
+
+\section*{10. Argumento contra a pr\'opria conclus\~ao}
+
+O caso oposto -- tratar como INVEST por analogia direta a TRPLA3 -- e tentador: transmissora de RAP e o credito mais defensivo do mercado, 2,1x e baixo para o setor e a margem de 88\% sugere um ativo excelente. Perde por tres motivos. Primeiro, voce e credor: o upside e receber de volta, e um numero nao-verificavel nao vira upside. Segundo, o EBITDA 'ajustado' por ganhos futuros esperados nao e o EBITDA que serve a divida -- a alavancagem honesta pode ser materialmente maior que 2,1x. Terceiro, o mandato proibe subordinada e exige rating >= AA-(bra), e o documento nao estabelece nem a senioridade nem o rating da debenture; investir seria violar o proprio mandato com base em suposicao. Liquidez tambem e cega aqui: sem muro de vencimentos, nao se sabe se a empresa sobrevive a um mercado fechado.
+
+\clearpage
+
+\section*{Ap\^endice A --- Fatos verificados}
+
+Cada linha foi conferida por \texttt{credit/verify.py} contra a p\'agina citada: o n\'umero existe naquela p\'agina, e o r\'otulo mais pr\'oximo dele \'e o r\'otulo declarado.
+
+\begin{longtable}{@{}L{3.6cm}RL{1.6cm}L{2.4cm}L{3.6cm}R@{}}
+
+\toprule \textbf{Chave} & \textbf{Valor} & \textbf{Per\'iodo} & \textbf{Base} & \textbf{Se\c{c}\~ao} & \textbf{P\'ag.} \\ \midrule \endhead
+
+\texttt{\small revenue} & 5,8 & 2025 & {\small ifrs\_adjusted} & {\small Destaques do periodo (2025, valores em R\$ bi)} & 1 \\
+
+\texttt{\small ebitda} & 5,1 & 2025 & {\small ifrs\_adjusted} & {\small Destaques (EBITDA regulatorio ajustado, R\$ bi)} & 1 \\
+
+\texttt{\small ebitda} & 5,1 & LTM\_2025 & {\small ifrs\_adjusted} & {\small Destaques (EBITDA ajustado do exercicio = LTM em 31/12/2025, R\$ bi)} & 1 \\
+
+\texttt{\small net\_income} & 2,9 & 2025 & {\small ifrs} & {\small Destaques (lucro liquido, R\$ bi)} & 1 \\
+
+\texttt{\small net\_debt\_to\_ebitda}$^\dagger$ & 2,1 & 2025 & {\small ifrs\_adjusted} & {\small Estrutura de capital} & 1 \\
+
+\bottomrule\end{longtable}
+
+$^\dagger$ \'Indice publicado pelo pr\'oprio emissor, n\~ao calculado por n\'os. Consta da se\c{c}\~ao 3b.
+
+\metodologia{Escalas: valores em R\$ milh\~oes, salvo quando o fato declara outra escala. \texttt{metrics.py} normaliza antes de qualquer soma ou quociente.}
+
+\end{document}

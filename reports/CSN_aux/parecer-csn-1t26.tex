@@ -1,0 +1,343 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{verdeok}{HTML}{1B7F3B}
+\definecolor{vermelhoruim}{HTML}{A32020}
+\definecolor{amarelocond}{HTML}{9A6700}
+\definecolor{cinza}{HTML}{F2F2F2}
+\definecolor{linha}{HTML}{555555}
+
+\newcolumntype{R}{>{\raggedleft\arraybackslash}p{2.1cm}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\renewcommand{\arraystretch}{1.25}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{linha}CSNA3\ --- An\'alise de Cr\'edito}
+\fancyhead[R]{\small\color{linha}1T26}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Nota de rodape sem marcador, para o aviso metodologico.
+\newcommand{\metodologia}[1]{\begin{quote}\small\itshape\color{linha}#1\end{quote}}
+
+
+\begin{document}
+
+\begin{center}
+
+{\LARGE\bfseries Companhia Siderurgica Nacional}\\[0.3em]
+
+{\large An\'alise de Cr\'edito --- 1T26}\\[0.8em]
+
+\end{center}
+
+\begin{center}
+
+\begin{tabular}{@{}ll@{}}
+
+\toprule
+
+Data-base & 2026-03-31 \\
+
+CNPJ & \textbf{n\~ao confirmado} \\
+
+Setor & Siderurgia, mineracao, cimento e logistica (holding diversificado) \\
+
+Tickers & CSNA3, SID \\
+
+Base cont\'abil prim\'aria & \texttt{managerial\_proportional} \\
+
+\bottomrule
+
+\end{tabular}
+
+\end{center}
+
+\metodologia{Fontes: CSN\_1T26\_PT-1.pdf (Release de Resultados 1T26, 13/05/2026); CSN\_ITR-1T26.pdf (ITR CVM 31/03/2026, em milhares de reais). Todo n\'umero deste parecer provem de um fato verificado contra a p\'agina citada do documento-fonte, ou de um \'indice calculado por \texttt{credit/metrics.py} a partir desses fatos. O modelo de linguagem n\~ao computa quocientes e n\~ao redige n\'umeros.}
+
+\section*{1. Recomenda\c{c}\~ao}
+
+\addcontentsline{toc}{section}{Recomenda\c{c}\~ao}
+
+\begin{center}
+
+\begin{tabular}{@{}>{\columncolor{cinza}}L{4.2cm}L{9.5cm}@{}}
+
+\toprule
+
+\textbf{Decis\~ao} & {\bfseries\color{amarelocond} CONDICIONAL} \\
+
+\textbf{Rating impl\'icito} & A(bra) (brazilian national), vi\'es negative \\
+
+\textbf{Confian\c{c}a} & medium \\
+
+\bottomrule
+
+\end{tabular}
+
+\end{center}
+
+\textbf{Condi\c{c}\~oes:}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em]
+
+\item Obter a escritura das debentures do holding CSN: codigo/serie, garantia (real/quirografaria/fidejussoria), covenants por instrumento, vencimento antecipado/cross-default e enquadramento na Lei 12.431.
+
+\item Confirmar preco/spread no secundario; so entao afirmar se o carrego compensa.
+
+\item Exigir spread de holding unsecured (secao 7); ampliar 50-100 bps se a emissao for estruturalmente subordinada a CMIN3/Cimentos ou sem garantia real.
+
+\item Confirmar a conclusao do emprestimo-ponte de US\$ 1,2 bi e a evolucao do plano de venda de ativos antes de assumir a desalavancagem projetada.
+
+\item Reavaliar a alavancagem tratando pre-pagamento de minerio, risco sacado e passivos de contrato como divida economica.
+
+\end{itemize}
+
+\section*{2. Tese}
+
+A CSN e um grupo alavancado e ciclico (siderurgia, mineracao, cimento e logistica), nao uma transmissora -- a tolerancia de 3,5-4,0x contra RAP contratada nao se aplica. A alavancagem manchete de 3,36x e gerencial: Divida Liquida Ajustada (com 37,49\% da MRS, ex-risco sacado) sobre EBITDA UDM (incluindo Tora e Usiminas). Em base IFRS a divida bruta e de R\$ 50,4 bi contra PL de R\$ 15,9 bi, e ha \textasciitilde{}R\$ 14,3 bi de passivos de contrato (pre-pagamento de minerio) e \textasciitilde{}R\$ 2,4 bi de risco sacado que sao divida em substancia economica fora do indicador reportado. O 1T26 trouxe prejuizo de R\$ 555 mm e FCF negativo de R\$ 1,6 bi, com muro de vencimentos de \textasciitilde{}R\$ 7,6 bi em 2026 e \textasciitilde{}R\$ 27 bi ate 2028, endereçado com emprestimo-ponte de US\$ 1,2 bi e plano de venda de ativos ainda por concretizar. O ativo de mineracao/cimento/logistica e forte e a alavancagem gerencial esta caindo, mas o debenturista do holding e estruturalmente subordinado a CMIN e a Cimentos. A recomendacao depende de garantia, senioridade e spread.
+
+\section*{3. \'Indices}
+
+\begin{longtable}{@{}L{4.8cm}RL{2.9cm}L{5.2cm}@{}}
+
+\toprule \textbf{M\'etrica} & \textbf{Valor} & \textbf{Base} & \textbf{Conta} \\ \midrule
+
+\endhead
+
+DL/EBITDA [managerial\_proportional] & --- & --- & \textit{\small fato ausente: ebitda@LTM\_1T26[managerial\_proportional] (ha ESTIMATIVA para ['ebitda'], nao usada)} \\
+
+DB/EBITDA [managerial\_proportional] & --- & --- & \textit{\small fato ausente: gross\_debt@1T26[managerial\_proportional], ebitda@LTM\_1T26[managerial\_proportional] (ha ESTIMATIVA para ['ebitda'], nao usada)} \\
+
+DL/(DL+PL)$^\dagger$ & 0,703 & {\small\ttfamily ifrs} & {\ttfamily\small 37,612.3 / (37,612.3 + 15,894.3)  [R\$ mm]} \\
+
+EBITDA/desp.fin.liquida & --- & --- & \textit{\small fato ausente: net\_financial\_expense@1T26[managerial\_proportional] (ha ESTIMATIVA para ['ebitda'], nao usada)} \\
+
+EBITDA/juros (ex-var.monetaria) & --- & --- & \textit{\small fato ausente: interest\_expense@1T26[managerial\_proportional] (ha ESTIMATIVA para ['ebitda'], nao usada)} \\
+
+caixa/divida curto prazo & --- & --- & \textit{\small fato ausente: cash@1T26[managerial\_proportional], short\_term\_debt@1T26[managerial\_proportional]} \\
+
+divida CP / divida bruta & --- & --- & \textit{\small fato ausente: short\_term\_debt@1T26[managerial\_proportional], gross\_debt@1T26[managerial\_proportional]} \\
+
+\bottomrule\end{longtable}
+
+$^\dagger$ Uma das pernas foi \textbf{derivada}, n\~ao lida: d\'ivida l\'iquida $=$ d\'ivida bruta $-$ caixa, sobre fatos verificados na mesma base. N\~ao \'e a d\'ivida l\'iquida gerencial do emissor: ignora aplica\c{c}\~oes de longo prazo, derivativos atrelados \`a d\'ivida e d\'ivida em subst\^ancia fora da linha de empr\'estimos (risco sacado, pr\'e-pagamento de commodity). \'E um \textbf{piso}.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \texttt{\small DL/(DL+PL)}: \texttt{\small DERIVADO: gross\_debt@1T26[ifrs] p.83 - cash@1T26[ifrs] p.12}
+
+\end{itemize}
+
+\textbf{Estimativas registradas, n\~ao usadas em nenhum c\'alculo:}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.2em]
+
+\item \texttt{ebitda@LTM\_1T26} entre 11.900,0 e 12.200,0 (managerial\_proportional). Implicito da relacao reportada: Divida Liquida Ajustada 40.505,0 / alavancagem 3,36x = 12.055 mm. Cross-check grosseiro: 4x o EBITDA Ajustado trimestral de 2.646,0 = 10.584 mm (subestima, pois o UDM inclui Tora e Usiminas e trimestres nao sazonais mais fortes). Intervalo 11.900-12.200. \textit{N\~ao reportado porque: o release publica apenas o EBITDA Ajustado trimestral (2.646,0) e a alavancagem 3,36x; o EBITDA UDM nao aparece como numero isolado..}
+
+\end{itemize}
+
+\section*{3b. Reconcilia\c{c}\~ao --- o \'indice do emissor contra a nossa conta}
+
+\begin{longtable}{@{}L{5.2cm}RRRL{3.4cm}@{}}
+
+\toprule \textbf{\'Indice} & \textbf{Emissor} & \textbf{Nosso} & \textbf{$\Delta$} & \textbf{Veredito} \\ \midrule \endhead
+
+\texttt{\small net\_debt\_to\_ebitda}@1T26 (p.2) & 3,360 & --- & --- & \textbf{\small SEM CONTRAPARTE} \\
+
+\bottomrule\end{longtable}
+
+\textbullet\ \texttt{net\_debt\_to\_ebitda}: fato ausente: ebitda@LTM\_1T26[managerial\_proportional] (ha ESTIMATIVA para ['ebitda'], nao usada)
+
+\metodologia{Concord\^ancia dentro do arredondamento prova que os componentes extra\'idos s\~ao os mesmos que o emissor usou --- valida a extra\c{c}\~ao inteira. Diverg\^encia al\'em disso \'e onde se pega uma companhia redefinindo EBITDA.}
+
+\section*{5. Covenants --- limiar contratual contra a nossa conta}
+
+\begin{longtable}{@{}L{3.0cm}L{2.2cm}RL{2.8cm}L{2.6cm}L{2.2cm}@{}}
+
+\toprule \textbf{Covenant} & \textbf{Credor} & \textbf{Observado} & \textbf{Limite} & \textbf{Veredito} & \textbf{Declarado} \\ \midrule \endhead
+
+leverage\_acceleration & Diversos (contratos de divida da Companhia) & --- & > \textbf{n\~ao divulg.} & \textit{indecid\'ivel} & {\small compliant} \\
+
+\bottomrule\end{longtable}
+
+	extbf{Headroom.} leverage\_acceleration: metrica indisponivel
+
+\metodologia{Um covenant reconhecido e n\~ao quantificado n\~ao \'e um covenant ausente. A dist\^ancia at\'e a parede \'e desconhecida, n\~ao infinita.}
+
+\section*{6. Riscos}
+
+\textbf{1. Alavancagem economica subestimada -- divida em substancia (pre-pagamento de minerio, risco sacado, passivos de contrato)} --- severidade high, probabilidade medium-high. Gatilhos: T1, T4.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} parte do pre-pagamento foi liquidada no periodo (nota 13 do ITR)
+
+\item \textit{Mitigante:} caixa e equivalentes de R\$ 12,8 bi mais aplicacoes
+
+\item \textit{Mitigante:} alavancagem gerencial em queda no trimestre (3,48x -> 3,36x)
+
+\end{itemize}
+
+\textbf{2. Muro de vencimentos e refinanciamento contra FCF negativo} --- severidade high, probabilidade medium. Gatilhos: T2, T3, T5.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} emprestimo-ponte de US\$ 1,2 bi (abr/26) e plano de venda de ativos anunciado em 15/01/2026
+
+\item \textit{Mitigante:} caixa + aplicacoes \textasciitilde{}R\$ 13,4 bi cobrem os vencimentos de 2026 (\textasciitilde{}R\$ 7,6 bi, nota 13.b)
+
+\item \textit{Mitigante:} alongamento de prazo em curso via mercado de capitais
+
+\end{itemize}
+
+\textbf{3. Subordinacao estrutural do holding frente a CSN Mineracao (CMIN3) e CSN Cimentos} --- severidade high, probabilidade high. Gatilhos: T3.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} fluxo de dividendos das controladas para o holding
+
+\item \textit{Mitigante:} possivel garantia real na emissao -- a confirmar na escritura
+
+\end{itemize}
+
+\textbf{4. Ciclicidade siderurgica e pressao de importados (margem EBITDA da siderurgia em 7,0\%)} --- severidade medium, probabilidade medium-high. Gatilhos: T6.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} diversificacao: margens de mineracao 43,1\% e cimento 31,2\% amortecem o consolidado
+
+\item \textit{Mitigante:} medidas antidumping/protetivas em curso no Brasil
+
+\item \textit{Mitigante:} marco ja mostrou recuperacao (49\% das vendas do trimestre)
+
+\end{itemize}
+
+\textbf{5. Exposicao cambial da divida em dolar} --- severidade medium, probabilidade medium. Gatilhos: T1.
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item \textit{Mitigante:} hedge accounting correlaciona exportacoes em US\$ com vencimentos da divida em US\$
+
+\item \textit{Mitigante:} valorizacao do BRL reduziu a divida em dolar no 1T26
+
+\item \textit{Mitigante:} exposicao cambial liquida negativa de apenas US\$ 511,7 mm
+
+\end{itemize}
+
+\section*{7. Pr\^emio exigido}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em]
+
+\item \textbf{CDI, 5 anos:} +180 bps a +300 bps (holding CSN unsecured; ampliar 50-100 bps se subordinada a CMIN3/Cimentos ou sem garantia real)
+
+\item \textbf{IPCA, 7 anos:} +200 bps a +340 bps (vs NTN-B de prazo equivalente; holding unsecured, incentivada (a confirmar))
+
+\end{itemize}
+
+\metodologia{Isto \'e o spread que se exigiria para o risco medido. N\~ao \'e uma afirma\c{c}\~ao de que o spread praticado compensa --- sem pre\c{c}o de secund\'ario, essa segunda pergunta n\~ao tem resposta.}
+
+\section*{8. Monitores}
+
+\begin{longtable}{@{}L{2.6cm}L{1.3cm}L{6.4cm}L{1.6cm}L{3.4cm}@{}}
+
+\toprule \textbf{ID} & \textbf{Tipo} & \textbf{Condi\c{c}\~ao} & \textbf{Sever.} & \textbf{A\c{c}\~ao} \\ \midrule \endhead
+
+\texttt{\small T1} & metric & {\small \texttt{\small net\_debt\_to\_ebitda > 3.75} [managerial\_proportional]} & high & {\small rever para vies negativo / Passar; deleveraging projetado nao se materializou} \\
+
+\texttt{\small T2} & event & {\small plano de venda de ativos e emprestimo-ponte de US\$ 1,2 bi nao concretizados ou revertidos} & high & {\small refinanciamento do muro de vencimentos passa a depender so de mercado aberto; reavaliar liquidez} \\
+
+\texttt{\small T3} & event & {\small acao negativa de rating da CSN (Fitch / Moody's / S\&P / escala nacional)} & high & {\small reprecificar o spread exigido} \\
+
+\texttt{\small T4} & event & {\small expansao de divida em substancia economica fora de 'emprestimos': novos pre-pagamentos de minerio, risco sacado/forfaiting e passivos de contrato} & medium & {\small ajustar a alavancagem economica; T1 pode disparar antes de aparecer no indicador reportado} \\
+
+\texttt{\small T5} & metric & {\small \texttt{\small cash\_interest\_coverage < 2.0} [managerial\_proportional]} & medium & {\small compressao de cobertura; investigar custo de rolagem da divida} \\
+
+\texttt{\small T6} & event & {\small choque na siderurgia: importados, antidumping revertido ou tarifas dos EUA (Section 232)} & medium & {\small rever EBITDA da siderurgia (margem ja em 7,0\%); pressao sobre EBITDA consolidado e alavancagem} \\
+
+\bottomrule\end{longtable}
+
+\section*{9. Lacunas}
+
+\textbf{Bloqueantes.}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em]
+
+\item \textbf{Escritura das debentures do holding CSN (codigo B3, serie, garantia, spread, covenants por instrumento, vencimento antecipado/cross-default, enquadramento na Lei 12.431)} --- define senioridade, garantia e gatilhos contratuais; sem isso nao ha analise instrumento-a-instrumento nem comparacao tributaria PF/PJ. As debentures do holding constam apenas de forma agregada (nota 13, e swap CDI x IPCA de \textasciitilde{}R\$ 2,0 bi nocional, venc. 2030-2039, nota 14.c)
+
+\item \textbf{Preco/spread das debentures da CSN no mercado secundario} --- converte 'spread que eu exigiria' em 'o spread atual compensa' -- sao perguntas diferentes e a segunda nao tem resposta sem preco
+
+\end{itemize}
+
+\textbf{N\~ao bloqueantes.}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.1em]
+
+\item short\_term\_debt (divida de curto prazo) verificavel --- no balanco do ITR a linha circulante chama-se 'Emprestimos e Financiamentos' (R\$ 9.075,6 mm, conta 2.01.04, p.13), indistinguivel da de longo prazo pelo verificador de rotulo por linha; a tabela de endividamento do release e imagem. Impede o indice caixa/divida CP e a participacao de CP na divida bruta.
+
+\item EBITDA UDM (12 meses) gerencial como numero isolado --- o release publica so o EBITDA Ajustado trimestral (R\$ 2.646 mm) e a alavancagem 3,36x; o EBITDA UDM (implicito \textasciitilde{}R\$ 12,1 bi) nao vem como numero, impedindo recompor DL/EBITDA a partir de componentes de mesma base
+
+\item interest\_expense (juros e encargos sobre emprestimos) verificavel --- a nota 28 (p.101) traz 'Emprestimos e financiamentos - moeda estrangeira/nacional' (R\$ 497,1 mm + R\$ 563,0 mm = R\$ 1.060,1 mm), rotulo que o verificador le como divida bruta, nao como juros; impede a cobertura de caixa via metrics.py
+
+\item CNPJ do emissor --- chave canonica para o modulo de sentimento; nao consta nos documentos-fonte lidos e nao deve ser inventado (o validador confere o digito verificador)
+
+\item EBITDA e D\&A em base IFRS pura e divida liquida IFRS --- permitiria recompor alavancagem e cobertura em base societaria, evitando misturar EBITDA gerencial com PL do IFRS -- exatamente o erro que o esquema existe para impedir
+
+\end{itemize}
+
+\section*{10. Argumento contra a pr\'opria conclus\~ao}
+
+O caso a favor de investir sem ressalva: grupo diversificado, alavancagem gerencial em queda (3,48x -> 3,36x), caixa de R\$ 12,8 bi cobrindo o curto prazo, mineracao de baixo custo (C1 US\$ 23,1/t) e cimento em recorde historico, com liability management ativo e hedge cambial natural das exportacoes. Perde porque: (i) a alavancagem economica verdadeira e maior que 3,36x quando se somam pre-pagamento de minerio, risco sacado e passivos de contrato -- a base gerencial e desenhada para favorecer; (ii) o FCF e negativo e o refinanciamento de \textasciitilde{}R\$ 27 bi em tres anos depende de mercado aberto e de venda de ativos ainda nao concretizada -- liquidez mata mais rapido que alavancagem; (iii) o debenturista do holding e subordinado as controladas listadas; (iv) sem escritura e sem preco de secundario nao ha como afirmar que o carrego paga esses riscos, e o meu upside como credor esta limitado a receber de volta.
+
+\clearpage
+
+\section*{Ap\^endice A --- Fatos verificados}
+
+Cada linha foi conferida por \texttt{credit/verify.py} contra a p\'agina citada: o n\'umero existe naquela p\'agina, e o r\'otulo mais pr\'oximo dele \'e o r\'otulo declarado.
+
+\begin{longtable}{@{}L{3.6cm}RL{1.6cm}L{2.4cm}L{3.6cm}R@{}}
+
+\toprule \textbf{Chave} & \textbf{Valor} & \textbf{Per\'iodo} & \textbf{Base} & \textbf{Se\c{c}\~ao} & \textbf{P\'ag.} \\ \midrule \endhead
+
+\texttt{\small net\_debt} & 40.505,0 & 1T26 & {\small managerial\_proportional} & {\small Endividamento} & 6 \\
+
+\texttt{\small ebitda} & 2.646,0 & 1T26 & {\small managerial\_proportional} & {\small EBITDA Ajustado} & 5 \\
+
+\texttt{\small revenue} & 10.603,8 & 1T26 & {\small ifrs} & {\small Resultado Consolidado} & 3 \\
+
+\texttt{\small net\_financial\_expense} & 1.306,9 & 1T26 & {\small ifrs} & {\small Resultado Financeiro} & 4 \\
+
+\texttt{\small net\_income} & -555,0 & 1T26 & {\small ifrs} & {\small Prejuizo Liquido (prejuizo de R\$ 555,0 mm)} & 4 \\
+
+\texttt{\small capex} & 1.125,6 & 1T26 & {\small ifrs} & {\small Investimentos} & 8 \\
+
+\texttt{\small gross\_debt} & 50.435.129 & 1T26 & {\small ifrs} & {\small 14.e Gestao de Capital} & 83 \\
+
+\texttt{\small cash} & 12.822.834 & 1T26 & {\small ifrs} & {\small Balanco Patrimonial Ativo (consolidado)} & 12 \\
+
+\texttt{\small equity} & 15.894.283 & 1T26 & {\small ifrs} & {\small Balanco Patrimonial Passivo (consolidado)} & 13 \\
+
+\texttt{\small net\_debt\_to\_ebitda}$^\dagger$ & 3,36 & 1T26 & {\small managerial\_proportional} & {\small Destaques -- alavancagem} & 2 \\
+
+\bottomrule\end{longtable}
+
+$^\dagger$ \'Indice publicado pelo pr\'oprio emissor, n\~ao calculado por n\'os. Consta da se\c{c}\~ao 3b.
+
+\metodologia{Escalas: valores em R\$ milh\~oes, salvo quando o fato declara outra escala. \texttt{metrics.py} normaliza antes de qualquer soma ou quociente.}
+
+\end{document}

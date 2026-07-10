@@ -1,0 +1,275 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{verdeok}{HTML}{1B7F3B}
+\definecolor{vermelhoruim}{HTML}{A32020}
+\definecolor{amarelocond}{HTML}{9A6700}
+\definecolor{cinzaescuro}{HTML}{5A5A5A}
+\definecolor{cinza}{HTML}{F2F2F2}
+\definecolor{linha}{HTML}{555555}
+
+\newcolumntype{R}{>{\raggedleft\arraybackslash}p{2.0cm}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\renewcommand{\arraystretch}{1.25}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{linha}Credito Privado CDI — high grade, duration zero}
+\fancyhead[R]{\small\color{linha}2026-07-09}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\metodologia}[1]{\begin{quote}\small\itshape\color{linha}#1\end{quote}}
+
+
+\begin{document}
+
+\begin{center}
+
+{\LARGE\bfseries Ader\^encia ao Mandato}\\[0.3em]
+
+{\large Credito Privado CDI — high grade, duration zero}\\[0.8em]
+
+\end{center}
+
+\begin{center}\begin{tabular}{@{}ll@{}}\toprule
+
+Data-base & 2026-07-09 \\
+
+Estrat\'egia & \texttt{credit\_carry} \\
+
+Patrim\^onio l\'iquido & 20.000.000 BRL \\
+
+Exposi\c{c}\~ao bruta & 1.900.000 (9,5\% do PL) \\
+
+Exposi\c{c}\~ao l\'iquida & 1.900.000 \\
+
+Caixa & 18.100.000 \\
+
+Benchmark & CDI \\
+
+\bottomrule\end{tabular}\end{center}
+
+\metodologia{Caixa n\~ao entra na exposi\c{c}\~ao bruta: cont\'a-lo inflaria a alavancagem e diluiria toda concentra\c{c}\~ao. Todo valor deste parecer \'e recalculado por \texttt{portfolio/checks.py} a partir das posi\c{c}\~oes; o modelo de linguagem n\~ao decide se um limite foi violado, e n\~ao redige n\'umeros.}
+
+\section*{1. Veredito}
+
+\begin{center}
+
+{\Large\bfseries\color{vermelhoruim} N\~AO ADERENTE}
+
+\end{center}
+
+\begin{center}\begin{tabular}{@{}lr@{}}\toprule
+
+{\color{vermelhoruim}\textbf{violacao}} & 1 regra(s) \\
+
+{\color{cinzaescuro}\textbf{nao avaliavel}} & 8 regra(s) \\
+
+{\color{amarelocond}\textbf{atencao}} & 2 regra(s) \\
+
+{\color{verdeok}\textbf{cumpre}} & 13 regra(s) \\
+
+\bottomrule\end{tabular}\end{center}
+
+\textbf{8 regra(s) n\~ao foram avaliadas por falta de dado.} Uma regra sem insumo n\~ao \'e uma regra cumprida. Ver se\c{c}\~ao 5.
+
+\section*{2. O que a carteira tem, de fato}
+
+\subsection*{2a. Unidades de risco --- o que se move junto}
+
+\begin{longtable}{@{}L{4.0cm}RRRL{5.4cm}@{}}\toprule
+
+\textbf{Unidade} & \textbf{Bruto} & \textbf{L\'iquido} & \textbf{\% bruto} & \textbf{Instrumentos} \\ \midrule \endhead
+
+ISA Energia & 1.900.000 & 1.900.000 & 100,0\% & {\small ISAE22, TRPLA3} \\
+
+\bottomrule\end{longtable}
+
+\metodologia{Uma unidade com v\'arios instrumentos n\~ao \'e uma cesta: \'e uma posi\c{c}\~ao. Quatro op\c{c}\~oes compradas contra 278 a\c{c}\~oes vendidas do mesmo subjacente s\~ao um trade, e o bruto que as soma mede o risco errado.}
+
+\subsection*{2b. Concentra\c{c}\~ao por nome}
+
+\begin{center}\begin{tabular}{@{}L{5.0cm}RR@{}}\toprule
+
+\textbf{Emissor} & \textbf{Exposi\c{c}\~ao} & \textbf{\% bruto} \\ \midrule
+
+ISA Energia & 1.900.000 & 100,0\% \\
+
+B3 (contraparte central) & 0 & 0,0\% \\
+
+\bottomrule\end{tabular}\end{center}
+
+\subsection*{2c. Concentra\c{c}\~ao por fator}
+
+\begin{longtable}{@{}L{5.2cm}L{2.4cm}RL{5.0cm}@{}}\toprule
+
+\textbf{Fator} & \textbf{Tipo} & \textbf{\% bruto} & \textbf{Emissores} \\ \midrule \endhead
+
+\texttt{\small TCU\_RBSE} & {\small regulatorio} & 9,5\% & {\small ISA Energia} \\
+
+\texttt{\small TRANSMISSAO\_RAP} & {\small setorial} & 9,5\% & {\small ISA Energia} \\
+
+\texttt{\small ANEEL\_REVISAO\_TARIFARIA} & {\small regulatorio} & 9,5\% & {\small ISA Energia} \\
+
+\texttt{\small ANEEL\_ATRASO\_OBRA} & {\small regulatorio} & 9,5\% & {\small ISA Energia} \\
+
+\texttt{\small CDI} & {\small macro} & 6,0\% & {\small ISA Energia} \\
+
+\bottomrule\end{longtable}
+
+\metodologia{Um emissor exposto a dois fatores conta \textbf{inteiro} em cada um. Nada \'e rateado: se o TCU decidir contra a RBSE, a posi\c{c}\~ao inteira se move, n\~ao metade dela. Por isso as exposi\c{c}\~oes somam mais que o livro --- s\~ao lentes sobre o mesmo capital, n\~ao fatias dele. Fatores macro (CDI, IPCA) vêm do indexador de cada papel, nunca de uma etiqueta no emissor.}
+
+\section*{3. Confronto com o mandato}
+
+\subsection*{3a. Viola\c{c}\~oes}
+
+\begin{longtable}{@{}L{5.0cm}L{3.4cm}RRL{4.0cm}@{}}\toprule
+
+\textbf{Regra} & \textbf{Sujeito} & \textbf{Observado} & \textbf{Limite} & \textbf{Nota} \\ \midrule \endhead
+
+\texttt{\small tax.min\_incentivada\_share} & {\small carteira} & 6,0\% & 30,0\% & {\small } \\
+
+\bottomrule\end{longtable}
+
+\textbf{Emissores implicados:} ISA Energia.
+
+\subsection*{3b. Margem fina}
+
+\begin{longtable}{@{}L{5.0cm}L{3.4cm}RRL{4.0cm}@{}}\toprule
+
+\textbf{Regra} & \textbf{Sujeito} & \textbf{Observado} & \textbf{Limite} & \textbf{Nota} \\ \midrule \endhead
+
+\texttt{\small concentration.max\_per\_issuer} & {\small ISA Energia} & 9,5\% & 10,0\% & {\small dentro do limite, margem fina} \\
+
+\texttt{\small universe.min\_position\_size} & {\small TRPLA3} & 700.000 & 1.000.000 & {\small posicao abaixo do tamanho minimo negociavel} \\
+
+\bottomrule\end{longtable}
+
+\subsection*{3c. Regras cumpridas}
+
+\begin{longtable}{@{}L{5.0cm}L{3.4cm}RRL{4.0cm}@{}}\toprule
+
+\textbf{Regra} & \textbf{Sujeito} & \textbf{Observado} & \textbf{Limite} & \textbf{Nota} \\ \midrule \endhead
+
+\texttt{\small concentration.index\_caps} & {\small CDI} & 6,0\% & 100,0\% & {\small indexador efetivo, pos-hedge} \\
+
+\texttt{\small concentration.index\_caps} & {\small IPCA} & 0,0\% & 5,0\% & {\small indexador efetivo, pos-hedge} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small ANEEL\_ATRASO\_OBRA} & 9,5\% & 25,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small ANEEL\_REVISAO\_TARIFARIA} & 9,5\% & 25,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small TCU\_RBSE} & 9,5\% & 25,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_factor} & {\small TRANSMISSAO\_RAP} & 9,5\% & 25,0\% & {\small 1 emissor(es) no mesmo fator} \\
+
+\texttt{\small concentration.max\_per\_group} & {\small 02.998.611/0001-04} & 9,5\% & 12,0\% & {\small } \\
+
+\texttt{\small concentration.max\_per\_issuer} & {\small B3 (contraparte central)} & 0,0\% & 10,0\% & {\small } \\
+
+\texttt{\small concentration.max\_per\_sector} & {\small transmissao} & 9,5\% & 30,0\% & {\small } \\
+
+\texttt{\small risk.duration\_band} & {\small carteira} & 0,00 anos & 0,25 anos & {\small duration de TAXA pos-hedge, contribuicao sobre o PL (6\% investido); 1 bond(s) sem duration} \\
+
+\texttt{\small risk.max\_spread\_duration} & {\small carteira} & 0,50 anos & 3,00 anos & {\small o hedge de DAP nao reduz esta duration; 1 bond(s) sem spread duration} \\
+
+\texttt{\small risk.min\_cash} & {\small carteira} & 90,5\% & 2,0\% & {\small } \\
+
+\texttt{\small universe.require\_hedge} & {\small ISAE22} & 1,00$	imes$ & 1,10$	imes$ & {\small juro real neutralizado; papel se comporta como CDI+} \\
+
+\bottomrule\end{longtable}
+
+\section*{5. O que n\~ao foi poss\'ivel avaliar}
+
+Uma regra sem insumo \textbf{n\~ao \'e uma regra cumprida}. Aprovar por omiss\~ao \'e o modo de falha que este pipeline existe para impedir.
+
+\begin{longtable}{@{}L{4.8cm}L{2.6cm}L{3.0cm}L{5.0cm}@{}}\toprule
+
+\textbf{Regra} & \textbf{Escopo} & \textbf{Falta} & \textbf{Por que importa} \\ \midrule \endhead
+
+\texttt{\small benchmark.excess\_return} & serie & {\small\ttfamily NavSeries} & {\small falta: NavSeries} \\
+
+\texttt{\small benchmark.information\_ratio} & serie & {\small\ttfamily NavSeries} & {\small falta: NavSeries} \\
+
+\texttt{\small benchmark.tracking\_error} & serie & {\small\ttfamily NavSeries} & {\small falta: NavSeries} \\
+
+\texttt{\small drawdown.max\_drawdown} & serie & {\small\ttfamily NavSeries} & {\small falta: NavSeries} \\
+
+\texttt{\small governance.breach\_origin} & retrato & {\small\ttfamily previous\_positions} & {\small 1 violacao(oes): sem o retrato anterior nao se distingue violacao passiva (prazo de cura de 5 dias) de ativa (vedada)} \\
+
+\texttt{\small tax.incentivada\_desconhecida} & retrato & {\small\ttfamily Instrument.incentivada\_12431} & {\small enquadramento na Lei 12.431 nao estabelecido; muda o retorno liquido} \\
+
+\texttt{\small universe.forbid\_subordinated} & retrato & {\small\ttfamily subordinated} & {\small senioridade nao estabelecida; leia a escritura} \\
+
+\texttt{\small universe.indices} & retrato & {\small\ttfamily Position.index} & {\small indexador nao estabelecido; leia a escritura antes de alocar} \\
+
+\bottomrule\end{longtable}
+
+\textbf{Insumos que destravariam este parecer:} \texttt{Instrument.incentivada\_12431, NavSeries, Position.index, previous\_positions, subordinated}.
+
+\section*{6. Tese}
+
+Book semente. A tese do fundo e capturar spread de credito high grade sem correr juro real nem juro nominal: as IPCA+ entram pelo spread da incentivada e saem do risco de taxa pela venda de DAP. O que sobra, e o que se cobra do gestor, e a duration de spread.
+
+\section*{7. Rebalanceamento}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em]
+
+\item obter a escritura da TRPLA3 antes de qualquer aumento de posicao
+
+\item diversificar para fora do fator TCU\_RBSE ao adicionar novos nomes
+
+\end{itemize}
+
+\metodologia{Toda sugest\~ao respeita o tamanho m\'inimo negoci\'avel de 1.000.000. Uma sugest\~ao que o gestor n\~ao consegue executar n\~ao \'e uma sugest\~ao.}
+
+\section*{8. Argumento contra a pr\'opria conclus\~ao}
+
+A duration de taxa proxima de zero cria a ilusao de um fundo sem risco de mercado. Nao ha: sobra a duration de spread, que o DAP nao cobre e que se realiza justamente quando a liquidez some. Em 2020 e em 2015 o spread da classe abriu com o mercado fechado, e nenhum hedge de juro protegeu ninguem.
+
+\clearpage
+
+\section*{Ap\^endice A --- Posi\c{c}\~oes}
+
+\begin{longtable}{@{}L{3.2cm}L{1.2cm}RL{1.2cm}RL{2.0cm}L{1.6cm}@{}}\toprule
+
+\textbf{Instrumento} & \textbf{Tipo} & \textbf{Valor} & \textbf{\'Indice} & \textbf{Dur.} & \textbf{Rating} & \textbf{12.431} \\ \midrule \endhead
+
+{\small ISAE22} & BOND & 1.200.000 & IPCA & 8,4 & {\small AAA(bra)} & sim \\
+
+{\small DAP F31} & FUT & 0 & --- & --- & {\small ---} & \textbf{?} \\
+
+{\small TRPLA3} & BOND & 700.000 & --- & --- & {\small AAA(bra)} & \textbf{?} \\
+
+{\small CDI over} & CASH & 18.100.000 & --- & --- & {\small ---} & \textbf{?} \\
+
+\bottomrule\end{longtable}
+
+\section*{Ap\^endice B --- Etiquetagem de fatores}
+
+O \'unico ponto do parecer onde entra julgamento do analista. Os identificadores v\^em de um registro fechado (\texttt{portfolio/factors.py}); um id inventado \'e recusado.
+
+\textbf{ISA Energia} (\texttt{\small 02.998.611/0001-04})
+
+\texttt{\small TCU\_RBSE, TRANSMISSAO\_RAP, ANEEL\_REVISAO\_TARIFARIA, ANEEL\_ATRASO\_OBRA}
+
+Transmissora com RAP contratada; ativos pre-2000 sujeitos ao componente financeiro da RBSE (TC 012.715/2017-4, gatilho T3 da analise verificada). Obras Serra Dourada e Itatiaia com risco de atraso de energizacao.
+
+\metodologia{A etiqueta \'e a entrada que sustenta tudo: a aritm\'etica a jusante s\'o vale o que ela vale. Se uma viola\c{c}\~ao depende de uma etiqueta incerta, diga qual, e diga que remov\^e-la derruba a exposi\c{c}\~ao abaixo do limite.}
+
+\end{document}

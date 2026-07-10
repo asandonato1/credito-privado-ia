@@ -1,0 +1,566 @@
+{
+  "schema_version": "1.0",
+  "issuer": {
+    "cnpj": null,
+    "legal_name": "Transmissora Alianca de Energia Eletrica S.A.",
+    "aliases": [
+      "TAESA",
+      "Companhia"
+    ],
+    "tickers": [
+      "TAEE3",
+      "TAEE4",
+      "TAEE11"
+    ],
+    "sector": "Transmissao de energia eletrica"
+  },
+  "as_of": "2026-03-31",
+  "reference_period": "1T26",
+  "source_documents": [
+    "Earnings Release 1T26 (TAESA, 06/05/2026)"
+  ],
+  "primary_basis": "regulatory",
+  "facts": [
+    {
+      "key": "revenue",
+      "value": 655.5,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (TAESA, 06/05/2026)",
+        "page": 11,
+        "section": "3.3.1 Receita Liquida",
+        "quote": "A Receita Liquida Regulatoria no 1T26 alcancou R$ 655,5 MM"
+      }
+    },
+    {
+      "key": "ebitda",
+      "value": 562.1,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (TAESA, 06/05/2026)",
+        "page": 13,
+        "section": "3.3.3 EBITDA e Margem EBITDA",
+        "quote": "O EBITDA Regulatorio do 1T26 atingiu R$ 562,1 MM"
+      }
+    },
+    {
+      "key": "net_income",
+      "value": 192.6,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (TAESA, 06/05/2026)",
+        "page": 18,
+        "section": "3.3.8 Lucro Liquido",
+        "quote": "Lucro Liquido Regulatorio somou R$ 192,6 MM no 1T26"
+      }
+    },
+    {
+      "key": "net_financial_expense",
+      "value": 308.7,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (TAESA, 06/05/2026)",
+        "page": 15,
+        "section": "3.3.6 Resultado Financeiro Liquido",
+        "quote": "A despesa financeira liquida regulatoria totalizou R$ 308,7 MM no 1T26"
+      }
+    },
+    {
+      "key": "gross_debt",
+      "value": 11848.9,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (TAESA, 06/05/2026)",
+        "page": 20,
+        "section": "3.5 Endividamento",
+        "quote": "a Divida Bruta da Companhia totalizou R$ 11.848,9 MM"
+      }
+    },
+    {
+      "key": "net_debt",
+      "value": 10204.2,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (TAESA, 06/05/2026)",
+        "page": 20,
+        "section": "3.5 Endividamento",
+        "quote": "em uma divida liquida de R$ 10.204,2 MM, 3,9% maior que o 4T25"
+      }
+    },
+    {
+      "key": "capex",
+      "value": 312.2,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "Earnings Release 1T26 (TAESA, 06/05/2026)",
+        "page": 23,
+        "section": "3.6.1 Investimentos",
+        "quote": "investiram o total de R$ 312,2 MM"
+      }
+    },
+    {
+      "key": "cash",
+      "value": 1644.7,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "1T26",
+      "accounting_basis": "regulatory",
+      "provenance": {
+        "document": "TAESA Release 1T26",
+        "page": 20,
+        "section": "Endividamento",
+        "quote": null
+      }
+    }
+  ],
+  "estimates": [
+    {
+      "key": "ebitda",
+      "low": 2100.0,
+      "high": 2280.0,
+      "currency": "BRL",
+      "scale": "millions",
+      "period": "LTM_1T26",
+      "accounting_basis": "regulatory",
+      "derivation": "Anualizacao do EBITDA regulatorio trimestral de R$ 562,1 mm (1T26): 4 x 562,1 = 2.248; ajuste para baixo pelos trimestres anteriores dado o crescimento de +10,3% a/a, faixa 2.100-2.280.",
+      "why_not_reported": "O release divulga apenas o EBITDA regulatorio trimestral; nao publica EBITDA 12 meses (UDM). O 4,2x reportado usa EBITDA proporcional 12m, base distinta."
+    }
+  ],
+  "instruments": [
+    {
+      "code": null,
+      "isin": null,
+      "issue_number": 7,
+      "series": null,
+      "amount_mm": null,
+      "index": null,
+      "spread_bps": null,
+      "maturity": null,
+      "amortization": null,
+      "guarantee": "unknown",
+      "incentivada_12431": null,
+      "covenant_ids": []
+    },
+    {
+      "code": null,
+      "isin": null,
+      "issue_number": 11,
+      "series": null,
+      "amount_mm": null,
+      "index": null,
+      "spread_bps": null,
+      "maturity": null,
+      "amortization": null,
+      "guarantee": "unknown",
+      "incentivada_12431": null,
+      "covenant_ids": []
+    },
+    {
+      "code": null,
+      "isin": null,
+      "issue_number": 14,
+      "series": null,
+      "amount_mm": null,
+      "index": null,
+      "spread_bps": null,
+      "maturity": null,
+      "amortization": null,
+      "guarantee": "unknown",
+      "incentivada_12431": null,
+      "covenant_ids": []
+    },
+    {
+      "code": null,
+      "isin": null,
+      "issue_number": 15,
+      "series": null,
+      "amount_mm": null,
+      "index": null,
+      "spread_bps": null,
+      "maturity": null,
+      "amortization": null,
+      "guarantee": "unknown",
+      "incentivada_12431": null,
+      "covenant_ids": []
+    },
+    {
+      "code": null,
+      "isin": null,
+      "issue_number": 16,
+      "series": null,
+      "amount_mm": null,
+      "index": null,
+      "spread_bps": null,
+      "maturity": null,
+      "amortization": null,
+      "guarantee": "unknown",
+      "incentivada_12431": null,
+      "covenant_ids": []
+    },
+    {
+      "code": null,
+      "isin": null,
+      "issue_number": 17,
+      "series": null,
+      "amount_mm": null,
+      "index": null,
+      "spread_bps": null,
+      "maturity": null,
+      "amortization": null,
+      "guarantee": "unknown",
+      "incentivada_12431": null,
+      "covenant_ids": []
+    },
+    {
+      "code": null,
+      "isin": null,
+      "issue_number": 18,
+      "series": null,
+      "amount_mm": null,
+      "index": null,
+      "spread_bps": null,
+      "maturity": null,
+      "amortization": null,
+      "guarantee": "unknown",
+      "incentivada_12431": null,
+      "covenant_ids": []
+    },
+    {
+      "code": null,
+      "isin": null,
+      "issue_number": 21,
+      "series": null,
+      "amount_mm": 800.0,
+      "index": null,
+      "spread_bps": null,
+      "maturity": null,
+      "amortization": null,
+      "guarantee": "unknown",
+      "incentivada_12431": null,
+      "covenant_ids": []
+    },
+    {
+      "code": "Janauba-1a",
+      "isin": null,
+      "issue_number": 1,
+      "series": null,
+      "amount_mm": null,
+      "index": null,
+      "spread_bps": null,
+      "maturity": null,
+      "amortization": null,
+      "guarantee": "unknown",
+      "incentivada_12431": null,
+      "covenant_ids": []
+    }
+  ],
+  "covenants": [],
+  "triggers": [
+    {
+      "id": "T1",
+      "kind": "metric",
+      "description": "Alavancagem proporcional (DL/EBITDA, controladas em conjunto e coligadas) acima de 4,5x de forma sustentada",
+      "severity": "high",
+      "action_if_fired": "Rever vies do rating para negativo; elevar spread exigido; reavaliar decisao",
+      "metric_key": "net_debt_to_ebitda",
+      "operator": ">",
+      "threshold": 4.5,
+      "accounting_basis": "regulatory_jv",
+      "external_ref": null,
+      "search_terms": []
+    },
+    {
+      "id": "T2",
+      "kind": "metric",
+      "description": "Cobertura EBITDA/despesa financeira liquida regulatoria abaixo de 1,6x",
+      "severity": "medium",
+      "action_if_fired": "Alerta de compressao de cobertura por CDI alto; investigar custo de rolagem e mix CDI/IPCA",
+      "metric_key": "interest_coverage",
+      "operator": "<",
+      "threshold": 1.6,
+      "accounting_basis": "regulatory",
+      "external_ref": null,
+      "search_terms": []
+    },
+    {
+      "id": "T3",
+      "kind": "event",
+      "description": "Divulgacao de covenant financeiro, cross-default, vencimento antecipado ou quebra em qualquer emissao da TAESA (release nao divulga nenhum)",
+      "severity": "high",
+      "action_if_fired": "Confrontar limiar contra alavancagem de 4,2x; se covenant proximo, reprecificar",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "TAESA covenant divida liquida EBITDA",
+        "TAESA vencimento antecipado debenture",
+        "TAESA escritura debenture cross-default",
+        "TAESA indice financeiro emissao"
+      ]
+    },
+    {
+      "id": "T4",
+      "kind": "event",
+      "description": "Acao de rating sobre a TAESA (nao consta rating no release)",
+      "severity": "high",
+      "action_if_fired": "Reprecificar spread exigido conforme mudanca de escala/perspectiva",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "Fitch TAESA rating",
+        "S&P TAESA brAAA",
+        "Moody's TAESA rating",
+        "TAESA perspectiva rating transmissao"
+      ]
+    },
+    {
+      "id": "T5",
+      "kind": "event",
+      "description": "Alteracao, liquidacao ou MTM material dos swaps CDI<->IPCA da 17a e 18a emissoes; mudanca na exposicao real por indexador",
+      "severity": "medium",
+      "action_if_fired": "Reavaliar exposicao economica a CDI vs IPCA e risco de base do hedge",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "TAESA swap 17a 18a emissao debenture",
+        "TAESA hedge accounting marcacao a mercado swap",
+        "TAESA swap CDI IPCA debenture"
+      ]
+    },
+    {
+      "id": "T6",
+      "kind": "event",
+      "description": "Atraso ou estouro de CapEx nos greenfields (Saira, Tangara, Janauba, Jurua) ou reforcos ainda nao energizados",
+      "severity": "medium",
+      "action_if_fired": "RAP contratada demora a entrar; alavancagem permanece elevada; rever T1",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "TAESA Saira energizacao ANEEL",
+        "TAESA Tangara entrada operacao",
+        "TAESA Janauba transmissao cronograma",
+        "TAESA Jurua projeto"
+      ]
+    },
+    {
+      "id": "T7",
+      "kind": "event",
+      "description": "Manutencao de payout de 100% do lucro regulatorio ou distribuicao extraordinaria durante o ciclo de CapEx",
+      "severity": "medium",
+      "action_if_fired": "Confirmar que a alavancagem sobe por falta de retencao de lucro; agravar T1",
+      "metric_key": null,
+      "operator": null,
+      "threshold": null,
+      "accounting_basis": null,
+      "external_ref": null,
+      "search_terms": [
+        "TAESA payout 100% proventos",
+        "TAESA JCP distribuicao dividendo",
+        "TAESA politica de dividendos"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "rank": 1,
+      "title": "Alavancagem proporcional elevada (4,2x) e crescente, com payout de 100% do lucro",
+      "severity": "high",
+      "probability": "medium",
+      "trigger_ids": [
+        "T1",
+        "T7"
+      ],
+      "mitigants": [
+        "RAP regulada, contratada e indexada a IPCA/IGP-M, com margem EBITDA de 85,8%",
+        "Concessoes longas (vencimentos majoritarios em 2031/2032, algumas ate 2042)",
+        "Acesso comprovado ao mercado de divida (21a emissao de R$ 800 mm no trimestre)",
+        "Dividendos das controladas em conjunto (TBE, AIE, ETAU) reforcam o servico da divida holding"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Opacidade da estrutura de divida: sem covenant, garantia, cross-default ou enquadramento 12.431 divulgados",
+      "severity": "medium",
+      "probability": "medium",
+      "trigger_ids": [
+        "T3"
+      ],
+      "mitigants": [
+        "Emissor de porte com historico de acesso recorrente ao mercado de debentures",
+        "Setor regulado com fluxo de caixa previsivel reduz probabilidade de gatilho de covenant"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Compressao de cobertura por juros altos (CDI)",
+      "severity": "medium",
+      "probability": "medium-high",
+      "trigger_ids": [
+        "T2",
+        "T5"
+      ],
+      "mitigants": [
+        "Parte relevante da divida indexada a IPCA, hedge natural com a RAP tambem indexada a IPCA",
+        "Swaps da 17a/18a emissoes reduziram o spread das dividas em CDI",
+        "Despesa financeira liquida caiu 10,3% a/a apesar do CDI mais alto"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Execucao dos greenfields e RAP ainda nao plena",
+      "severity": "medium",
+      "probability": "medium-low",
+      "trigger_ids": [
+        "T6"
+      ],
+      "mitigants": [
+        "Pitiguari entrou em operacao total com 21 meses de antecipacao",
+        "Entradas parciais de Tangara e Saira ja gerando RAP",
+        "Investimento ANEEL greenfield relativamente modesto (R$ 4,3 bi) para o porte da Companhia"
+      ]
+    }
+  ],
+  "data_gaps": [
+    {
+      "item": "Escrituras das emissoes (7a, 11a, 14a, 15a, 16a, 17a, 18a, 21a e 1a de Janauba)",
+      "why_it_matters": "Definem garantia (quirografaria/real/fidejussoria), covenants financeiros, cross-default, vencimento antecipado, resgate e repactuacao. Sem elas nao ha analise instrumento a instrumento.",
+      "blocking": true
+    },
+    {
+      "item": "Enquadramento na Lei 12.431 (incentivada) de cada emissao",
+      "why_it_matters": "O release nao contem 'incentivada' nem '12.431'. A isencao de IR para PF muda o retorno liquido e o spread exigido; sem confirmar, incentivada_12431 fica null e a comparacao de carrego liquido e impossivel.",
+      "blocking": true,
+      "missing_keys": [
+        "incentivada_12431"
+      ]
+    },
+    {
+      "item": "Preco/spread das debentures no mercado secundario (ANBIMA)",
+      "why_it_matters": "Converte 'spread que eu exigiria' em 'o spread ofertado compensa'. Sao perguntas distintas; sem o secundario a segunda e inrespondivel.",
+      "blocking": true
+    },
+    {
+      "item": "Composicao da divida por indexador (CDI/IPCA/pre), custo medio e prazo medio/duration",
+      "why_it_matters": "A tabela de perfil da divida (p.21) e imagem, nao extraivel em texto. Impede medir exposicao real a CDI vs IPCA e o risco de rolagem.",
+      "blocking": false
+    },
+    {
+      "item": "Cronograma de amortizacao por ano (maturity wall)",
+      "why_it_matters": "Grafico do release e imagem. Sem ele nao se dimensiona a necessidade de refinanciamento por ano nem o teste 'se o mercado fecha, a Companhia sobrevive?'.",
+      "blocking": false
+    },
+    {
+      "item": "EBITDA 12m (UDM) regulatorio, patrimonio liquido e divida de curto prazo",
+      "why_it_matters": "DRE e balanco (p.36/p.40) sao imagens. Impedem calcular DL/EBITDA na mesma base, DL/(DL+PL) e caixa/divida CP a partir de fatos verificados.",
+      "blocking": false,
+      "missing_keys": [
+        "ebitda@LTM_1T26",
+        "equity",
+        "short_term_debt"
+      ]
+    },
+    {
+      "item": "Termos dos swaps CDI<->IPCA da 17a e 18a emissoes (notional, pontas, vencimento)",
+      "why_it_matters": "Apenas o efeito MTM (liquido nulo por hedge accounting) e citado. Sem os termos nao se mede a exposicao economica real por indexador nem o risco de base.",
+      "blocking": false
+    },
+    {
+      "item": "CNPJ do emissor",
+      "why_it_matters": "Chave canonica para o modulo de sentimento; nao foi confirmado em fonte primaria no release e nao deve ser inventado.",
+      "blocking": false
+    },
+    {
+      "item": "Rating de credito publico da TAESA",
+      "why_it_matters": "Nao consta no release. E um input (nao conclusao) e ancora a comparacao de spread; sem ele o rating implicito e apenas o proprio.",
+      "blocking": false
+    },
+    {
+      "item": "Abertura da despesa financeira (juros e encargos vs. variacao monetaria)",
+      "why_it_matters": "sem separar a variacao monetaria nao se calcula a cobertura de caixa; a DRE do release e imagem, nao texto extraivel",
+      "blocking": false,
+      "missing_keys": [
+        "interest_expense"
+      ]
+    }
+  ],
+  "opinion": {
+    "decision": "conditional",
+    "conditions": [
+      "Obter a escritura da emissao especifica e confirmar garantia, covenants, cross-default e vencimento antecipado",
+      "Confirmar o enquadramento na Lei 12.431 (incentivada): se PF, o retorno liquido isento muda o spread exigido; se PJ tributado, a comparacao e outra",
+      "Confirmar indexador, taxa e cronograma de amortizacao da emissao alvo",
+      "Observar o spread no secundario (ANBIMA): so entao 'spread que exijo' vira 'spread que compensa'",
+      "Monitorar a alavancagem proporcional: acima de ~4,5x sustentada com payout de 100%, passar a Passar"
+    ],
+    "implied_rating": "AAA(bra)",
+    "rating_scale": "brazilian national",
+    "rating_bias": "at-ceiling",
+    "public_rating": null,
+    "confidence": "medium",
+    "required_spread": [
+      {
+        "index": "CDI",
+        "tenor_years": 7.0,
+        "min_spread_bps": 90.0,
+        "max_spread_bps": 120.0,
+        "benchmark_note": "AAA transmissao; sem covenant de manutencao divulgado exige premio no topo da faixa"
+      },
+      {
+        "index": "IPCA",
+        "tenor_years": 12.0,
+        "min_spread_bps": -20.0,
+        "max_spread_bps": 30.0,
+        "benchmark_note": "vs NTN-B de prazo equivalente; se incentivada 12.431, spread ainda mais comprimido para PF"
+      }
+    ],
+    "thesis": "TAESA e um monopolio natural regulado de transmissao: RAP contratada, indexada a IPCA/IGP-M e concessoes longas (majoritariamente 2031/2032, algumas ate 2042), margem EBITDA de 85,8% e receita altamente previsivel. A qualidade do ativo sustenta rating AAA(bra). O ponto de atencao nao e o ativo, e a alavancagem e a estrutura: a DL/EBITDA proporcional reportada e de 4,2x (4,1x no 4T25), no topo do intervalo confortavel para transmissao, e sobe num ciclo de CapEx enquanto a Companhia distribui 100% do lucro regulatorio (payout 100% em 2025 e no 1T26), removendo a alavanca de desalavancagem por retencao. A divida de longo prazo, o acesso comprovado ao mercado (21a emissao de R$ 800 mm) e os swaps CDI<->IPCA da 17a/18a (efeito MTM liquido nulo por hedge accounting, que altera a exposicao real por indexador) mitigam liquidez, mas nao a trajetoria de leverage. Como credor, o upside e limitado a receber de volta: a decisao e condicional a ver a escritura, o enquadramento 12.431 e o spread de secundario.",
+    "bear_case": "O caso oposto -- investir sem ressalva -- e forte: AAA regulado, margem de 85,8%, RAP contratada e indexada a inflacao, concessoes longas, geracao de caixa robusta e acesso recorrente ao mercado, com liquidez confortavel e sem parede de vencimentos aparente. Perde porque sou credor, nao socio: nao sou pago por (i) alavancagem de 4,2x e crescente com payout de 100% do lucro, sem retencao que sirva de colchao; (ii) uma estrutura de divida que nao consigo enxergar -- o release nao divulga um unico covenant financeiro, garantia, cross-default nem enquadramento 12.431; e (iii) o risco de indexador embutido nos swaps 17a/18a. Sem covenant de manutencao, a protecao do credor depende inteiramente do fluxo regulado; isso e suficiente ate um estouro de CapEx ou choque de juros, quando nao ha qualquer trip-wire contratual. O premio ofertado precisa pagar essa opacidade, e sem o secundario nao da para afirmar que paga."
+  },
+  "reported_metrics": [
+    {
+      "key": "net_debt_to_ebitda",
+      "value": 4.2,
+      "period": "1T26",
+      "accounting_basis": "regulatory_jv",
+      "definition_note": "EBITDA proporcional 12 meses (consolidacao proporcional das participacoes); o release nao publica esse EBITDA, apenas o regulatorio trimestral",
+      "provenance": {
+        "document": "TAESA Release 1T26",
+        "page": 20,
+        "section": "Endividamento",
+        "quote": null
+      }
+    }
+  ]
+}

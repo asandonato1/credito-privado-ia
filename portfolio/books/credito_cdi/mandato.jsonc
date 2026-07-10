@@ -1,0 +1,173 @@
+// ==========================================================================
+// MANDATO — Fundo de Credito Privado indexado ao CDI (high grade, duration zero)
+// ==========================================================================
+//
+// Este arquivo E o mandato. O `mandato.py` apenas o carrega. Edite os valores
+// aqui e revalide com:
+//
+//     python -m portfolio.mandate_io validate portfolio/books/credito_cdi/mandato.jsonc
+//
+// A validacao e a do esquema (`portfolio/mandate.py`): as mesmas travas que o
+// agente usa. Mexa num numero para violar uma regra e veja o motivo legivel.
+// Comentarios (`//` e `/* */`) sao permitidos; virgula sobrando NAO e.
+//
+// Como cada frase do mandato vira uma conta esta anotada campo a campo abaixo.
+{
+  // Rotulo humano. So aparece no cabecalho do parecer.
+  "name": "Credito Privado CDI — high grade, duration zero",
+
+  // Data-base do mandato (ISO 8601). Opcional; null se nao datar.
+  "as_of": "2026-07-09",
+
+  // Moeda de referencia do fundo.
+  "base_currency": "BRL",
+
+  // Estrategia. Vocabulario FECHADO — um destes:
+  //   credit_carry | credit_relative_value | long_vol_delta_hedged
+  //   short_vol    | directional_equity
+  // "credit_carry" = carrego de credito privado. NAO exige invariants de grega.
+  "strategy": "credit_carry",
+
+  // Invariantes de grega. So importam para estrategias de opcao (long/short
+  // vol). Para credito, todos null — nao ha delta/vega a controlar.
+  "invariants": {
+    "net_delta_band": null,   // banda do delta liquido (fracao do NAV)
+    "min_vega": null,         // vega minimo; > 0 obriga estar comprado em vol
+    "max_vega": null,
+    "max_gamma_abs": null,
+    "max_theta_burn": null    // queima de theta/dia como fracao do NAV
+  },
+
+  // ------------------------------------------------------------------------
+  // UNIVERSO — o que pode entrar, antes de qualquer limite de tamanho.
+  // ------------------------------------------------------------------------
+  "universe": {
+    // Tipos de ativo admitidos. FUT existe SO para o hedge (DAP); sem ele,
+    // "admite IPCA+ com hedge" seria irrealizavel e o esquema recusa.
+    //   BOND | STK | OPT | FUT | CASH
+    "sec_types": ["BOND", "FUT", "CASH"],
+
+    // Indexadores admitidos. Vazio = sem restricao. Aqui: so CDI+ e IPCA+.
+    "indices": ["CDI", "IPCA"],
+
+    "currencies": ["BRL"],
+
+    // Piso de rating, escala nacional (sufixo "(bra)"). Comparacao ORDINAL:
+    // AAA(bra) > AA+(bra) > AA(bra) > AA-(bra) > A+(bra) > ... > D(bra).
+    // "high grade" = nada abaixo de AA-(bra). Foi o que barrou a CSN (A(bra)).
+    "min_rating": "AA-(bra)",
+
+    // Vetos nomeados. Ausencia de limite numerico NAO e permissao: "nao
+    // compramos subordinada" nao e um teto de 0%, e uma proibicao.
+    "forbid_subordinated": true,
+    "forbid_unrated": true,
+
+    // Tamanho minimo de emissao (R$ mm). null = sem exigencia.
+    "min_issue_size_mm": null,
+
+    // Tamanho minimo de POSICAO (R$). Evita recomendar um rebalanceamento
+    // menor do que se consegue executar. Aqui, R$ 1 milhao.
+    "min_position_size": 1000000.0,
+
+    // Indexadores admitidos APENAS com hedge. Uma IPCA+ so entra se houver um
+    // DAP vendido contra ela. Sem esta linha, "com hedge" nao seria conferido
+    // e uma IPCA+ NUA passaria por todos os demais limites.
+    "require_hedge_for_indices": ["IPCA"],
+
+    // Faixa aceitavel da razao de cobertura do hedge (dv01 do hedge / dv01 do
+    // papel). Abaixo de 0,90 sobra juro real; acima de 1,10 o fundo ficou
+    // VENDIDO em juro real — tampouco e o mandato.
+    "hedge_ratio_band": [0.90, 1.10]
+  },
+
+  // ------------------------------------------------------------------------
+  // CONCENTRACAO — todos os tetos como FRACAO DO NAV (0,10 = 10%).
+  // ------------------------------------------------------------------------
+  "concentration": {
+    // Teto por emissor (chave = CNPJ, nao nome).
+    "max_per_issuer": 0.10,
+
+    // Teto por FATOR de risco. E o que de fato morde: ISA e TAESA sao dois
+    // nomes presos ao mesmo processo do TCU (RBSE) — somadas estourariam o
+    // fator muito antes de estourar o teto por nome. Precisa ser >= o teto
+    // por emissor (um emissor no seu limite ja carrega todos os seus fatores).
+    "max_per_factor": 0.25,
+
+    // Teto por GRUPO economico (ex.: CSN + CSN Mineracao). null = sem teto.
+    "max_per_group": 0.12,
+
+    // Teto por setor. null = sem teto.
+    "max_per_sector": 0.30,
+
+    // Teto por indexador EFETIVO (pos-hedge). Uma IPCA+ integralmente
+    // hedgeada em DAP tem exposicao a IPCA ~0; e a IPCA+ NUA que estouraria
+    // o teto de 5%. CDI a 100% = sem restricao pratica.
+    "index_caps": { "CDI": 1.00, "IPCA": 0.05 },
+
+    // Teto por unidade de risco (opcao + hedge contam como uma). Relevante
+    // para book de derivativos; null aqui.
+    "max_per_risk_unit": null
+  },
+
+  // ------------------------------------------------------------------------
+  // RISCO — DUAS durations, dois limites. Nao confundir.
+  // ------------------------------------------------------------------------
+  "risk": {
+    // Duration de TAXA (juro), medida DEPOIS do hedge. Um fundo CDI a quer
+    // perto de zero. Uma IPCA+ de 8 anos integralmente hedgeada cabe aqui.
+    "duration_band": [0.0, 0.25],
+
+    // Duration de SPREAD DE CREDITO — o risco que o DAP NAO cobre. Se o
+    // spread da classe abrir 100 bps, um book com 3 anos perde ~3%. Deixar
+    // null nao elimina o risco: torna-o invisivel. Este e o limite que, na
+    // pratica, define o fundo.
+    "max_spread_duration": 3.0,
+
+    // Alavancagem bruta maxima (exposicao bruta / NAV). null = sem limite.
+    "max_gross_leverage": null,
+
+    // Liquidez excedente minima numa conta margeada (fracao do NAV).
+    "min_excess_liquidity": null,
+
+    // Caixa minimo (fracao do NAV). 2%.
+    "min_cash": 0.02
+  },
+
+  // ------------------------------------------------------------------------
+  // BENCHMARK — tudo aqui exige SERIE de retornos. Sem NavSeries, sai
+  // "nao avaliavel", nunca "cumpre".
+  // ------------------------------------------------------------------------
+  "benchmark": {
+    "id": "CDI",
+    "excess_return_target_bps": 120.0,   // o "alpha minimo": CDI + 1,20% a.a.
+    "tracking_error_max_bps": 150.0,
+    "min_information_ratio": 0.8,
+    "window_days": 252
+  },
+
+  // ------------------------------------------------------------------------
+  // DRAWDOWN — tambem escopo SERIE.
+  // ------------------------------------------------------------------------
+  "drawdown": {
+    "max_drawdown": 0.02,        // fracao positiva: perda maxima de 2%
+    "target_vol_annual": null
+  },
+
+  // ------------------------------------------------------------------------
+  // TRIBUTACAO
+  // ------------------------------------------------------------------------
+  "tax": {
+    "investor": "PF",                 // PF | PJ. Muda o gross-up da incentivada.
+    "min_incentivada_share": 0.30     // fracao minima em Lei 12.431 (isenta PF)
+  },
+
+  // ------------------------------------------------------------------------
+  // GOVERNANCA — separa violacao PASSIVA (mercado mexeu, tem prazo de cura)
+  // de ATIVA (voce comprou e estourou, proibida).
+  // ------------------------------------------------------------------------
+  "governance": {
+    "cure_days": 5,
+    "rebalance": "monthly",     // daily | weekly | monthly | quarterly
+    "soft_margin": 0.10         // a que distancia do limite ja se avisa (WARN)
+  }
+}
